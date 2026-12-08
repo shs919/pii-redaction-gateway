@@ -25,6 +25,16 @@ from pathlib import Path
 
 from faker import Faker
 
+from datetime import date as _date, timedelta as _timedelta
+from faker.providers.date_time import Provider as _DateTimeProvider
+
+# Dates are drawn from a fixed window so the dataset is identical on every run.
+# (Faker's "-2y"/"+1y" are otherwise relative to the day the script is run; the
+# committed datasets were generated on 2026-11-16.)
+DATE_ANCHOR = _date(2026, 11, 16)
+_DATE_START = DATE_ANCHOR + _timedelta(**_DateTimeProvider._parse_date_string("-2y"))
+_DATE_END = DATE_ANCHOR + _timedelta(**_DateTimeProvider._parse_date_string("+1y"))
+
 LABELS = ["PERSON", "EMAIL_ADDRESS", "PHONE_NUMBER", "CREDIT_CARD",
           "STREET_ADDRESS", "CA_SIN", "CA_OHIP", "CA_POSTAL_CODE"]
 IGNORE_SLOTS = {"CITY": "LOCATION", "ORG": "ORGANIZATION", "PROV": "LOCATION"}
@@ -173,7 +183,7 @@ class Gen:
         return f"${self.r.randint(20, 4999)}.{self.r.randint(0, 99):02d}"
 
     def date(self):
-        return self.ca.date_between(start_date="-2y", end_date="+1y").strftime("%B %d, %Y")
+        return self.ca.date_between(start_date=_DATE_START, end_date=_DATE_END).strftime("%B %d, %Y")
 
 
 # ---------------------------------------------------------------- templates
