@@ -1,0 +1,200 @@
+{"id": "hld-0000", "ms": 1086.3, "pred": [{"start": 28, "end": 44, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"3505 - 476 - 428\", \"type\": \"CA_OHIP\"}]"}
+{"id": "hld-0001", "ms": 911.6, "pred": [{"start": 26, "end": 41, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"940 - 154 - 693\", \"type\": \"CA_SIN\"}]"}
+{"id": "hld-0002", "ms": 1086.1, "pred": [{"start": 28, "end": 40, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"4371.205.982\", \"type\": \"CA_OHIP\"}]"}
+{"id": "hld-0003", "ms": 1410.4, "pred": [{"start": 19, "end": 44, "label": "CREDIT_CARD", "score": 1.0}], "raw": "[{\"value\": \"5460 - 0858 - 9313 - 0735\", \"type\": \"CREDIT_CARD\"}]"}
+{"id": "hld-0004", "ms": 1584.1, "pred": [{"start": 18, "end": 61, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "```json\n[{\"value\": \"nine oh five five five five oh one six nine\", \"type\": \"PHONE_NUMBER\"}]\n```"}
+{"id": "hld-0005", "ms": 1085.1, "pred": [{"start": 28, "end": 44, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"4733 - 207 - 239\", \"type\": \"CA_OHIP\"}]"}
+{"id": "hld-0006", "ms": 1174.6, "pred": [{"start": 44, "end": 51, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"M5Y.6X6\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "hld-0007", "ms": 1993.4, "pred": [{"start": 21, "end": 35, "label": "PERSON", "score": 1.0}], "raw": "```json\n[{\"value\": \"COX, Stephanie\", \"type\": \"PERSON\"}]\n```"}
+{"id": "hld-0008", "ms": 1145.6, "pred": [{"start": 26, "end": 47, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"five five six 373 025\", \"type\": \"CA_SIN\"}]"}
+{"id": "hld-0009", "ms": 850.9, "pred": [{"start": 19, "end": 35, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"647 – 555 – 0195\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0010", "ms": 1043.6, "pred": [{"start": 21, "end": 34, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"PARKS, Thomas\", \"type\": \"PERSON\"}]"}
+{"id": "hld-0011", "ms": 797.4, "pred": [{"start": 26, "end": 41, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"168 - 609 - 337\", \"type\": \"CA_SIN\"}]"}
+{"id": "hld-0012", "ms": 849.5, "pred": [{"start": 19, "end": 35, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"647 – 555 – 0168\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0013", "ms": 1619.7, "pred": [{"start": 21, "end": 32, "label": "PERSON", "score": 1.0}], "raw": "```json\n[{\"value\": \"KELLY, John\", \"type\": \"PERSON\"}]\n```"}
+{"id": "hld-0014", "ms": 1749.2, "pred": [{"start": 19, "end": 94, "label": "CREDIT_CARD", "score": 1.0}], "raw": "[{\"value\": \"five two four four one five two nine two zero four eight three two one five\", \"type\": \"CREDIT_CARD\"}]"}
+{"id": "hld-0015", "ms": 1317.4, "pred": [{"start": 44, "end": 51, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "```json\n[{\"value\": \"M5K.4N9\", \"type\": \"CA_POSTAL_CODE\"}]\n```"}
+{"id": "hld-0016", "ms": 1210.4, "pred": [{"start": 44, "end": 51, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"p3t 1y4\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "hld-0017", "ms": 1047.1, "pred": [{"start": 19, "end": 42, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"nine-zero-five 555 0130\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0018", "ms": 936.9, "pred": [{"start": 28, "end": 40, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"9975.141.566\", \"type\": \"CA_OHIP\"}]"}
+{"id": "hld-0019", "ms": 1061.6, "pred": [{"start": 26, "end": 37, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"660/152/554\", \"type\": \"CA_SIN\"}]"}
+{"id": "hld-0020", "ms": 1020.3, "pred": [{"start": 21, "end": 28, "label": "PERSON", "score": 1.0}, {"start": 30, "end": 37, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"VINCENT\", \"type\": \"PERSON\"}, {\"value\": \"Pauline\", \"type\": \"PERSON\"}]"}
+{"id": "hld-0021", "ms": 1081.6, "pred": [{"start": 21, "end": 37, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"MORRIS, Patricia\", \"type\": \"PERSON\"}]"}
+{"id": "hld-0022", "ms": 1080.1, "pred": [{"start": 19, "end": 60, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"two two six five five five oh one one one\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0023", "ms": 1277.1, "pred": [{"start": 26, "end": 58, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"sgoodman (at) uwaterloo (dot) ca\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "hld-0024", "ms": 777.3, "pred": [{"start": 18, "end": 34, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"519 – 555 – 0105\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0025", "ms": 995.6, "pred": [{"start": 28, "end": 44, "label": "CA_OHIP", "score": 1.0}], "raw": "```json\n[{\"value\": \"8353 - 060 - 828\", \"type\": \"CA_OHIP\"}]\n```"}
+{"id": "hld-0026", "ms": 1115.5, "pred": [{"start": 44, "end": 51, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"h6v 2t6\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "hld-0027", "ms": 888.5, "pred": [{"start": 26, "end": 51, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"nicole76 AT gmail DOT com\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "hld-0028", "ms": 1028.0, "pred": [{"start": 28, "end": 40, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"6197.287.375\", \"type\": \"CA_OHIP\"}]"}
+{"id": "hld-0029", "ms": 1141.4, "pred": [{"start": 21, "end": 31, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"ZHANG, Jun\", \"type\": \"PERSON\"}]"}
+{"id": "hld-0030", "ms": 846.5, "pred": [{"start": 18, "end": 34, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"416 – 555 – 0146\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0031", "ms": 1335.9, "pred": [{"start": 44, "end": 51, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "```json\n[{\"value\": \"P8B.0J3\", \"type\": \"CA_POSTAL_CODE\"}]\n```"}
+{"id": "hld-0032", "ms": 1584.4, "pred": [{"start": 26, "end": 60, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"katherine77 (at) example (dot) org\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "hld-0033", "ms": 779.3, "pred": [{"start": 18, "end": 34, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"905 – 555 – 0154\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0034", "ms": 2754.7, "pred": [{"start": 26, "end": 59, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"saumya DOT sekhon AT bell DOT net\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "hld-0035", "ms": 842.7, "pred": [{"start": 18, "end": 34, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"604 – 555 – 0188\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0036", "ms": 1178.0, "pred": [{"start": 44, "end": 51, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"a4e 1k2\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "hld-0037", "ms": 1684.0, "pred": [{"start": 21, "end": 34, "label": "PERSON", "score": 1.0}], "raw": "```json\n[{\"value\": \"PILON, Olivia\", \"type\": \"PERSON\"}]\n```"}
+{"id": "hld-0038", "ms": 1320.9, "pred": [{"start": 18, "end": 29, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"george sims\", \"type\": \"PERSON\"}]"}
+{"id": "hld-0039", "ms": 1192.0, "pred": [{"start": 28, "end": 44, "label": "CA_OHIP", "score": 1.0}], "raw": "```json\n[{\"value\": \"5771 - 854 - 626\", \"type\": \"CA_OHIP\"}]\n```"}
+{"id": "hld-0040", "ms": 1001.5, "pred": [{"start": 28, "end": 44, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"8279 - 442 - 134\", \"type\": \"CA_OHIP\"}]"}
+{"id": "hld-0041", "ms": 1451.4, "pred": [{"start": 18, "end": 29, "label": "PERSON", "score": 1.0}], "raw": "```json\n[{\"value\": \"joan suarez\", \"type\": \"PERSON\"}]\n```"}
+{"id": "hld-0042", "ms": 984.1, "pred": [{"start": 28, "end": 40, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"9489.869.215\", \"type\": \"CA_OHIP\"}]"}
+{"id": "hld-0043", "ms": 1365.1, "pred": [{"start": 18, "end": 28, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"juan russo\", \"type\": \"PERSON\"}]"}
+{"id": "hld-0044", "ms": 1374.1, "pred": [{"start": 44, "end": 51, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "```json\n[{\"value\": \"L1C.0P9\", \"type\": \"CA_POSTAL_CODE\"}]\n```"}
+{"id": "hld-0045", "ms": 1356.0, "pred": [{"start": 19, "end": 63, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"four one six five five five oh one three six\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0046", "ms": 1056.8, "pred": [{"start": 18, "end": 34, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"519 – 555 – 0146\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0047", "ms": 1181.6, "pred": [{"start": 19, "end": 63, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"nine oh five five five five oh one eight one\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0048", "ms": 1276.6, "pred": [{"start": 19, "end": 40, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"four-one-six 555 0171\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0049", "ms": 1159.9, "pred": [{"start": 44, "end": 51, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"t2v 7m9\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "hld-0050", "ms": 1221.6, "pred": [{"start": 18, "end": 40, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"five-one-nine 555 0128\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0051", "ms": 1750.8, "pred": [{"start": 21, "end": 25, "label": "PERSON", "score": 1.0}, {"start": 27, "end": 33, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"KADE\", \"type\": \"PERSON\"}, {\"value\": \"Balvan\", \"type\": \"PERSON\"}]"}
+{"id": "hld-0052", "ms": 2327.5, "pred": [{"start": 19, "end": 98, "label": "CREDIT_CARD", "score": 1.0}], "raw": "[{\"value\": \"five two nine seven eight three five eight one one five five five two six seven\", \"type\": \"CREDIT_CARD\"}]"}
+{"id": "hld-0053", "ms": 2337.2, "pred": [{"start": 19, "end": 95, "label": "CREDIT_CARD", "score": 1.0}], "raw": "[{\"value\": \"five two two two two six zero three nine four eight four nine five five nine\", \"type\": \"CREDIT_CARD\"}]"}
+{"id": "hld-0054", "ms": 1265.6, "pred": [{"start": 44, "end": 51, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"e1n 7a7\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "hld-0055", "ms": 1682.2, "pred": [{"start": 26, "end": 57, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "```json\n[{\"value\": \"cfillion (at) example (dot) org\", \"type\": \"EMAIL_ADDRESS\"}]\n```"}
+{"id": "hld-0056", "ms": 1790.6, "pred": [{"start": 19, "end": 62, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"nine oh five five five five oh one nine one\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0057", "ms": 867227.9, "pred": [{"start": 21, "end": 39, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"GALLAGHER, Michael\", \"type\": \"PERSON\"}]"}
+{"id": "hld-0058", "ms": 1555.8, "pred": [{"start": 26, "end": 58, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"kathryn DOT hall AT yahoo DOT ca\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "hld-0059", "ms": 1263.2, "pred": [{"start": 44, "end": 51, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "```json\n[{\"value\": \"x1c 8r2\", \"type\": \"CA_POSTAL_CODE\"}]\n```"}
+{"id": "hld-0060", "ms": 1337.1, "pred": [{"start": 26, "end": 52, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"melinda53 AT gmail DOT com\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "hld-0061", "ms": 1550.4, "pred": [{"start": 26, "end": 52, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"jamesgarcia at example.org\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "hld-0062", "ms": 1497.6, "pred": [{"start": 18, "end": 32, "label": "PERSON", "score": 1.0}], "raw": "```json\n[{\"value\": \"anthony mccann\", \"type\": \"PERSON\"}]\n```"}
+{"id": "hld-0063", "ms": 1059.7, "pred": [{"start": 19, "end": 35, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"604 – 555 – 0158\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0064", "ms": 1297.0, "pred": [{"start": 21, "end": 35, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"CARTER, Joanna\", \"type\": \"PERSON\"}]"}
+{"id": "hld-0065", "ms": 2304.2, "pred": [{"start": 18, "end": 41, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"six-four-seven 555 0100\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0066", "ms": 1876.7, "pred": [{"start": 19, "end": 44, "label": "CREDIT_CARD", "score": 1.0}], "raw": "[{\"value\": \"5354 - 5052 - 9314 - 0298\", \"type\": \"CREDIT_CARD\"}]"}
+{"id": "hld-0067", "ms": 1800.7, "pred": [{"start": 19, "end": 64, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "```json\n[{\"value\": \"nine oh five five five five oh one five seven\", \"type\": \"PHONE_NUMBER\"}]\n```"}
+{"id": "hld-0068", "ms": 2038.3, "pred": [{"start": 25, "end": 44, "label": "PERSON", "score": 1.0}], "raw": "```json\n[{\"value\": \"christopher simmons\", \"type\": \"PERSON\"}]\n```"}
+{"id": "hld-0069", "ms": 1685.5, "pred": [{"start": 14, "end": 26, "label": "PERSON", "score": 1.0}], "raw": "```json\n[{\"value\": \"SCHMIDT, Amy\", \"type\": \"PERSON\"}]\n```"}
+{"id": "hld-0070", "ms": 1498.0, "pred": [{"start": 28, "end": 44, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"7158 - 161 - 310\", \"type\": \"CA_OHIP\"}]"}
+{"id": "hld-0071", "ms": 1577.1, "pred": [{"start": 19, "end": 35, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"416 – 555 – 0130\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0072", "ms": 1875.0, "pred": [{"start": 26, "end": 50, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"wlang AT example DOT org\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "hld-0073", "ms": 1503.3, "pred": [{"start": 28, "end": 40, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"8308.741.076\", \"type\": \"CA_OHIP\"}]"}
+{"id": "hld-0074", "ms": 1437.5, "pred": [{"start": 19, "end": 41, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"six-zero-four 555 0198\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0075", "ms": 1215.3, "pred": [{"start": 18, "end": 38, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"two-two-six 555 0106\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0076", "ms": 1184.5, "pred": [{"start": 18, "end": 34, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"416 – 555 – 0181\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0077", "ms": 1974.0, "pred": [{"start": 44, "end": 51, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "```json\n[{\"value\": \"N8R.0K8\", \"type\": \"CA_POSTAL_CODE\"}]\n```"}
+{"id": "hld-0078", "ms": 1449.5, "pred": [{"start": 14, "end": 30, "label": "PERSON", "score": 1.0}], "raw": "```json\n[{\"value\": \"DESHMUKH, Madhav\", \"type\": \"PERSON\"}]\n```"}
+{"id": "hld-0079", "ms": 1599.9, "pred": [{"start": 28, "end": 40, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"8505.598.717\", \"type\": \"CA_OHIP\"}]"}
+{"id": "hld-0080", "ms": 2288.2, "pred": [{"start": 26, "end": 58, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "```json\n[{\"value\": \"brandon69 (at) example (dot) org\", \"type\": \"EMAIL_ADDRESS\"}]\n```"}
+{"id": "hld-0081", "ms": 1434.1, "pred": [{"start": 19, "end": 35, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"416 – 555 – 0158\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0082", "ms": 2024.8, "pred": [{"start": 18, "end": 61, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "```json\n[{\"value\": \"nine oh five five five five oh one nine six\", \"type\": \"PHONE_NUMBER\"}]\n```"}
+{"id": "hld-0083", "ms": 2092.0, "pred": [{"start": 19, "end": 95, "label": "CREDIT_CARD", "score": 1.0}], "raw": "[{\"value\": \"five five nine nine two six eight seven one zero six four four nine one four\", \"type\": \"CREDIT_CARD\"}]"}
+{"id": "hld-0084", "ms": 2066.3, "pred": [{"start": 44, "end": 51, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"S3T.0A1\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "hld-0085", "ms": 1539.6, "pred": [{"start": 19, "end": 42, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"six-four-seven 555 0145\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0086", "ms": 1872.0, "pred": [{"start": 19, "end": 100, "label": "CREDIT_CARD", "score": 1.0}], "raw": "[{\"value\": \"five four two five two eight nine two seven eight five seven nine three six seven\", \"type\": \"CREDIT_CARD\"}]"}
+{"id": "hld-0087", "ms": 1688.2, "pred": [{"start": 28, "end": 44, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"5302 - 907 - 976\", \"type\": \"CA_OHIP\"}]"}
+{"id": "hld-0088", "ms": 1844.0, "pred": [{"start": 44, "end": 51, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "```json\n[{\"value\": \"E6E.7A3\", \"type\": \"CA_POSTAL_CODE\"}]\n```"}
+{"id": "hld-0089", "ms": 1482.0, "pred": [{"start": 19, "end": 35, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"519 – 555 – 0111\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0090", "ms": 1540.9, "pred": [{"start": 19, "end": 40, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"four-one-six 555 0123\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0091", "ms": 1351.7, "pred": [{"start": 18, "end": 40, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"five-one-four 555 0112\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0092", "ms": 1781.0, "pred": [{"start": 26, "end": 49, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"sarah24 AT bell DOT net\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "hld-0093", "ms": 1888.7, "pred": [{"start": 26, "end": 58, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"davidburnett (at) bell (dot) net\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "hld-0094", "ms": 2019.5, "pred": [{"start": 26, "end": 60, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "```json\n[{\"value\": \"gordonlisa (at) uwaterloo (dot) ca\", \"type\": \"EMAIL_ADDRESS\"}]\n```"}
+{"id": "hld-0095", "ms": 2768.3, "pred": [{"start": 26, "end": 61, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"carolyn.edwards (at) yahoo (dot) ca\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "hld-0096", "ms": 1138.8, "pred": [{"start": 28, "end": 40, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"4513.914.160\", \"type\": \"CA_OHIP\"}]"}
+{"id": "hld-0097", "ms": 2106.9, "pred": [{"start": 18, "end": 31, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"tanish tailor\", \"type\": \"PERSON\"}]"}
+{"id": "hld-0098", "ms": 1932.3, "pred": [{"start": 18, "end": 61, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "```json\n[{\"value\": \"two two six five five five oh one five five\", \"type\": \"PHONE_NUMBER\"}]\n```"}
+{"id": "hld-0099", "ms": 1315.7, "pred": [{"start": 26, "end": 60, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"christine62 (at) outlook (dot) com\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "hld-0100", "ms": 1435.3, "pred": [{"start": 18, "end": 34, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"519 – 555 – 0112\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0101", "ms": 1413.3, "pred": [{"start": 19, "end": 35, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"604 – 555 – 0104\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0102", "ms": 1571.9, "pred": [{"start": 19, "end": 65, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"six one three five five five oh one nine three\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0103", "ms": 1578.0, "pred": [{"start": 28, "end": 44, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"9472 - 459 - 198\", \"type\": \"CA_OHIP\"}]"}
+{"id": "hld-0104", "ms": 1899.1, "pred": [{"start": 26, "end": 46, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "```json\n[{\"value\": \"justin59 at yahoo.ca\", \"type\": \"EMAIL_ADDRESS\"}]\n```"}
+{"id": "hld-0105", "ms": 1665.3, "pred": [{"start": 28, "end": 40, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"7065.531.720\", \"type\": \"CA_OHIP\"}]"}
+{"id": "hld-0106", "ms": 1848.7, "pred": [{"start": 28, "end": 44, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"1947 - 891 - 527\", \"type\": \"CA_OHIP\"}]"}
+{"id": "hld-0107", "ms": 1527.6, "pred": [{"start": 28, "end": 40, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"8100.161.101\", \"type\": \"CA_OHIP\"}]"}
+{"id": "hld-0108", "ms": 1817.6, "pred": [{"start": 19, "end": 44, "label": "CREDIT_CARD", "score": 1.0}], "raw": "[{\"value\": \"5545 - 1777 - 7084 - 6092\", \"type\": \"CREDIT_CARD\"}]"}
+{"id": "hld-0109", "ms": 1965.8, "pred": [{"start": 18, "end": 34, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"courtney woodard\", \"type\": \"PERSON\"}]"}
+{"id": "hld-0110", "ms": 1804.5, "pred": [{"start": 25, "end": 33, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"wei zhou\", \"type\": \"PERSON\"}]"}
+{"id": "hld-0111", "ms": 1460.8, "pred": [{"start": 26, "end": 61, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"linda DOT gonzalez AT gmail DOT com\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "hld-0112", "ms": 1709.4, "pred": [{"start": 28, "end": 40, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"6705.714.175\", \"type\": \"CA_OHIP\"}]"}
+{"id": "hld-0113", "ms": 1844.2, "pred": [{"start": 26, "end": 52, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"jwright AT outlook DOT com\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "hld-0114", "ms": 2071.5, "pred": [{"start": 44, "end": 51, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "```json\n[{\"value\": \"a1m 1w4\", \"type\": \"CA_POSTAL_CODE\"}]\n```"}
+{"id": "hld-0115", "ms": 1576.2, "pred": [{"start": 19, "end": 40, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "```json\n[{\"value\": \"four-one-six 555 0163\", \"type\": \"PHONE_NUMBER\"}]\n```"}
+{"id": "hld-0116", "ms": 1535.5, "pred": [{"start": 18, "end": 40, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"five-one-nine 555 0157\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0117", "ms": 1973.5, "pred": [{"start": 19, "end": 96, "label": "CREDIT_CARD", "score": 1.0}], "raw": "[{\"value\": \"five three six six four four seven four six five two one nine nine three nine\", \"type\": \"CREDIT_CARD\"}]"}
+{"id": "hld-0118", "ms": 1665.9, "pred": [{"start": 19, "end": 41, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"five-one-nine 555 0141\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0119", "ms": 1947.7, "pred": [{"start": 19, "end": 44, "label": "CREDIT_CARD", "score": 1.0}], "raw": "[{\"value\": \"5121 - 3397 - 3518 - 7432\", \"type\": \"CREDIT_CARD\"}]"}
+{"id": "hld-0120", "ms": 1613.9, "pred": [{"start": 18, "end": 33, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"kimberly hanson\", \"type\": \"PERSON\"}]"}
+{"id": "hld-0121", "ms": 2252.1, "pred": [{"start": 44, "end": 51, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "```json\n[{\"value\": \"C5H.5N4\", \"type\": \"CA_POSTAL_CODE\"}]\n```"}
+{"id": "hld-0122", "ms": 1765.3, "pred": [{"start": 26, "end": 56, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"lstjean (at) outlook (dot) com\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "hld-0123", "ms": 1890.1, "pred": [{"start": 44, "end": 51, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"s5p 8k0\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "hld-0124", "ms": 1714.5, "pred": [{"start": 18, "end": 34, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"william bertrand\", \"type\": \"PERSON\"}]"}
+{"id": "hld-0125", "ms": 1537.6, "pred": [{"start": 28, "end": 40, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"7380.346.572\", \"type\": \"CA_OHIP\"}]"}
+{"id": "hld-0126", "ms": 2072.0, "pred": [{"start": 26, "end": 60, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"jeffreyrodriguez AT rogers DOT com\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "hld-0127", "ms": 2104.4, "pred": [{"start": 26, "end": 51, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "```json\n[{\"value\": \"kimberly29 at example.org\", \"type\": \"EMAIL_ADDRESS\"}]\n```"}
+{"id": "hld-0128", "ms": 2501.8, "pred": [{"start": 26, "end": 45, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"six six one 736 538\", \"type\": \"CA_SIN\"}]"}
+{"id": "hld-0129", "ms": 2226.9, "pred": [{"start": 18, "end": 63, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "```json\n[{\"value\": \"five one nine five five five oh one six seven\", \"type\": \"PHONE_NUMBER\"}]\n```"}
+{"id": "hld-0130", "ms": 1511.5, "pred": [{"start": 26, "end": 41, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"526 - 813 - 597\", \"type\": \"CA_SIN\"}]"}
+{"id": "hld-0131", "ms": 1666.2, "pred": [{"start": 19, "end": 42, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"six-four-seven 555 0113\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0132", "ms": 1703.7, "pred": [{"start": 19, "end": 62, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"six one three five five five oh one two six\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0133", "ms": 2352.7, "pred": [{"start": 25, "end": 37, "label": "PERSON", "score": 1.0}], "raw": "```json\n[{\"value\": \"crystal yang\", \"type\": \"PERSON\"}]\n```"}
+{"id": "hld-0134", "ms": 1999.4, "pred": [{"start": 44, "end": 51, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"a7r 2a0\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "hld-0135", "ms": 1793.0, "pred": [{"start": 19, "end": 44, "label": "CREDIT_CARD", "score": 1.0}], "raw": "[{\"value\": \"5424 - 2847 - 9804 - 1403\", \"type\": \"CREDIT_CARD\"}]"}
+{"id": "hld-0136", "ms": 2021.3, "pred": [{"start": 18, "end": 62, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"nine oh five five five five oh one six seven\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0137", "ms": 1779.2, "pred": [{"start": 44, "end": 51, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"x1t 3n7\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "hld-0138", "ms": 1731.8, "pred": [{"start": 26, "end": 52, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"lynn38 (at) bell (dot) net\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "hld-0139", "ms": 1783.2, "pred": [{"start": 26, "end": 47, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "```json\n[{\"value\": \"dcastro at rogers.com\", \"type\": \"EMAIL_ADDRESS\"}]\n```"}
+{"id": "hld-0140", "ms": 1716.4, "pred": [{"start": 19, "end": 63, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"six four seven five five five oh one six two\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0141", "ms": 2014.1, "pred": [{"start": 18, "end": 31, "label": "PERSON", "score": 1.0}], "raw": "```json\n[{\"value\": \"yoshita bajwa\", \"type\": \"PERSON\"}]\n```"}
+{"id": "hld-0142", "ms": 1715.2, "pred": [{"start": 44, "end": 51, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"c3g 2t2\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "hld-0143", "ms": 2054.9, "pred": [{"start": 18, "end": 29, "label": "PERSON", "score": 1.0}], "raw": "```json\n[{\"value\": \"eric howard\", \"type\": \"PERSON\"}]\n```"}
+{"id": "hld-0144", "ms": 1930.7, "pred": [{"start": 18, "end": 41, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"nine-zero-five 555 0133\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0145", "ms": 1920.5, "pred": [{"start": 28, "end": 44, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"5165 - 132 - 209\", \"type\": \"CA_OHIP\"}]"}
+{"id": "hld-0146", "ms": 1706.2, "pred": [{"start": 28, "end": 44, "label": "CA_OHIP", "score": 1.0}], "raw": "```json\n[{\"value\": \"8254 - 185 - 278\", \"type\": \"CA_OHIP\"}]\n```"}
+{"id": "hld-0147", "ms": 2441.2, "pred": [{"start": 25, "end": 35, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"julie ruiz\", \"type\": \"PERSON\"}]"}
+{"id": "hld-0148", "ms": 1688.2, "pred": [{"start": 14, "end": 30, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"WHITEHEAD, Betty\", \"type\": \"PERSON\"}]"}
+{"id": "hld-0149", "ms": 1302.4, "pred": [{"start": 19, "end": 66, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"six four seven five five five oh one eight nine\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0150", "ms": 1859.7, "pred": [{"start": 26, "end": 53, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "```json\n[{\"value\": \"crystalbarajas at gmail.com\", \"type\": \"EMAIL_ADDRESS\"}]\n```"}
+{"id": "hld-0151", "ms": 2464.6, "pred": [{"start": 25, "end": 33, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"hao chen\", \"type\": \"PERSON\"}]"}
+{"id": "hld-0152", "ms": 1967.3, "pred": [{"start": 44, "end": 51, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"T4S.4Z9\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "hld-0153", "ms": 2202.5, "pred": [{"start": 25, "end": 41, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"jérôme thériault\", \"type\": \"PERSON\"}]"}
+{"id": "hld-0154", "ms": 2178.4, "pred": [{"start": 44, "end": 51, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "```json\n[{\"value\": \"x4p 0w7\", \"type\": \"CA_POSTAL_CODE\"}]\n```"}
+{"id": "hld-0155", "ms": 1604.9, "pred": [{"start": 26, "end": 41, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"344 - 679 - 766\", \"type\": \"CA_SIN\"}]"}
+{"id": "hld-0156", "ms": 1362.5, "pred": [{"start": 18, "end": 34, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"613 – 555 – 0119\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0157", "ms": 2304.0, "pred": [{"start": 44, "end": 51, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"h1p 4r0\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "hld-0158", "ms": 1939.0, "pred": [{"start": 18, "end": 32, "label": "PERSON", "score": 1.0}], "raw": "```json\n[{\"value\": \"thérèse tardif\", \"type\": \"PERSON\"}]\n```"}
+{"id": "hld-0159", "ms": 1656.6, "pred": [{"start": 14, "end": 32, "label": "PERSON", "score": 1.0}], "raw": "```json\n[{\"value\": \"RACINE, Frédérique\", \"type\": \"PERSON\"}]\n```"}
+{"id": "hld-0160", "ms": 1367.7, "pred": [{"start": 19, "end": 35, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"514 – 555 – 0109\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0161", "ms": 1997.7, "pred": [{"start": 25, "end": 37, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"sherry rivas\", \"type\": \"PERSON\"}]"}
+{"id": "hld-0162", "ms": 1709.1, "pred": [{"start": 21, "end": 38, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"dr. tanya edwards\", \"type\": \"PERSON\"}]"}
+{"id": "hld-0163", "ms": 1605.5, "pred": [{"start": 19, "end": 62, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"two two six five five five oh one eight six\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0164", "ms": 2077.1, "pred": [{"start": 18, "end": 30, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"charan wagle\", \"type\": \"PERSON\"}]"}
+{"id": "hld-0165", "ms": 2214.3, "pred": [{"start": 19, "end": 99, "label": "CREDIT_CARD", "score": 1.0}], "raw": "[{\"value\": \"four two three six zero seven two zero seven nine two three five nine three zero\", \"type\": \"CREDIT_CARD\"}]"}
+{"id": "hld-0166", "ms": 2521.1, "pred": [{"start": 21, "end": 33, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"ROGERS, Mary\", \"type\": \"PERSON\"}]"}
+{"id": "hld-0167", "ms": 1860.6, "pred": [{"start": 44, "end": 51, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"E9G.2Z6\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "hld-0168", "ms": 1851.9, "pred": [{"start": 44, "end": 51, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"v0r 6t8\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "hld-0169", "ms": 1578.6, "pred": [{"start": 28, "end": 40, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"4381.895.715\", \"type\": \"CA_OHIP\"}]"}
+{"id": "hld-0170", "ms": 2643.3, "pred": [{"start": 44, "end": 51, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"R5H.3E0\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "hld-0171", "ms": 2513.1, "pred": [{"start": 25, "end": 39, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"james gonzalez\", \"type\": \"PERSON\"}]"}
+{"id": "hld-0172", "ms": 1310.5, "pred": [{"start": 18, "end": 34, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"647 – 555 – 0135\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0173", "ms": 1269.6, "pred": [{"start": 26, "end": 37, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"641/050/562\", \"type\": \"CA_SIN\"}]"}
+{"id": "hld-0174", "ms": 1380.1, "pred": [{"start": 28, "end": 40, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"6149.193.598\", \"type\": \"CA_OHIP\"}]"}
+{"id": "hld-0175", "ms": 1787.3, "pred": [{"start": 19, "end": 64, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"four one six five five five oh one seven five\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0176", "ms": 3249.2, "pred": [{"start": 26, "end": 63, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"grant DOT blankenship AT bell DOT net\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "hld-0177", "ms": 2332.8, "pred": [{"start": 44, "end": 51, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"t3c 6x6\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "hld-0178", "ms": 2921.6, "pred": [{"start": 26, "end": 55, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"chad36 (at) example (dot) org\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "hld-0179", "ms": 2457.3, "pred": [{"start": 21, "end": 32, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"MANI, Qasim\", \"type\": \"PERSON\"}]"}
+{"id": "hld-0180", "ms": 2095.3, "pred": [{"start": 26, "end": 52, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"tapiaaaron AT bell DOT net\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "hld-0181", "ms": 2181.2, "pred": [{"start": 14, "end": 25, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"DUMONT, Luc\", \"type\": \"PERSON\"}]"}
+{"id": "hld-0182", "ms": 1998.5, "pred": [{"start": 26, "end": 53, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "```json\n[{\"value\": \"william73 AT rogers DOT com\", \"type\": \"EMAIL_ADDRESS\"}]\n```"}
+{"id": "hld-0183", "ms": 1387.3, "pred": [{"start": 28, "end": 40, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"8223.771.513\", \"type\": \"CA_OHIP\"}]"}
+{"id": "hld-0184", "ms": 1987.7, "pred": [{"start": 28, "end": 44, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"9379 - 614 - 135\", \"type\": \"CA_OHIP\"}]"}
+{"id": "hld-0185", "ms": 1994.3, "pred": [{"start": 26, "end": 53, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"jared12 (at) bell (dot) net\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "hld-0186", "ms": 2099.5, "pred": [{"start": 25, "end": 36, "label": "PERSON", "score": 1.0}], "raw": "```json\n[{\"value\": \"brian quinn\", \"type\": \"PERSON\"}]\n```"}
+{"id": "hld-0187", "ms": 1328.2, "pred": [{"start": 18, "end": 34, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"519 – 555 – 0108\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0188", "ms": 1968.2, "pred": [{"start": 26, "end": 60, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "```json\n[{\"value\": \"clintonfuentes (at) yahoo (dot) ca\", \"type\": \"EMAIL_ADDRESS\"}]\n```"}
+{"id": "hld-0189", "ms": 2091.7, "pred": [{"start": 19, "end": 98, "label": "CREDIT_CARD", "score": 1.0}], "raw": "[{\"value\": \"five one three five eight zero one nine five seven seven three two two six four\", \"type\": \"CREDIT_CARD\"}]"}
+{"id": "hld-0190", "ms": 1731.8, "pred": [{"start": 26, "end": 49, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "```json\n[{\"value\": \"jmorgan AT yahoo DOT ca\", \"type\": \"EMAIL_ADDRESS\"}]\n```"}
+{"id": "hld-0191", "ms": 1636.9, "pred": [{"start": 19, "end": 41, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"five-one-nine 555 0138\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "hld-0192", "ms": 1903.5, "pred": [{"start": 44, "end": 51, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "```json\n[{\"value\": \"m0n 8c6\", \"type\": \"CA_POSTAL_CODE\"}]\n```"}
+{"id": "hld-0193", "ms": 2467.8, "pred": [{"start": 19, "end": 100, "label": "CREDIT_CARD", "score": 1.0}], "raw": "[{\"value\": \"five one zero nine zero five five seven six seven seven seven five zero nine four\", \"type\": \"CREDIT_CARD\"}]"}
+{"id": "hld-0194", "ms": 1680.0, "pred": [{"start": 19, "end": 44, "label": "CREDIT_CARD", "score": 1.0}], "raw": "[{\"value\": \"5218 - 5713 - 9935 - 9725\", \"type\": \"CREDIT_CARD\"}]"}
+{"id": "hld-0195", "ms": 1963.7, "pred": [{"start": 26, "end": 48, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "```json\n[{\"value\": \"pjames AT bell DOT net\", \"type\": \"EMAIL_ADDRESS\"}]\n```"}
+{"id": "hld-0196", "ms": 1571.2, "pred": [{"start": 21, "end": 36, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"SASTRY, Bhavini\", \"type\": \"PERSON\"}]"}
+{"id": "hld-0197", "ms": 1627.7, "pred": [{"start": 28, "end": 40, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"5029.092.573\", \"type\": \"CA_OHIP\"}]"}
+{"id": "hld-0198", "ms": 1552.8, "pred": [{"start": 14, "end": 25, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"BAKER, Mark\", \"type\": \"PERSON\"}]"}
+{"id": "hld-0199", "ms": 1999.8, "pred": [{"start": 25, "end": 37, "label": "PERSON", "score": 1.0}], "raw": "```json\n[{\"value\": \"reyansh gala\", \"type\": \"PERSON\"}]\n```"}

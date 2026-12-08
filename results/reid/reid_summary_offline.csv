@@ -1,0 +1,9 @@
+llm,setting,k_quasi_identifiers,trials,llm_reid_rate,theoretical_best_rate,random_guess_rate,mean_visible_attributes,name_leaks
+offline,extended,0,200,,0.025,0.025,0.0,0
+offline,extended,1,200,,0.084,0.025,0.48,0
+offline,extended,2,200,,0.122,0.025,0.79,0
+offline,extended,3,200,,0.141,0.025,1.0,0
+offline,standard,0,200,,0.025,0.025,0.0,2
+offline,standard,1,200,,0.098,0.025,0.63,2
+offline,standard,2,200,,0.285,0.025,1.35,1
+offline,standard,3,200,,0.517,0.025,2.0,1

@@ -1,0 +1,2 @@
+llm,gateway,n,mean_score_original,mean_score_redacted,pairwise_original_better,pairwise_redacted_better,pairwise_tie,scores_unreadable,pairwise_unreadable,answers_with_unrestored_placeholders,empty_redacted_answers,empty_original_answers
+llm-anthropic-claude-haiku-5-5,gateway_lg,100,4.25,4.02,54,28,17,0,1,0,1,0

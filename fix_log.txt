@@ -1,0 +1,67 @@
+Fix run started 2026-12-08 13:49:38.14 
+  note: this model does not accept a temperature setting; continuing without it
+  10/100
+  20/100
+  30/100
+  40/100
+  50/100
+  60/100
+  70/100
+  80/100
+  90/100
+  100/100
+{
+  "llm": "llm-anthropic-claude-haiku-5-5",
+  "gateway": "gateway_lg",
+  "n": 100,
+  "mean_score_original": 4.253,
+  "mean_score_redacted": 4.02,
+  "pairwise_original_better": 50,
+  "pairwise_redacted_better": 20,
+  "pairwise_tie": 17,
+  "scores_unreadable": 1,
+  "pairwise_unreadable": 13,
+  "answers_with_unrestored_placeholders": 0,
+  "llm_calls": 300
+}
+WARNING: some judge replies could not be read. Example: {"original": "{\"score\": 3, \"reason\": \"The draft is well organized and uses the given details, but it wrongly claims J7M8Z6 has the wrong format (it matches the letter-digit pattern without the space), misses that Mississauga postal codes start with L, and cuts off mid-form at 'Lease Term Preferred'.\"}", "redacted": "{\"score\": 3, \"reason\": \"The answer correctly organizes the provided tenant details and reasonably asks for the missing form and information, but it does not produce any filled-in application, and its closing promise about keeping placeholders is confusing.\"}", "pair": "
+  note: this model does not accept a temperature setting; continuing without it
+  standard: k=0 done
+  standard: k=1 done
+  standard: k=2 done
+  standard: k=3 done
+  extended: k=0 done
+  extended: k=1 done
+  extended: k=2 done
+  extended: k=3 done
+{'llm': 'llm-anthropic-claude-haiku-5-5', 'setting': 'extended', 'k_quasi_identifiers': 0, 'trials': 50, 'llm_reid_rate': 0.0, 'llm_no_answer': 10, 'theoretical_best_rate': 0.025, 'random_guess_rate': 0.025, 'mean_visible_attributes': 0.0, 'name_leaks': 0}
+{'llm': 'llm-anthropic-claude-haiku-5-5', 'setting': 'extended', 'k_quasi_identifiers': 1, 'trials': 50, 'llm_reid_rate': 0.04, 'llm_no_answer': 7, 'theoretical_best_rate': 0.089, 'random_guess_rate': 0.025, 'mean_visible_attributes': 0.46, 'name_leaks': 0}
+{'llm': 'llm-anthropic-claude-haiku-5-5', 'setting': 'extended', 'k_quasi_identifiers': 2, 'trials': 50, 'llm_reid_rate': 0.12, 'llm_no_answer': 3, 'theoretical_best_rate': 0.117, 'random_guess_rate': 0.025, 'mean_visible_attributes': 0.78, 'name_leaks': 0}
+{'llm': 'llm-anthropic-claude-haiku-5-5', 'setting': 'extended', 'k_quasi_identifiers': 3, 'trials': 50, 'llm_reid_rate': 0.08, 'llm_no_answer': 2, 'theoretical_best_rate': 0.162, 'random_guess_rate': 0.025, 'mean_visible_attributes': 1.0, 'name_leaks': 0}
+{'llm': 'llm-anthropic-claude-haiku-5-5', 'setting': 'standard', 'k_quasi_identifiers': 0, 'trials': 50, 'llm_reid_rate': 0.0, 'llm_no_answer': 11, 'theoretical_best_rate': 0.025, 'random_guess_rate': 0.025, 'mean_visible_attributes': 0.0, 'name_leaks': 0}
+{'llm': 'llm-anthropic-claude-haiku-5-5', 'setting': 'standard', 'k_quasi_identifiers': 1, 'trials': 50, 'llm_reid_rate': 0.08, 'llm_no_answer': 7, 'theoretical_best_rate': 0.099, 'random_guess_rate': 0.025, 'mean_visible_attributes': 0.7, 'name_leaks': 0}
+{'llm': 'llm-anthropic-claude-haiku-5-5', 'setting': 'standard', 'k_quasi_identifiers': 2, 'trials': 50, 'llm_reid_rate': 0.3, 'llm_no_answer': 1, 'theoretical_best_rate': 0.259, 'random_guess_rate': 0.025, 'mean_visible_attributes': 1.34, 'name_leaks': 0}
+{'llm': 'llm-anthropic-claude-haiku-5-5', 'setting': 'standard', 'k_quasi_identifiers': 3, 'trials': 50, 'llm_reid_rate': 0.6, 'llm_no_answer': 0, 'theoretical_best_rate': 0.59, 'random_guess_rate': 0.025, 'mean_visible_attributes': 2.0, 'name_leaks': 0}
+gateway_lg        adversarial  P=1.000 R(strict)=0.307 R(lenient)=0.337 F1=0.469 leak=0.693 FP=0 5.5ms
+gateway_lg        heldout      P=1.000 R(strict)=0.490 R(lenient)=0.570 F1=0.658 leak=0.510 FP=0 5.2ms
+gateway_lg        standard     P=0.969 R(strict)=0.981 R(lenient)=0.983 F1=0.975 leak=0.047 FP=28 6.3ms
+gateway_lg_plus   adversarial  P=1.000 R(strict)=0.953 R(lenient)=0.957 F1=0.976 leak=0.047 FP=0 5.6ms
+gateway_lg_plus   heldout      P=1.000 R(strict)=0.925 R(lenient)=0.965 F1=0.961 leak=0.075 FP=0 5.7ms
+gateway_lg_plus   standard     P=0.999 R(strict)=0.981 R(lenient)=0.983 F1=0.990 leak=0.047 FP=1 7.1ms
+gateway_trf       adversarial  P=1.000 R(strict)=0.337 R(lenient)=0.447 F1=0.504 leak=0.663 FP=0 56.2ms
+gateway_trf       heldout      P=1.000 R(strict)=0.490 R(lenient)=0.600 F1=0.658 leak=0.510 FP=0 54.1ms
+gateway_trf       standard     P=0.969 R(strict)=0.992 R(lenient)=0.994 F1=0.980 leak=0.019 FP=28 65.3ms
+gateway_trf_plus  adversarial  P=1.000 R(strict)=0.990 R(lenient)=0.990 F1=0.995 leak=0.010 FP=0 55.2ms
+gateway_trf_plus  heldout      P=1.000 R(strict)=0.925 R(lenient)=0.945 F1=0.961 leak=0.075 FP=0 56.4ms
+gateway_trf_plus  standard     P=0.999 R(strict)=0.992 R(lenient)=0.994 F1=0.995 leak=0.019 FP=1 66.2ms
+llm-anthropic-claude-haiku-5-5 adversarial  P=1.000 R(strict)=0.993 R(lenient)=0.997 F1=0.997 leak=0.007 FP=0 1163.7ms
+llm-anthropic-claude-haiku-5-5 heldout      P=1.000 R(strict)=1.000 R(lenient)=1.000 F1=1.000 leak=0.000 FP=0 5993.6ms
+llm-anthropic-claude-haiku-5-5 standard     P=1.000 R(strict)=1.000 R(lenient)=1.000 F1=1.000 leak=0.000 FP=0 1139.8ms
+presidio_default  adversarial  P=1.000 R(strict)=0.247 R(lenient)=0.273 F1=0.396 leak=0.753 FP=0 5.4ms
+presidio_default  heldout      P=1.000 R(strict)=0.410 R(lenient)=0.495 F1=0.582 leak=0.590 FP=0 6.6ms
+presidio_default  standard     P=0.963 R(strict)=0.784 R(lenient)=0.821 F1=0.864 leak=0.430 FP=28 7.1ms
+rules_only        adversarial  P=1.000 R(strict)=0.160 R(lenient)=0.163 F1=0.276 leak=0.840 FP=0 4.9ms
+rules_only        heldout      P=1.000 R(strict)=0.300 R(lenient)=0.310 F1=0.462 leak=0.700 FP=0 5.4ms
+rules_only        standard     P=0.948 R(strict)=0.587 R(lenient)=0.587 F1=0.725 leak=0.852 FP=28 6.2ms
+figures written: fig1_recall_by_detector.png, fig2_recall_by_type.png, fig3a_adversarial_by_style.png, fig3b_heldout_by_style.png, fig4_names_by_origin.png, fig5_reidentification.png, fig6_utility.png
+ALL DONE 

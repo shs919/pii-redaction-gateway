@@ -1,0 +1,400 @@
+{"id": "std-0000", "ms": 74.86, "pred": [{"start": 38, "end": 54, "label": "PERSON", "score": 0.85}, {"start": 79, "end": 91, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0001", "ms": 60.09, "pred": [{"start": 38, "end": 61, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 87, "end": 101, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0002", "ms": 48.47, "pred": []}
+{"id": "std-0003", "ms": 59.72, "pred": [{"start": 38, "end": 53, "label": "PERSON", "score": 0.85}, {"start": 78, "end": 93, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0004", "ms": 63.59, "pred": [{"start": 42, "end": 54, "label": "PERSON", "score": 0.85}, {"start": 56, "end": 70, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0005", "ms": 53.28, "pred": [{"start": 29, "end": 42, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0006", "ms": 62.25, "pred": [{"start": 19, "end": 28, "label": "PERSON", "score": 0.85}, {"start": 30, "end": 44, "label": "STREET_ADDRESS", "score": 0.95}, {"start": 46, "end": 55, "label": "LOCATION", "score": 0.85}, {"start": 57, "end": 64, "label": "LOCATION", "score": 0.85}, {"start": 65, "end": 72, "label": "CA_POSTAL_CODE", "score": 0.95}, {"start": 82, "end": 96, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0007", "ms": 52.67, "pred": [{"start": 29, "end": 48, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0008", "ms": 58.57, "pred": [{"start": 29, "end": 44, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0009", "ms": 57.88, "pred": [{"start": 35, "end": 49, "label": "PERSON", "score": 0.85}, {"start": 90, "end": 106, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0010", "ms": 68.38, "pred": [{"start": 32, "end": 55, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 91, "end": 110, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0011", "ms": 69.06, "pred": [{"start": 27, "end": 37, "label": "PERSON", "score": 0.85}, {"start": 39, "end": 59, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0012", "ms": 64.31, "pred": [{"start": 51, "end": 66, "label": "PERSON", "score": 0.85}, {"start": 85, "end": 97, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0013", "ms": 77.78, "pred": [{"start": 31, "end": 47, "label": "PERSON", "score": 0.85}, {"start": 53, "end": 62, "label": "CA_SIN", "score": 1.0}, {"start": 70, "end": 89, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 97, "end": 111, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0014", "ms": 63.38, "pred": [{"start": 29, "end": 46, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0015", "ms": 93.41, "pred": [{"start": 32, "end": 44, "label": "PERSON", "score": 0.85}, {"start": 99, "end": 111, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0016", "ms": 88.92, "pred": [{"start": 19, "end": 28, "label": "PERSON", "score": 0.85}, {"start": 44, "end": 59, "label": "CA_OHIP", "score": 1.0}, {"start": 67, "end": 79, "label": "UK_NHS", "score": 1.0}]}
+{"id": "std-0017", "ms": 127.83, "pred": []}
+{"id": "std-0018", "ms": 84.69, "pred": [{"start": 40, "end": 59, "label": "PERSON", "score": 0.85}, {"start": 72, "end": 81, "label": "CA_SIN", "score": 1.0}, {"start": 99, "end": 122, "label": "STREET_ADDRESS", "score": 0.6}, {"start": 124, "end": 130, "label": "LOCATION", "score": 0.85}, {"start": 132, "end": 139, "label": "LOCATION", "score": 0.85}, {"start": 140, "end": 147, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0019", "ms": 76.59, "pred": [{"start": 31, "end": 44, "label": "PERSON", "score": 0.85}, {"start": 50, "end": 61, "label": "CA_SIN", "score": 1.0}, {"start": 69, "end": 87, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 95, "end": 109, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0020", "ms": 53.58, "pred": []}
+{"id": "std-0021", "ms": 60.62, "pred": [{"start": 31, "end": 45, "label": "PERSON", "score": 0.85}, {"start": 49, "end": 66, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 94, "end": 116, "label": "STREET_ADDRESS", "score": 0.95}]}
+{"id": "std-0022", "ms": 63.22, "pred": [{"start": 35, "end": 55, "label": "PERSON", "score": 0.85}, {"start": 96, "end": 112, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0023", "ms": 55.09, "pred": [{"start": 31, "end": 46, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0024", "ms": 62.49, "pred": []}
+{"id": "std-0025", "ms": 55.06, "pred": [{"start": 35, "end": 42, "label": "LOCATION", "score": 0.85}]}
+{"id": "std-0026", "ms": 60.14, "pred": [{"start": 31, "end": 43, "label": "PERSON", "score": 0.85}, {"start": 47, "end": 64, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 92, "end": 112, "label": "STREET_ADDRESS", "score": 0.6}]}
+{"id": "std-0027", "ms": 64.75, "pred": [{"start": 26, "end": 39, "label": "PERSON", "score": 0.85}, {"start": 54, "end": 62, "label": "LOCATION", "score": 0.85}, {"start": 85, "end": 97, "label": "UK_NHS", "score": 1.0}, {"start": 101, "end": 119, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0028", "ms": 47.52, "pred": []}
+{"id": "std-0029", "ms": 60.7, "pred": [{"start": 32, "end": 38, "label": "PERSON", "score": 0.85}, {"start": 93, "end": 105, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0030", "ms": 55.62, "pred": [{"start": 38, "end": 57, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 83, "end": 95, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0031", "ms": 57.01, "pred": []}
+{"id": "std-0032", "ms": 60.08, "pred": [{"start": 29, "end": 41, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0033", "ms": 65.14, "pred": [{"start": 28, "end": 41, "label": "PERSON", "score": 0.85}, {"start": 71, "end": 86, "label": "CA_OHIP", "score": 1.0}]}
+{"id": "std-0034", "ms": 71.76, "pred": [{"start": 27, "end": 40, "label": "PERSON", "score": 0.85}, {"start": 42, "end": 63, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0035", "ms": 71.38, "pred": [{"start": 31, "end": 44, "label": "PERSON", "score": 0.85}, {"start": 50, "end": 61, "label": "CA_SIN", "score": 1.0}, {"start": 69, "end": 89, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 97, "end": 109, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0036", "ms": 68.8, "pred": [{"start": 31, "end": 46, "label": "PERSON", "score": 0.85}, {"start": 52, "end": 63, "label": "CA_SIN", "score": 1.0}, {"start": 71, "end": 86, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 94, "end": 106, "label": "CA_OHIP", "score": 0.75}]}
+{"id": "std-0037", "ms": 54.48, "pred": [{"start": 42, "end": 55, "label": "PERSON", "score": 0.85}, {"start": 65, "end": 79, "label": "STREET_ADDRESS", "score": 0.6}]}
+{"id": "std-0038", "ms": 45.91, "pred": []}
+{"id": "std-0039", "ms": 63.09, "pred": [{"start": 19, "end": 30, "label": "PERSON", "score": 0.85}, {"start": 46, "end": 58, "label": "CA_OHIP", "score": 1.0}, {"start": 66, "end": 80, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0040", "ms": 55.15, "pred": [{"start": 29, "end": 41, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0041", "ms": 55.95, "pred": [{"start": 42, "end": 58, "label": "PERSON", "score": 0.85}, {"start": 68, "end": 86, "label": "STREET_ADDRESS", "score": 0.6}]}
+{"id": "std-0042", "ms": 66.4, "pred": [{"start": 30, "end": 45, "label": "PERSON", "score": 0.85}, {"start": 46, "end": 72, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 73, "end": 88, "label": "PHONE_NUMBER", "score": 1.0}, {"start": 91, "end": 104, "label": "PERSON", "score": 0.85}, {"start": 105, "end": 125, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0043", "ms": 60.11, "pred": [{"start": 11, "end": 21, "label": "PERSON", "score": 0.85}, {"start": 42, "end": 57, "label": "CA_OHIP", "score": 1.0}]}
+{"id": "std-0044", "ms": 59.11, "pred": [{"start": 9, "end": 22, "label": "PERSON", "score": 0.85}, {"start": 49, "end": 68, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0045", "ms": 46.37, "pred": []}
+{"id": "std-0046", "ms": 63.8, "pred": [{"start": 51, "end": 66, "label": "PERSON", "score": 0.85}, {"start": 85, "end": 97, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0047", "ms": 50.24, "pred": [{"start": 45, "end": 51, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0048", "ms": 52.68, "pred": [{"start": 29, "end": 43, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0049", "ms": 58.12, "pred": [{"start": 19, "end": 38, "label": "CREDIT_CARD", "score": 1.0}, {"start": 52, "end": 68, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0050", "ms": 66.03, "pred": [{"start": 55, "end": 68, "label": "PERSON", "score": 0.85}, {"start": 106, "end": 118, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0051", "ms": 90.84, "pred": [{"start": 32, "end": 38, "label": "PERSON", "score": 0.85}, {"start": 91, "end": 106, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0052", "ms": 126.17, "pred": [{"start": 29, "end": 44, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0053", "ms": 74.02, "pred": [{"start": 10, "end": 21, "label": "CA_SIN", "score": 1.0}]}
+{"id": "std-0054", "ms": 53.64, "pred": []}
+{"id": "std-0055", "ms": 67.9, "pred": [{"start": 19, "end": 30, "label": "PERSON", "score": 0.85}, {"start": 32, "end": 56, "label": "STREET_ADDRESS", "score": 0.95}, {"start": 58, "end": 66, "label": "LOCATION", "score": 0.85}, {"start": 68, "end": 70, "label": "LOCATION", "score": 0.85}, {"start": 71, "end": 78, "label": "CA_POSTAL_CODE", "score": 0.95}, {"start": 88, "end": 100, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0056", "ms": 75.1, "pred": [{"start": 84, "end": 98, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0057", "ms": 72.62, "pred": [{"start": 31, "end": 45, "label": "PERSON", "score": 0.85}, {"start": 49, "end": 64, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 92, "end": 106, "label": "STREET_ADDRESS", "score": 0.6}]}
+{"id": "std-0058", "ms": 60.31, "pred": [{"start": 42, "end": 58, "label": "PERSON", "score": 0.85}, {"start": 68, "end": 81, "label": "STREET_ADDRESS", "score": 0.6}]}
+{"id": "std-0059", "ms": 70.57, "pred": [{"start": 55, "end": 66, "label": "PERSON", "score": 0.85}, {"start": 73, "end": 83, "label": "CA_OHIP", "score": 1.0}, {"start": 101, "end": 114, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0060", "ms": 60.73, "pred": [{"start": 37, "end": 50, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0061", "ms": 71.2, "pred": [{"start": 55, "end": 68, "label": "PERSON", "score": 0.85}, {"start": 75, "end": 87, "label": "CA_OHIP", "score": 1.0}, {"start": 105, "end": 119, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0062", "ms": 62.36, "pred": [{"start": 31, "end": 44, "label": "PERSON", "score": 0.85}, {"start": 48, "end": 66, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 94, "end": 116, "label": "STREET_ADDRESS", "score": 0.6}]}
+{"id": "std-0063", "ms": 53.9, "pred": [{"start": 45, "end": 52, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0064", "ms": 66.87, "pred": [{"start": 55, "end": 65, "label": "PERSON", "score": 0.85}, {"start": 72, "end": 84, "label": "CA_OHIP", "score": 1.0}, {"start": 102, "end": 116, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0065", "ms": 63.73, "pred": [{"start": 33, "end": 43, "label": "PERSON", "score": 0.85}, {"start": 45, "end": 60, "label": "PERSON", "score": 0.85}, {"start": 70, "end": 85, "label": "PERSON", "score": 0.85}, {"start": 104, "end": 120, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0066", "ms": 83.74, "pred": [{"start": 31, "end": 45, "label": "PERSON", "score": 0.85}, {"start": 51, "end": 62, "label": "CA_SIN", "score": 1.0}, {"start": 70, "end": 87, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 95, "end": 109, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0067", "ms": 67.21, "pred": [{"start": 26, "end": 36, "label": "PERSON", "score": 0.85}, {"start": 51, "end": 58, "label": "LOCATION", "score": 0.85}, {"start": 81, "end": 96, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 100, "end": 121, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0068", "ms": 56.6, "pred": [{"start": 31, "end": 48, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0069", "ms": 88.49, "pred": [{"start": 19, "end": 34, "label": "PERSON", "score": 0.85}, {"start": 50, "end": 62, "label": "CA_OHIP", "score": 1.0}, {"start": 70, "end": 85, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0070", "ms": 59.66, "pred": [{"start": 45, "end": 52, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0071", "ms": 58.55, "pred": [{"start": 29, "end": 44, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0072", "ms": 62.51, "pred": [{"start": 33, "end": 48, "label": "PERSON", "score": 0.85}, {"start": 50, "end": 67, "label": "PERSON", "score": 0.85}, {"start": 77, "end": 94, "label": "PERSON", "score": 0.85}, {"start": 113, "end": 134, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0073", "ms": 73.65, "pred": [{"start": 32, "end": 53, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 89, "end": 108, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0074", "ms": 67.42, "pred": [{"start": 55, "end": 63, "label": "PERSON", "score": 0.85}, {"start": 99, "end": 113, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0075", "ms": 58.14, "pred": [{"start": 29, "end": 42, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0076", "ms": 70.95, "pred": [{"start": 30, "end": 43, "label": "PERSON", "score": 0.85}, {"start": 44, "end": 66, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 67, "end": 81, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 84, "end": 94, "label": "PERSON", "score": 0.85}, {"start": 95, "end": 120, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0077", "ms": 68.6, "pred": [{"start": 28, "end": 41, "label": "PERSON", "score": 0.85}, {"start": 71, "end": 86, "label": "CA_OHIP", "score": 1.0}]}
+{"id": "std-0078", "ms": 49.9, "pred": []}
+{"id": "std-0079", "ms": 73.89, "pred": [{"start": 26, "end": 39, "label": "PERSON", "score": 0.85}, {"start": 54, "end": 63, "label": "LOCATION", "score": 0.85}, {"start": 86, "end": 98, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 102, "end": 120, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0080", "ms": 73.9, "pred": [{"start": 51, "end": 65, "label": "PERSON", "score": 0.85}, {"start": 84, "end": 96, "label": "CA_OHIP", "score": 0.65}]}
+{"id": "std-0081", "ms": 65.89, "pred": [{"start": 42, "end": 52, "label": "PERSON", "score": 0.85}, {"start": 62, "end": 74, "label": "STREET_ADDRESS", "score": 0.6}]}
+{"id": "std-0082", "ms": 77.02, "pred": [{"start": 26, "end": 40, "label": "PERSON", "score": 0.85}, {"start": 55, "end": 63, "label": "LOCATION", "score": 0.85}, {"start": 86, "end": 101, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 105, "end": 124, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0083", "ms": 56.98, "pred": [{"start": 37, "end": 48, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0084", "ms": 65.09, "pred": [{"start": 31, "end": 43, "label": "PERSON", "score": 0.85}, {"start": 47, "end": 68, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 96, "end": 111, "label": "STREET_ADDRESS", "score": 0.6}]}
+{"id": "std-0085", "ms": 72.43, "pred": [{"start": 27, "end": 40, "label": "PERSON", "score": 0.85}, {"start": 42, "end": 60, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0086", "ms": 75.78, "pred": [{"start": 32, "end": 47, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 83, "end": 102, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0087", "ms": 65.38, "pred": [{"start": 19, "end": 26, "label": "PERSON", "score": 0.85}, {"start": 42, "end": 54, "label": "CA_OHIP", "score": 1.0}, {"start": 62, "end": 74, "label": "CA_OHIP", "score": 0.75}]}
+{"id": "std-0088", "ms": 99.64, "pred": [{"start": 34, "end": 49, "label": "PERSON", "score": 0.85}, {"start": 108, "end": 133, "label": "STREET_ADDRESS", "score": 0.95}, {"start": 135, "end": 141, "label": "LOCATION", "score": 0.85}, {"start": 142, "end": 149, "label": "CA_POSTAL_CODE", "score": 0.6}]}
+{"id": "std-0089", "ms": 59.14, "pred": []}
+{"id": "std-0090", "ms": 66.11, "pred": [{"start": 19, "end": 29, "label": "PERSON", "score": 0.85}, {"start": 31, "end": 56, "label": "STREET_ADDRESS", "score": 0.95}, {"start": 58, "end": 69, "label": "LOCATION", "score": 0.85}, {"start": 71, "end": 78, "label": "LOCATION", "score": 0.85}, {"start": 79, "end": 86, "label": "CA_POSTAL_CODE", "score": 0.95}, {"start": 96, "end": 110, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0091", "ms": 74.97, "pred": [{"start": 40, "end": 53, "label": "PERSON", "score": 0.85}, {"start": 66, "end": 75, "label": "CA_SIN", "score": 1.0}, {"start": 93, "end": 109, "label": "STREET_ADDRESS", "score": 0.6}, {"start": 111, "end": 117, "label": "LOCATION", "score": 0.85}, {"start": 119, "end": 126, "label": "LOCATION", "score": 0.85}, {"start": 127, "end": 134, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0092", "ms": 82.12, "pred": [{"start": 54, "end": 66, "label": "PERSON", "score": 0.85}, {"start": 84, "end": 110, "label": "STREET_ADDRESS", "score": 0.95}, {"start": 112, "end": 120, "label": "LOCATION", "score": 0.85}, {"start": 122, "end": 129, "label": "LOCATION", "score": 0.85}, {"start": 130, "end": 136, "label": "CA_POSTAL_CODE", "score": 0.95}, {"start": 144, "end": 158, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0093", "ms": 80.89, "pred": [{"start": 35, "end": 47, "label": "PERSON", "score": 0.85}, {"start": 88, "end": 107, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0094", "ms": 61.36, "pred": [{"start": 32, "end": 46, "label": "PERSON", "score": 0.85}, {"start": 96, "end": 108, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0095", "ms": 87.14, "pred": [{"start": 27, "end": 40, "label": "PERSON", "score": 0.85}, {"start": 42, "end": 63, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0096", "ms": 79.7, "pred": [{"start": 31, "end": 39, "label": "PERSON", "score": 0.85}, {"start": 45, "end": 54, "label": "CA_SIN", "score": 1.0}, {"start": 62, "end": 83, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 91, "end": 103, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0097", "ms": 71.34, "pred": [{"start": 29, "end": 39, "label": "PERSON", "score": 0.85}, {"start": 45, "end": 56, "label": "CA_SIN", "score": 1.0}]}
+{"id": "std-0098", "ms": 78.2, "pred": [{"start": 55, "end": 68, "label": "PERSON", "score": 0.85}, {"start": 75, "end": 87, "label": "CA_OHIP", "score": 1.0}, {"start": 105, "end": 114, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0099", "ms": 70.17, "pred": [{"start": 9, "end": 23, "label": "PERSON", "score": 0.85}, {"start": 50, "end": 69, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0100", "ms": 70.58, "pred": [{"start": 19, "end": 29, "label": "PERSON", "score": 0.85}, {"start": 45, "end": 60, "label": "CA_OHIP", "score": 1.0}, {"start": 68, "end": 80, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0101", "ms": 65.28, "pred": [{"start": 29, "end": 42, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0102", "ms": 80.97, "pred": [{"start": 51, "end": 63, "label": "PERSON", "score": 0.85}, {"start": 82, "end": 97, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0103", "ms": 75.75, "pred": [{"start": 32, "end": 51, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 87, "end": 103, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0104", "ms": 70.34, "pred": [{"start": 51, "end": 65, "label": "PERSON", "score": 0.85}, {"start": 84, "end": 98, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0105", "ms": 76.39, "pred": [{"start": 54, "end": 69, "label": "PERSON", "score": 0.85}, {"start": 87, "end": 101, "label": "STREET_ADDRESS", "score": 0.95}, {"start": 103, "end": 109, "label": "LOCATION", "score": 0.85}, {"start": 111, "end": 113, "label": "LOCATION", "score": 0.85}, {"start": 114, "end": 121, "label": "CA_POSTAL_CODE", "score": 0.95}, {"start": 129, "end": 141, "label": "CA_OHIP", "score": 1.0}]}
+{"id": "std-0106", "ms": 66.9, "pred": [{"start": 30, "end": 45, "label": "PERSON", "score": 0.85}, {"start": 46, "end": 67, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 68, "end": 80, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 83, "end": 97, "label": "PERSON", "score": 0.85}, {"start": 98, "end": 121, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0107", "ms": 64.07, "pred": [{"start": 10, "end": 21, "label": "CA_SIN", "score": 1.0}]}
+{"id": "std-0108", "ms": 69.9, "pred": [{"start": 46, "end": 57, "label": "CA_SIN", "score": 1.0}, {"start": 74, "end": 93, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0109", "ms": 71.51, "pred": [{"start": 57, "end": 72, "label": "PERSON", "score": 0.85}, {"start": 110, "end": 125, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0110", "ms": 90.3, "pred": [{"start": 28, "end": 42, "label": "PERSON", "score": 0.85}, {"start": 72, "end": 84, "label": "CA_OHIP", "score": 1.0}]}
+{"id": "std-0111", "ms": 80.72, "pred": [{"start": 54, "end": 71, "label": "PERSON", "score": 0.85}, {"start": 89, "end": 107, "label": "STREET_ADDRESS", "score": 0.95}, {"start": 109, "end": 117, "label": "LOCATION", "score": 0.85}, {"start": 119, "end": 126, "label": "LOCATION", "score": 0.85}, {"start": 127, "end": 134, "label": "CA_POSTAL_CODE", "score": 0.95}, {"start": 142, "end": 157, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0112", "ms": 61.67, "pred": [{"start": 29, "end": 41, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0113", "ms": 73.43, "pred": [{"start": 24, "end": 36, "label": "PERSON", "score": 0.85}, {"start": 38, "end": 50, "label": "UK_NHS", "score": 1.0}, {"start": 52, "end": 70, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 72, "end": 79, "label": "PERSON", "score": 0.85}, {"start": 81, "end": 93, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 95, "end": 111, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0114", "ms": 61.77, "pred": [{"start": 9, "end": 19, "label": "PERSON", "score": 0.85}, {"start": 46, "end": 65, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0115", "ms": 59.54, "pred": [{"start": 33, "end": 52, "label": "PERSON", "score": 0.85}, {"start": 54, "end": 68, "label": "PERSON", "score": 0.85}, {"start": 78, "end": 92, "label": "PERSON", "score": 0.85}, {"start": 111, "end": 129, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0116", "ms": 99.97, "pred": []}
+{"id": "std-0117", "ms": 101.42, "pred": [{"start": 40, "end": 51, "label": "PERSON", "score": 0.85}, {"start": 64, "end": 75, "label": "CA_SIN", "score": 1.0}, {"start": 93, "end": 108, "label": "STREET_ADDRESS", "score": 0.6}, {"start": 110, "end": 119, "label": "LOCATION", "score": 0.85}, {"start": 121, "end": 123, "label": "LOCATION", "score": 0.85}, {"start": 124, "end": 130, "label": "CA_POSTAL_CODE", "score": 0.6}]}
+{"id": "std-0118", "ms": 62.98, "pred": [{"start": 29, "end": 42, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0119", "ms": 58.32, "pred": [{"start": 11, "end": 21, "label": "PERSON", "score": 0.85}, {"start": 42, "end": 57, "label": "CA_OHIP", "score": 1.0}]}
+{"id": "std-0120", "ms": 58.25, "pred": [{"start": 29, "end": 44, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0121", "ms": 61.34, "pred": [{"start": 19, "end": 31, "label": "PERSON", "score": 0.85}, {"start": 47, "end": 59, "label": "CA_OHIP", "score": 1.0}, {"start": 67, "end": 79, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0122", "ms": 51.41, "pred": [{"start": 31, "end": 45, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0123", "ms": 60.16, "pred": [{"start": 32, "end": 46, "label": "PERSON", "score": 0.85}, {"start": 101, "end": 113, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0124", "ms": 74.76, "pred": [{"start": 24, "end": 38, "label": "PERSON", "score": 0.85}, {"start": 40, "end": 52, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 54, "end": 82, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 84, "end": 92, "label": "PERSON", "score": 0.85}, {"start": 94, "end": 106, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 108, "end": 125, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0125", "ms": 64.95, "pred": [{"start": 46, "end": 55, "label": "CA_SIN", "score": 1.0}, {"start": 72, "end": 96, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0126", "ms": 63.92, "pred": [{"start": 28, "end": 40, "label": "PERSON", "score": 0.85}, {"start": 70, "end": 82, "label": "CA_OHIP", "score": 1.0}]}
+{"id": "std-0127", "ms": 45.85, "pred": []}
+{"id": "std-0128", "ms": 62.95, "pred": [{"start": 19, "end": 29, "label": "PERSON", "score": 0.85}, {"start": 31, "end": 46, "label": "STREET_ADDRESS", "score": 0.95}, {"start": 48, "end": 57, "label": "LOCATION", "score": 0.85}, {"start": 59, "end": 66, "label": "LOCATION", "score": 0.85}, {"start": 67, "end": 74, "label": "CA_POSTAL_CODE", "score": 0.95}, {"start": 84, "end": 99, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0129", "ms": 58.75, "pred": [{"start": 42, "end": 51, "label": "PERSON", "score": 0.85}, {"start": 53, "end": 70, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0130", "ms": 102.96, "pred": [{"start": 11, "end": 26, "label": "PERSON", "score": 0.85}, {"start": 47, "end": 62, "label": "CA_OHIP", "score": 1.0}]}
+{"id": "std-0131", "ms": 99.84, "pred": [{"start": 27, "end": 41, "label": "PERSON", "score": 0.85}, {"start": 43, "end": 70, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0132", "ms": 78.7, "pred": [{"start": 37, "end": 48, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0133", "ms": 62.21, "pred": [{"start": 29, "end": 44, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0134", "ms": 51.39, "pred": []}
+{"id": "std-0135", "ms": 56.97, "pred": []}
+{"id": "std-0136", "ms": 70.62, "pred": [{"start": 10, "end": 21, "label": "CA_SIN", "score": 1.0}]}
+{"id": "std-0137", "ms": 70.56, "pred": [{"start": 28, "end": 44, "label": "PERSON", "score": 0.85}, {"start": 74, "end": 89, "label": "CA_OHIP", "score": 1.0}]}
+{"id": "std-0138", "ms": 56.5, "pred": [{"start": 31, "end": 46, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0139", "ms": 68.75, "pred": [{"start": 34, "end": 48, "label": "PERSON", "score": 0.85}, {"start": 107, "end": 126, "label": "STREET_ADDRESS", "score": 0.95}, {"start": 128, "end": 136, "label": "LOCATION", "score": 0.85}, {"start": 137, "end": 143, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0140", "ms": 67.15, "pred": [{"start": 35, "end": 53, "label": "STREET_ADDRESS", "score": 0.95}, {"start": 55, "end": 64, "label": "LOCATION", "score": 0.85}, {"start": 66, "end": 68, "label": "LOCATION", "score": 0.85}, {"start": 69, "end": 76, "label": "CA_POSTAL_CODE", "score": 0.6}, {"start": 86, "end": 98, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0141", "ms": 78.88, "pred": [{"start": 40, "end": 55, "label": "PERSON", "score": 0.85}, {"start": 68, "end": 79, "label": "CA_SIN", "score": 1.0}, {"start": 97, "end": 119, "label": "STREET_ADDRESS", "score": 0.6}, {"start": 121, "end": 132, "label": "LOCATION", "score": 0.85}, {"start": 134, "end": 141, "label": "LOCATION", "score": 0.85}, {"start": 142, "end": 148, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0142", "ms": 63.37, "pred": [{"start": 56, "end": 68, "label": "PERSON", "score": 0.85}, {"start": 109, "end": 121, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0143", "ms": 68.33, "pred": [{"start": 46, "end": 57, "label": "CA_SIN", "score": 1.0}, {"start": 74, "end": 99, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0144", "ms": 65.28, "pred": [{"start": 55, "end": 67, "label": "PERSON", "score": 0.85}, {"start": 74, "end": 84, "label": "CA_OHIP", "score": 1.0}, {"start": 102, "end": 119, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0145", "ms": 64.8, "pred": [{"start": 34, "end": 49, "label": "PERSON", "score": 0.85}, {"start": 108, "end": 122, "label": "STREET_ADDRESS", "score": 0.95}, {"start": 124, "end": 132, "label": "LOCATION", "score": 0.85}, {"start": 133, "end": 140, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0146", "ms": 61.43, "pred": [{"start": 35, "end": 44, "label": "PERSON", "score": 0.85}, {"start": 85, "end": 101, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0147", "ms": 71.26, "pred": [{"start": 34, "end": 44, "label": "PERSON", "score": 0.85}, {"start": 103, "end": 133, "label": "STREET_ADDRESS", "score": 0.95}, {"start": 135, "end": 141, "label": "LOCATION", "score": 0.85}, {"start": 142, "end": 149, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0148", "ms": 60.19, "pred": []}
+{"id": "std-0149", "ms": 67.03, "pred": [{"start": 30, "end": 43, "label": "PERSON", "score": 0.85}, {"start": 44, "end": 68, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 69, "end": 84, "label": "PHONE_NUMBER", "score": 1.0}, {"start": 87, "end": 99, "label": "PERSON", "score": 0.85}, {"start": 100, "end": 123, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0150", "ms": 61.98, "pred": [{"start": 10, "end": 21, "label": "CA_SIN", "score": 1.0}]}
+{"id": "std-0151", "ms": 65.17, "pred": [{"start": 46, "end": 57, "label": "CA_SIN", "score": 1.0}, {"start": 74, "end": 92, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0152", "ms": 64.39, "pred": [{"start": 10, "end": 21, "label": "CA_SIN", "score": 1.0}]}
+{"id": "std-0153", "ms": 51.21, "pred": []}
+{"id": "std-0154", "ms": 67.37, "pred": [{"start": 29, "end": 41, "label": "PERSON", "score": 0.85}, {"start": 47, "end": 58, "label": "CA_SIN", "score": 1.0}]}
+{"id": "std-0155", "ms": 66.81, "pred": [{"start": 32, "end": 56, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 92, "end": 108, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0156", "ms": 61.8, "pred": [{"start": 35, "end": 48, "label": "PERSON", "score": 0.85}, {"start": 89, "end": 108, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0157", "ms": 72.49, "pred": [{"start": 40, "end": 51, "label": "PERSON", "score": 0.85}, {"start": 64, "end": 75, "label": "CA_SIN", "score": 1.0}, {"start": 93, "end": 110, "label": "STREET_ADDRESS", "score": 0.6}, {"start": 112, "end": 121, "label": "LOCATION", "score": 0.85}, {"start": 123, "end": 130, "label": "LOCATION", "score": 0.85}, {"start": 131, "end": 138, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0158", "ms": 58.06, "pred": [{"start": 38, "end": 58, "label": "PERSON", "score": 0.85}, {"start": 83, "end": 95, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0159", "ms": 70.4, "pred": [{"start": 28, "end": 46, "label": "PERSON", "score": 0.85}, {"start": 76, "end": 91, "label": "CA_OHIP", "score": 1.0}]}
+{"id": "std-0160", "ms": 63.06, "pred": [{"start": 19, "end": 38, "label": "CREDIT_CARD", "score": 1.0}, {"start": 52, "end": 63, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0161", "ms": 60.04, "pred": [{"start": 38, "end": 55, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 81, "end": 93, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0162", "ms": 65.46, "pred": [{"start": 26, "end": 35, "label": "PERSON", "score": 0.85}, {"start": 99, "end": 106, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0163", "ms": 70.75, "pred": [{"start": 27, "end": 40, "label": "PERSON", "score": 0.85}, {"start": 42, "end": 64, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0164", "ms": 62.02, "pred": [{"start": 31, "end": 42, "label": "PERSON", "score": 0.85}, {"start": 46, "end": 70, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 98, "end": 112, "label": "STREET_ADDRESS", "score": 0.6}]}
+{"id": "std-0165", "ms": 61.32, "pred": [{"start": 32, "end": 44, "label": "PERSON", "score": 0.85}, {"start": 95, "end": 110, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0166", "ms": 62.33, "pred": [{"start": 26, "end": 37, "label": "PERSON", "score": 0.85}, {"start": 101, "end": 108, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0167", "ms": 60.1, "pred": [{"start": 11, "end": 26, "label": "PERSON", "score": 0.85}, {"start": 47, "end": 59, "label": "CA_OHIP", "score": 1.0}]}
+{"id": "std-0168", "ms": 53.48, "pred": [{"start": 29, "end": 36, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0169", "ms": 61.89, "pred": [{"start": 29, "end": 41, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0170", "ms": 67.97, "pred": [{"start": 55, "end": 65, "label": "PERSON", "score": 0.85}, {"start": 72, "end": 87, "label": "CA_OHIP", "score": 1.0}, {"start": 105, "end": 118, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0171", "ms": 56.92, "pred": [{"start": 45, "end": 52, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0172", "ms": 56.66, "pred": [{"start": 35, "end": 46, "label": "LOCATION", "score": 0.85}]}
+{"id": "std-0173", "ms": 69.7, "pred": [{"start": 44, "end": 67, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 68, "end": 82, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 85, "end": 97, "label": "PERSON", "score": 0.85}, {"start": 98, "end": 119, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0174", "ms": 82.1, "pred": [{"start": 54, "end": 62, "label": "PERSON", "score": 0.85}, {"start": 80, "end": 96, "label": "STREET_ADDRESS", "score": 0.95}, {"start": 98, "end": 109, "label": "LOCATION", "score": 0.85}, {"start": 111, "end": 113, "label": "LOCATION", "score": 0.85}, {"start": 114, "end": 120, "label": "CA_POSTAL_CODE", "score": 0.95}, {"start": 128, "end": 140, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0175", "ms": 93.51, "pred": [{"start": 35, "end": 43, "label": "PERSON", "score": 0.85}, {"start": 84, "end": 100, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0176", "ms": 79.76, "pred": [{"start": 28, "end": 40, "label": "PERSON", "score": 0.85}, {"start": 70, "end": 82, "label": "CA_OHIP", "score": 1.0}]}
+{"id": "std-0177", "ms": 65.89, "pred": [{"start": 9, "end": 18, "label": "PERSON", "score": 0.85}, {"start": 45, "end": 64, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0178", "ms": 62.09, "pred": [{"start": 38, "end": 56, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 82, "end": 94, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0179", "ms": 61.06, "pred": [{"start": 38, "end": 44, "label": "PERSON", "score": 0.85}, {"start": 69, "end": 81, "label": "UK_NHS", "score": 1.0}]}
+{"id": "std-0180", "ms": 69.49, "pred": [{"start": 27, "end": 38, "label": "PERSON", "score": 0.85}, {"start": 40, "end": 61, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0181", "ms": 52.79, "pred": []}
+{"id": "std-0182", "ms": 71.35, "pred": [{"start": 40, "end": 54, "label": "PERSON", "score": 0.85}, {"start": 67, "end": 76, "label": "CA_SIN", "score": 1.0}, {"start": 94, "end": 118, "label": "STREET_ADDRESS", "score": 0.6}, {"start": 120, "end": 129, "label": "LOCATION", "score": 0.85}, {"start": 131, "end": 133, "label": "LOCATION", "score": 0.85}, {"start": 134, "end": 140, "label": "CA_POSTAL_CODE", "score": 0.6}]}
+{"id": "std-0183", "ms": 64.35, "pred": [{"start": 19, "end": 32, "label": "PERSON", "score": 0.85}, {"start": 48, "end": 63, "label": "CA_OHIP", "score": 1.0}, {"start": 71, "end": 83, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0184", "ms": 72.02, "pred": [{"start": 27, "end": 45, "label": "PERSON", "score": 0.85}, {"start": 47, "end": 67, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0185", "ms": 67.52, "pred": [{"start": 46, "end": 55, "label": "CA_SIN", "score": 1.0}, {"start": 72, "end": 92, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0186", "ms": 65.14, "pred": [{"start": 26, "end": 42, "label": "PERSON", "score": 0.85}, {"start": 106, "end": 113, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0187", "ms": 64.11, "pred": [{"start": 35, "end": 49, "label": "PERSON", "score": 0.85}, {"start": 90, "end": 109, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0188", "ms": 64.23, "pred": [{"start": 19, "end": 38, "label": "CREDIT_CARD", "score": 1.0}, {"start": 52, "end": 64, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0189", "ms": 60.35, "pred": [{"start": 35, "end": 48, "label": "PERSON", "score": 0.85}, {"start": 89, "end": 105, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0190", "ms": 52.05, "pred": [{"start": 31, "end": 44, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0191", "ms": 85.45, "pred": [{"start": 28, "end": 43, "label": "PERSON", "score": 0.85}, {"start": 73, "end": 88, "label": "CA_OHIP", "score": 1.0}]}
+{"id": "std-0192", "ms": 64.87, "pred": [{"start": 45, "end": 52, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0193", "ms": 62.13, "pred": [{"start": 33, "end": 42, "label": "PERSON", "score": 0.85}, {"start": 44, "end": 54, "label": "PERSON", "score": 0.85}, {"start": 64, "end": 74, "label": "PERSON", "score": 0.85}, {"start": 93, "end": 112, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0194", "ms": 75.13, "pred": [{"start": 54, "end": 71, "label": "PERSON", "score": 0.85}, {"start": 89, "end": 105, "label": "STREET_ADDRESS", "score": 0.95}, {"start": 107, "end": 118, "label": "LOCATION", "score": 0.85}, {"start": 120, "end": 122, "label": "LOCATION", "score": 0.85}, {"start": 123, "end": 129, "label": "CA_POSTAL_CODE", "score": 0.95}, {"start": 137, "end": 151, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0195", "ms": 56.47, "pred": [{"start": 45, "end": 51, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0196", "ms": 69.51, "pred": [{"start": 40, "end": 63, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 64, "end": 76, "label": "UK_NHS", "score": 1.0}, {"start": 79, "end": 96, "label": "PERSON", "score": 0.85}, {"start": 97, "end": 120, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0197", "ms": 63.72, "pred": [{"start": 37, "end": 52, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0198", "ms": 84.7, "pred": [{"start": 31, "end": 43, "label": "PERSON", "score": 0.85}, {"start": 47, "end": 65, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 93, "end": 112, "label": "STREET_ADDRESS", "score": 0.6}]}
+{"id": "std-0199", "ms": 80.54, "pred": [{"start": 33, "end": 46, "label": "PERSON", "score": 0.85}, {"start": 48, "end": 63, "label": "PERSON", "score": 0.85}, {"start": 73, "end": 88, "label": "PERSON", "score": 0.85}, {"start": 107, "end": 127, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0200", "ms": 73.93, "pred": [{"start": 38, "end": 50, "label": "PERSON", "score": 0.85}, {"start": 75, "end": 87, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0201", "ms": 54.94, "pred": [{"start": 37, "end": 48, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0202", "ms": 66.21, "pred": [{"start": 34, "end": 45, "label": "PERSON", "score": 0.85}, {"start": 104, "end": 127, "label": "STREET_ADDRESS", "score": 0.95}, {"start": 129, "end": 135, "label": "LOCATION", "score": 0.85}, {"start": 136, "end": 143, "label": "CA_POSTAL_CODE", "score": 0.6}]}
+{"id": "std-0203", "ms": 55.18, "pred": [{"start": 45, "end": 51, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0204", "ms": 55.3, "pred": [{"start": 29, "end": 45, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0205", "ms": 85.26, "pred": [{"start": 32, "end": 41, "label": "PERSON", "score": 0.85}, {"start": 95, "end": 107, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0206", "ms": 64.14, "pred": [{"start": 30, "end": 38, "label": "PERSON", "score": 0.85}, {"start": 39, "end": 54, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 55, "end": 70, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 73, "end": 87, "label": "PERSON", "score": 0.85}, {"start": 88, "end": 108, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0207", "ms": 63.13, "pred": [{"start": 26, "end": 38, "label": "PERSON", "score": 0.85}, {"start": 102, "end": 108, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0208", "ms": 66.73, "pred": [{"start": 19, "end": 31, "label": "PERSON", "score": 0.85}, {"start": 47, "end": 57, "label": "CA_OHIP", "score": 1.0}, {"start": 65, "end": 77, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0209", "ms": 67.64, "pred": [{"start": 19, "end": 34, "label": "PERSON", "score": 0.85}, {"start": 36, "end": 60, "label": "STREET_ADDRESS", "score": 0.95}, {"start": 62, "end": 71, "label": "LOCATION", "score": 0.85}, {"start": 76, "end": 82, "label": "CA_POSTAL_CODE", "score": 0.6}, {"start": 92, "end": 104, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0210", "ms": 64.81, "pred": [{"start": 42, "end": 58, "label": "PERSON", "score": 0.85}, {"start": 68, "end": 90, "label": "STREET_ADDRESS", "score": 0.6}]}
+{"id": "std-0211", "ms": 71.28, "pred": [{"start": 29, "end": 41, "label": "PERSON", "score": 0.85}, {"start": 47, "end": 58, "label": "CA_SIN", "score": 1.0}]}
+{"id": "std-0212", "ms": 72.66, "pred": [{"start": 31, "end": 41, "label": "PERSON", "score": 0.85}, {"start": 47, "end": 58, "label": "CA_SIN", "score": 1.0}, {"start": 66, "end": 87, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 95, "end": 107, "label": "CA_OHIP", "score": 0.75}]}
+{"id": "std-0213", "ms": 66.25, "pred": [{"start": 19, "end": 31, "label": "PERSON", "score": 0.85}, {"start": 47, "end": 59, "label": "CA_OHIP", "score": 1.0}, {"start": 67, "end": 79, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0214", "ms": 68.15, "pred": [{"start": 51, "end": 64, "label": "PERSON", "score": 0.85}, {"start": 83, "end": 95, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0215", "ms": 65.41, "pred": [{"start": 26, "end": 33, "label": "PERSON", "score": 0.85}, {"start": 48, "end": 56, "label": "LOCATION", "score": 0.85}, {"start": 79, "end": 91, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 95, "end": 111, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0216", "ms": 59.93, "pred": [{"start": 19, "end": 38, "label": "CREDIT_CARD", "score": 1.0}, {"start": 52, "end": 66, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0217", "ms": 70.39, "pred": [{"start": 28, "end": 43, "label": "PERSON", "score": 0.85}, {"start": 73, "end": 88, "label": "CA_OHIP", "score": 1.0}]}
+{"id": "std-0218", "ms": 66.76, "pred": [{"start": 38, "end": 55, "label": "PERSON", "score": 0.85}, {"start": 80, "end": 94, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0219", "ms": 61.03, "pred": [{"start": 38, "end": 56, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 82, "end": 97, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0220", "ms": 64.76, "pred": [{"start": 52, "end": 64, "label": "PERSON", "score": 0.85}, {"start": 107, "end": 119, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0221", "ms": 61.43, "pred": [{"start": 29, "end": 41, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0222", "ms": 85.24, "pred": [{"start": 24, "end": 40, "label": "PERSON", "score": 0.85}, {"start": 42, "end": 56, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 58, "end": 81, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 83, "end": 101, "label": "PERSON", "score": 0.85}, {"start": 103, "end": 115, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 117, "end": 141, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0223", "ms": 63.8, "pred": [{"start": 32, "end": 42, "label": "PERSON", "score": 0.85}, {"start": 94, "end": 106, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0224", "ms": 65.55, "pred": [{"start": 32, "end": 49, "label": "PERSON", "score": 0.85}, {"start": 99, "end": 114, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0225", "ms": 65.78, "pred": [{"start": 33, "end": 44, "label": "PERSON", "score": 0.85}, {"start": 46, "end": 59, "label": "PERSON", "score": 0.85}, {"start": 69, "end": 82, "label": "PERSON", "score": 0.85}, {"start": 101, "end": 125, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0226", "ms": 66.96, "pred": [{"start": 33, "end": 44, "label": "PERSON", "score": 0.85}, {"start": 46, "end": 61, "label": "PERSON", "score": 0.85}, {"start": 71, "end": 86, "label": "PERSON", "score": 0.85}, {"start": 105, "end": 126, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0227", "ms": 62.62, "pred": [{"start": 35, "end": 46, "label": "LOCATION", "score": 0.85}]}
+{"id": "std-0228", "ms": 69.28, "pred": [{"start": 19, "end": 33, "label": "PERSON", "score": 0.85}, {"start": 35, "end": 52, "label": "STREET_ADDRESS", "score": 0.95}, {"start": 54, "end": 60, "label": "LOCATION", "score": 0.85}, {"start": 62, "end": 69, "label": "LOCATION", "score": 0.85}, {"start": 70, "end": 76, "label": "CA_POSTAL_CODE", "score": 0.95}, {"start": 86, "end": 100, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0229", "ms": 54.88, "pred": [{"start": 29, "end": 44, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0230", "ms": 78.55, "pred": [{"start": 24, "end": 37, "label": "PERSON", "score": 0.85}, {"start": 39, "end": 51, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 53, "end": 75, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 77, "end": 89, "label": "PERSON", "score": 0.85}, {"start": 91, "end": 103, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 105, "end": 121, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0231", "ms": 75.98, "pred": [{"start": 24, "end": 38, "label": "PERSON", "score": 0.85}, {"start": 40, "end": 52, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 54, "end": 72, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 74, "end": 88, "label": "PERSON", "score": 0.85}, {"start": 90, "end": 102, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 104, "end": 124, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0232", "ms": 54.16, "pred": []}
+{"id": "std-0233", "ms": 62.42, "pred": [{"start": 26, "end": 38, "label": "PERSON", "score": 0.85}, {"start": 53, "end": 59, "label": "LOCATION", "score": 0.85}, {"start": 82, "end": 94, "label": "UK_NHS", "score": 1.0}, {"start": 98, "end": 116, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0234", "ms": 69.46, "pred": [{"start": 29, "end": 43, "label": "PERSON", "score": 0.85}, {"start": 49, "end": 60, "label": "CA_SIN", "score": 1.0}]}
+{"id": "std-0235", "ms": 58.75, "pred": [{"start": 19, "end": 30, "label": "PERSON", "score": 0.85}, {"start": 46, "end": 56, "label": "CA_OHIP", "score": 1.0}, {"start": 64, "end": 76, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0236", "ms": 69.19, "pred": [{"start": 30, "end": 40, "label": "PERSON", "score": 0.85}, {"start": 41, "end": 56, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 57, "end": 72, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 75, "end": 87, "label": "PERSON", "score": 0.85}, {"start": 88, "end": 102, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0237", "ms": 58.78, "pred": [{"start": 19, "end": 35, "label": "CREDIT_CARD", "score": 1.0}, {"start": 49, "end": 57, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0238", "ms": 56.45, "pred": [{"start": 19, "end": 35, "label": "CREDIT_CARD", "score": 1.0}, {"start": 49, "end": 62, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0239", "ms": 59.12, "pred": [{"start": 9, "end": 21, "label": "PERSON", "score": 0.85}, {"start": 48, "end": 67, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0240", "ms": 61.08, "pred": [{"start": 42, "end": 54, "label": "PERSON", "score": 0.85}, {"start": 56, "end": 79, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0241", "ms": 57.27, "pred": [{"start": 29, "end": 42, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0242", "ms": 59.29, "pred": [{"start": 58, "end": 72, "label": "PERSON", "score": 0.85}, {"start": 110, "end": 122, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0243", "ms": 78.79, "pred": [{"start": 24, "end": 39, "label": "PERSON", "score": 0.85}, {"start": 41, "end": 55, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 57, "end": 82, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 84, "end": 99, "label": "PERSON", "score": 0.85}, {"start": 101, "end": 115, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 117, "end": 142, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0244", "ms": 88.31, "pred": [{"start": 40, "end": 52, "label": "PERSON", "score": 0.85}, {"start": 65, "end": 74, "label": "CA_SIN", "score": 1.0}, {"start": 92, "end": 113, "label": "STREET_ADDRESS", "score": 0.6}, {"start": 115, "end": 123, "label": "LOCATION", "score": 0.85}, {"start": 125, "end": 132, "label": "LOCATION", "score": 0.85}, {"start": 133, "end": 140, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0245", "ms": 59.3, "pred": [{"start": 11, "end": 24, "label": "PERSON", "score": 0.85}, {"start": 45, "end": 57, "label": "CA_OHIP", "score": 1.0}]}
+{"id": "std-0246", "ms": 63.01, "pred": [{"start": 38, "end": 48, "label": "PERSON", "score": 0.85}, {"start": 73, "end": 87, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0247", "ms": 66.76, "pred": [{"start": 42, "end": 57, "label": "PERSON", "score": 0.85}, {"start": 59, "end": 73, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0248", "ms": 61.66, "pred": [{"start": 31, "end": 44, "label": "PERSON", "score": 0.85}, {"start": 48, "end": 71, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 99, "end": 113, "label": "STREET_ADDRESS", "score": 0.6}]}
+{"id": "std-0249", "ms": 65.97, "pred": [{"start": 34, "end": 47, "label": "PERSON", "score": 0.85}, {"start": 106, "end": 134, "label": "STREET_ADDRESS", "score": 0.95}, {"start": 136, "end": 143, "label": "LOCATION", "score": 0.85}, {"start": 144, "end": 151, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0250", "ms": 64.9, "pred": [{"start": 9, "end": 17, "label": "PERSON", "score": 0.85}, {"start": 44, "end": 63, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0251", "ms": 85.36, "pred": [{"start": 34, "end": 45, "label": "PERSON", "score": 0.85}, {"start": 104, "end": 132, "label": "STREET_ADDRESS", "score": 0.95}, {"start": 134, "end": 142, "label": "LOCATION", "score": 0.85}, {"start": 143, "end": 150, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0252", "ms": 65.98, "pred": [{"start": 46, "end": 57, "label": "CA_SIN", "score": 1.0}, {"start": 74, "end": 98, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0253", "ms": 61.25, "pred": [{"start": 30, "end": 46, "label": "PERSON", "score": 0.85}, {"start": 47, "end": 70, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 71, "end": 83, "label": "CA_OHIP", "score": 0.65}, {"start": 86, "end": 101, "label": "PERSON", "score": 0.85}, {"start": 102, "end": 121, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0254", "ms": 58.91, "pred": [{"start": 26, "end": 34, "label": "PERSON", "score": 0.85}, {"start": 98, "end": 105, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0255", "ms": 73.37, "pred": [{"start": 55, "end": 67, "label": "PERSON", "score": 0.85}, {"start": 74, "end": 89, "label": "CA_OHIP", "score": 1.0}, {"start": 107, "end": 118, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0256", "ms": 68.61, "pred": [{"start": 19, "end": 38, "label": "CREDIT_CARD", "score": 1.0}, {"start": 52, "end": 65, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0257", "ms": 54.19, "pred": []}
+{"id": "std-0258", "ms": 59.17, "pred": []}
+{"id": "std-0259", "ms": 63.58, "pred": [{"start": 26, "end": 38, "label": "PERSON", "score": 0.85}, {"start": 102, "end": 108, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0260", "ms": 66.24, "pred": [{"start": 32, "end": 44, "label": "PERSON", "score": 0.85}, {"start": 99, "end": 113, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0261", "ms": 64.73, "pred": []}
+{"id": "std-0262", "ms": 62.34, "pred": [{"start": 31, "end": 46, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0263", "ms": 81.89, "pred": [{"start": 35, "end": 39, "label": "PERSON", "score": 0.85}, {"start": 40, "end": 61, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 62, "end": 77, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 80, "end": 100, "label": "PERSON", "score": 0.85}, {"start": 101, "end": 122, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0264", "ms": 79.31, "pred": [{"start": 54, "end": 69, "label": "PERSON", "score": 0.85}, {"start": 87, "end": 111, "label": "STREET_ADDRESS", "score": 0.95}, {"start": 113, "end": 121, "label": "LOCATION", "score": 0.85}, {"start": 123, "end": 130, "label": "LOCATION", "score": 0.85}, {"start": 131, "end": 137, "label": "CA_POSTAL_CODE", "score": 0.95}, {"start": 145, "end": 157, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0265", "ms": 59.53, "pred": [{"start": 9, "end": 22, "label": "PERSON", "score": 0.85}, {"start": 49, "end": 68, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0266", "ms": 72.07, "pred": [{"start": 19, "end": 38, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0267", "ms": 76.06, "pred": [{"start": 31, "end": 43, "label": "PERSON", "score": 0.85}, {"start": 49, "end": 58, "label": "CA_SIN", "score": 1.0}, {"start": 66, "end": 89, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 97, "end": 109, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0268", "ms": 63.43, "pred": [{"start": 19, "end": 35, "label": "PERSON", "score": 0.85}, {"start": 51, "end": 63, "label": "CA_OHIP", "score": 1.0}, {"start": 71, "end": 83, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0269", "ms": 67.47, "pred": [{"start": 57, "end": 68, "label": "PERSON", "score": 0.85}, {"start": 106, "end": 120, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0270", "ms": 56.48, "pred": [{"start": 45, "end": 52, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0271", "ms": 64.93, "pred": [{"start": 29, "end": 43, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0272", "ms": 73.85, "pred": [{"start": 27, "end": 47, "label": "PERSON", "score": 0.85}, {"start": 49, "end": 69, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0273", "ms": 58.11, "pred": [{"start": 45, "end": 51, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0274", "ms": 64.78, "pred": [{"start": 26, "end": 42, "label": "PERSON", "score": 0.85}, {"start": 106, "end": 113, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0275", "ms": 78.06, "pred": [{"start": 42, "end": 63, "label": "PERSON", "score": 0.85}, {"start": 65, "end": 92, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0276", "ms": 74.44, "pred": [{"start": 27, "end": 41, "label": "PERSON", "score": 0.85}, {"start": 43, "end": 70, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0277", "ms": 68.15, "pred": [{"start": 55, "end": 66, "label": "PERSON", "score": 0.85}, {"start": 73, "end": 83, "label": "CA_OHIP", "score": 1.0}, {"start": 101, "end": 116, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0278", "ms": 71.11, "pred": [{"start": 55, "end": 69, "label": "PERSON", "score": 0.85}, {"start": 111, "end": 123, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0279", "ms": 66.94, "pred": [{"start": 46, "end": 57, "label": "CA_SIN", "score": 1.0}, {"start": 74, "end": 93, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0280", "ms": 67.9, "pred": [{"start": 31, "end": 43, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0281", "ms": 77.95, "pred": [{"start": 24, "end": 35, "label": "PERSON", "score": 0.85}, {"start": 37, "end": 49, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 51, "end": 75, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 77, "end": 92, "label": "PERSON", "score": 0.85}, {"start": 94, "end": 106, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 108, "end": 130, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0282", "ms": 61.5, "pred": [{"start": 29, "end": 43, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0283", "ms": 57.99, "pred": [{"start": 45, "end": 52, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0284", "ms": 73.31, "pred": [{"start": 54, "end": 66, "label": "PERSON", "score": 0.85}, {"start": 84, "end": 102, "label": "STREET_ADDRESS", "score": 0.95}, {"start": 104, "end": 115, "label": "LOCATION", "score": 0.85}, {"start": 117, "end": 124, "label": "LOCATION", "score": 0.85}, {"start": 125, "end": 131, "label": "CA_POSTAL_CODE", "score": 0.95}, {"start": 139, "end": 151, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0285", "ms": 62.49, "pred": [{"start": 29, "end": 43, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0286", "ms": 75.56, "pred": [{"start": 32, "end": 56, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 92, "end": 111, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0287", "ms": 67.54, "pred": [{"start": 30, "end": 44, "label": "PERSON", "score": 0.85}, {"start": 45, "end": 63, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 64, "end": 76, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 79, "end": 93, "label": "PERSON", "score": 0.85}, {"start": 94, "end": 113, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0288", "ms": 66.86, "pred": [{"start": 19, "end": 34, "label": "PERSON", "score": 0.85}, {"start": 36, "end": 52, "label": "STREET_ADDRESS", "score": 0.95}, {"start": 54, "end": 60, "label": "LOCATION", "score": 0.85}, {"start": 62, "end": 64, "label": "LOCATION", "score": 0.85}, {"start": 65, "end": 72, "label": "CA_POSTAL_CODE", "score": 0.6}, {"start": 82, "end": 94, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0289", "ms": 58.69, "pred": [{"start": 29, "end": 49, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0290", "ms": 63.25, "pred": [{"start": 9, "end": 21, "label": "PERSON", "score": 0.85}, {"start": 48, "end": 67, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0291", "ms": 71.15, "pred": [{"start": 55, "end": 66, "label": "PERSON", "score": 0.85}, {"start": 73, "end": 85, "label": "CA_OHIP", "score": 1.0}, {"start": 103, "end": 117, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0292", "ms": 69.08, "pred": [{"start": 19, "end": 31, "label": "PERSON", "score": 0.85}, {"start": 47, "end": 62, "label": "CA_OHIP", "score": 1.0}, {"start": 70, "end": 84, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0293", "ms": 66.4, "pred": [{"start": 31, "end": 45, "label": "PERSON", "score": 0.85}, {"start": 49, "end": 66, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 94, "end": 118, "label": "STREET_ADDRESS", "score": 0.6}]}
+{"id": "std-0294", "ms": 54.63, "pred": [{"start": 31, "end": 43, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0295", "ms": 87.49, "pred": [{"start": 32, "end": 46, "label": "PERSON", "score": 0.85}, {"start": 96, "end": 108, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0296", "ms": 69.67, "pred": [{"start": 37, "end": 47, "label": "PERSON", "score": 0.85}, {"start": 48, "end": 77, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 78, "end": 90, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 93, "end": 103, "label": "PERSON", "score": 0.85}, {"start": 104, "end": 125, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0297", "ms": 96.13, "pred": [{"start": 32, "end": 47, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 83, "end": 102, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0298", "ms": 79.33, "pred": [{"start": 27, "end": 41, "label": "PERSON", "score": 0.85}, {"start": 43, "end": 64, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0299", "ms": 65.76, "pred": [{"start": 51, "end": 67, "label": "PERSON", "score": 0.85}, {"start": 86, "end": 98, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0300", "ms": 72.96, "pred": []}
+{"id": "std-0301", "ms": 57.07, "pred": [{"start": 45, "end": 51, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0302", "ms": 59.35, "pred": [{"start": 11, "end": 24, "label": "PERSON", "score": 0.85}, {"start": 45, "end": 57, "label": "CA_OHIP", "score": 1.0}]}
+{"id": "std-0303", "ms": 75.35, "pred": [{"start": 24, "end": 33, "label": "PERSON", "score": 0.85}, {"start": 35, "end": 47, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 49, "end": 71, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 73, "end": 83, "label": "PERSON", "score": 0.85}, {"start": 85, "end": 99, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 101, "end": 115, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0304", "ms": 55.47, "pred": [{"start": 45, "end": 52, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0305", "ms": 59.54, "pred": [{"start": 32, "end": 45, "label": "PERSON", "score": 0.85}, {"start": 100, "end": 115, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0306", "ms": 59.46, "pred": [{"start": 9, "end": 24, "label": "PERSON", "score": 0.85}, {"start": 51, "end": 70, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0307", "ms": 72.85, "pred": [{"start": 37, "end": 50, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0308", "ms": 93.09, "pred": [{"start": 28, "end": 41, "label": "PERSON", "score": 0.85}, {"start": 71, "end": 83, "label": "CA_OHIP", "score": 1.0}]}
+{"id": "std-0309", "ms": 75.54, "pred": [{"start": 37, "end": 50, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0310", "ms": 67.45, "pred": []}
+{"id": "std-0311", "ms": 66.48, "pred": [{"start": 46, "end": 57, "label": "CA_SIN", "score": 1.0}, {"start": 74, "end": 92, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0312", "ms": 49.75, "pred": []}
+{"id": "std-0313", "ms": 69.17, "pred": [{"start": 26, "end": 44, "label": "PERSON", "score": 0.85}, {"start": 59, "end": 68, "label": "LOCATION", "score": 0.85}, {"start": 91, "end": 106, "label": "PHONE_NUMBER", "score": 1.0}, {"start": 110, "end": 130, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0314", "ms": 75.17, "pred": [{"start": 54, "end": 68, "label": "PERSON", "score": 0.85}, {"start": 86, "end": 102, "label": "STREET_ADDRESS", "score": 0.95}, {"start": 104, "end": 115, "label": "LOCATION", "score": 0.85}, {"start": 117, "end": 119, "label": "LOCATION", "score": 0.85}, {"start": 120, "end": 126, "label": "CA_POSTAL_CODE", "score": 0.95}, {"start": 134, "end": 148, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0315", "ms": 63.53, "pred": []}
+{"id": "std-0316", "ms": 69.07, "pred": [{"start": 19, "end": 38, "label": "CREDIT_CARD", "score": 1.0}, {"start": 52, "end": 66, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0317", "ms": 60.88, "pred": [{"start": 42, "end": 52, "label": "PERSON", "score": 0.85}, {"start": 62, "end": 78, "label": "STREET_ADDRESS", "score": 0.6}]}
+{"id": "std-0318", "ms": 65.7, "pred": [{"start": 55, "end": 64, "label": "PERSON", "score": 0.85}, {"start": 71, "end": 81, "label": "CA_OHIP", "score": 1.0}, {"start": 99, "end": 112, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0319", "ms": 65.06, "pred": [{"start": 46, "end": 55, "label": "CA_SIN", "score": 1.0}, {"start": 72, "end": 92, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0320", "ms": 69.68, "pred": [{"start": 29, "end": 43, "label": "PERSON", "score": 0.85}, {"start": 49, "end": 60, "label": "CA_SIN", "score": 1.0}]}
+{"id": "std-0321", "ms": 59.78, "pred": [{"start": 19, "end": 38, "label": "CREDIT_CARD", "score": 1.0}, {"start": 52, "end": 60, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0322", "ms": 59.41, "pred": [{"start": 11, "end": 27, "label": "PERSON", "score": 0.85}, {"start": 48, "end": 63, "label": "CA_OHIP", "score": 1.0}]}
+{"id": "std-0323", "ms": 60.28, "pred": [{"start": 11, "end": 22, "label": "PERSON", "score": 0.85}, {"start": 43, "end": 55, "label": "CA_OHIP", "score": 1.0}]}
+{"id": "std-0324", "ms": 60.29, "pred": [{"start": 29, "end": 42, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0325", "ms": 66.55, "pred": [{"start": 51, "end": 62, "label": "PERSON", "score": 0.85}, {"start": 81, "end": 93, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0326", "ms": 56.78, "pred": []}
+{"id": "std-0327", "ms": 65.85, "pred": [{"start": 55, "end": 65, "label": "PERSON", "score": 0.85}, {"start": 72, "end": 82, "label": "CA_OHIP", "score": 1.0}, {"start": 100, "end": 112, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0328", "ms": 53.79, "pred": [{"start": 31, "end": 47, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0329", "ms": 60.33, "pred": [{"start": 42, "end": 53, "label": "PERSON", "score": 0.85}, {"start": 55, "end": 74, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0330", "ms": 67.17, "pred": [{"start": 10, "end": 21, "label": "CA_SIN", "score": 1.0}]}
+{"id": "std-0331", "ms": 68.75, "pred": [{"start": 46, "end": 57, "label": "CA_SIN", "score": 1.0}, {"start": 74, "end": 93, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0332", "ms": 68.42, "pred": [{"start": 42, "end": 56, "label": "PERSON", "score": 0.85}, {"start": 58, "end": 81, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0333", "ms": 65.66, "pred": [{"start": 19, "end": 30, "label": "PERSON", "score": 0.85}, {"start": 46, "end": 61, "label": "CA_OHIP", "score": 1.0}, {"start": 69, "end": 81, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0334", "ms": 60.88, "pred": [{"start": 19, "end": 35, "label": "CREDIT_CARD", "score": 1.0}, {"start": 49, "end": 63, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0335", "ms": 57.65, "pred": [{"start": 42, "end": 54, "label": "PERSON", "score": 0.85}, {"start": 64, "end": 84, "label": "STREET_ADDRESS", "score": 0.6}]}
+{"id": "std-0336", "ms": 72.53, "pred": [{"start": 54, "end": 67, "label": "PERSON", "score": 0.85}, {"start": 85, "end": 110, "label": "STREET_ADDRESS", "score": 0.95}, {"start": 112, "end": 121, "label": "LOCATION", "score": 0.85}, {"start": 123, "end": 125, "label": "LOCATION", "score": 0.85}, {"start": 126, "end": 132, "label": "CA_POSTAL_CODE", "score": 0.6}, {"start": 140, "end": 152, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0337", "ms": 62.87, "pred": [{"start": 19, "end": 30, "label": "PERSON", "score": 0.85}, {"start": 32, "end": 45, "label": "STREET_ADDRESS", "score": 0.95}, {"start": 47, "end": 55, "label": "LOCATION", "score": 0.85}, {"start": 57, "end": 59, "label": "LOCATION", "score": 0.85}, {"start": 60, "end": 66, "label": "CA_POSTAL_CODE", "score": 0.6}, {"start": 76, "end": 90, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0338", "ms": 60.33, "pred": [{"start": 57, "end": 65, "label": "PERSON", "score": 0.85}, {"start": 107, "end": 119, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0339", "ms": 60.14, "pred": [{"start": 26, "end": 42, "label": "PERSON", "score": 0.85}, {"start": 106, "end": 113, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0340", "ms": 59.18, "pred": [{"start": 19, "end": 33, "label": "PERSON", "score": 0.85}, {"start": 49, "end": 61, "label": "CA_OHIP", "score": 1.0}, {"start": 69, "end": 81, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0341", "ms": 61.52, "pred": [{"start": 26, "end": 43, "label": "PERSON", "score": 0.85}, {"start": 107, "end": 113, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0342", "ms": 55.18, "pred": [{"start": 42, "end": 58, "label": "PERSON", "score": 0.85}, {"start": 68, "end": 86, "label": "STREET_ADDRESS", "score": 0.6}]}
+{"id": "std-0343", "ms": 70.93, "pred": [{"start": 57, "end": 70, "label": "PERSON", "score": 0.85}, {"start": 108, "end": 122, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0344", "ms": 54.46, "pred": [{"start": 31, "end": 37, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0345", "ms": 74.38, "pred": [{"start": 40, "end": 50, "label": "PERSON", "score": 0.85}, {"start": 63, "end": 74, "label": "CA_SIN", "score": 1.0}, {"start": 92, "end": 109, "label": "STREET_ADDRESS", "score": 0.6}, {"start": 111, "end": 118, "label": "LOCATION", "score": 0.85}, {"start": 120, "end": 127, "label": "LOCATION", "score": 0.85}, {"start": 128, "end": 134, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0346", "ms": 75.07, "pred": [{"start": 46, "end": 57, "label": "CA_SIN", "score": 1.0}, {"start": 74, "end": 98, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0347", "ms": 70.16, "pred": [{"start": 51, "end": 64, "label": "PERSON", "score": 0.85}, {"start": 83, "end": 97, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0348", "ms": 63.2, "pred": []}
+{"id": "std-0349", "ms": 61.16, "pred": [{"start": 42, "end": 61, "label": "PERSON", "score": 0.85}, {"start": 71, "end": 91, "label": "STREET_ADDRESS", "score": 0.6}]}
+{"id": "std-0350", "ms": 59.86, "pred": [{"start": 38, "end": 52, "label": "PERSON", "score": 0.85}, {"start": 77, "end": 89, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0351", "ms": 52.69, "pred": [{"start": 45, "end": 51, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0352", "ms": 47.03, "pred": []}
+{"id": "std-0353", "ms": 62.21, "pred": [{"start": 26, "end": 40, "label": "PERSON", "score": 0.85}, {"start": 104, "end": 110, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0354", "ms": 55.06, "pred": [{"start": 38, "end": 55, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 81, "end": 96, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0355", "ms": 55.67, "pred": [{"start": 29, "end": 43, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0356", "ms": 60.14, "pred": [{"start": 42, "end": 52, "label": "PERSON", "score": 0.85}, {"start": 54, "end": 72, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0357", "ms": 58.44, "pred": [{"start": 19, "end": 38, "label": "CREDIT_CARD", "score": 1.0}, {"start": 52, "end": 63, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0358", "ms": 53.39, "pred": [{"start": 45, "end": 52, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0359", "ms": 68.07, "pred": [{"start": 30, "end": 42, "label": "PERSON", "score": 0.85}, {"start": 43, "end": 64, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 65, "end": 80, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 83, "end": 91, "label": "PERSON", "score": 0.85}, {"start": 92, "end": 116, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0360", "ms": 63.81, "pred": [{"start": 19, "end": 34, "label": "PERSON", "score": 0.85}, {"start": 50, "end": 65, "label": "CA_OHIP", "score": 1.0}, {"start": 73, "end": 85, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0361", "ms": 65.27, "pred": [{"start": 46, "end": 55, "label": "CA_SIN", "score": 1.0}, {"start": 72, "end": 93, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0362", "ms": 77.82, "pred": [{"start": 24, "end": 39, "label": "PERSON", "score": 0.85}, {"start": 41, "end": 55, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 57, "end": 75, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 77, "end": 86, "label": "PERSON", "score": 0.85}, {"start": 88, "end": 100, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 102, "end": 119, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0363", "ms": 53.98, "pred": [{"start": 35, "end": 44, "label": "LOCATION", "score": 0.85}]}
+{"id": "std-0364", "ms": 61.82, "pred": [{"start": 35, "end": 43, "label": "PERSON", "score": 0.85}, {"start": 84, "end": 103, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0365", "ms": 55.99, "pred": [{"start": 29, "end": 38, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0366", "ms": 67.21, "pred": [{"start": 31, "end": 42, "label": "PERSON", "score": 0.85}, {"start": 46, "end": 64, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 92, "end": 114, "label": "STREET_ADDRESS", "score": 0.6}]}
+{"id": "std-0367", "ms": 74.54, "pred": [{"start": 54, "end": 67, "label": "PERSON", "score": 0.85}, {"start": 85, "end": 110, "label": "STREET_ADDRESS", "score": 0.95}, {"start": 112, "end": 119, "label": "LOCATION", "score": 0.85}, {"start": 121, "end": 128, "label": "LOCATION", "score": 0.85}, {"start": 129, "end": 136, "label": "CA_POSTAL_CODE", "score": 0.95}, {"start": 144, "end": 156, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0368", "ms": 60.26, "pred": [{"start": 33, "end": 46, "label": "PERSON", "score": 0.85}, {"start": 48, "end": 60, "label": "PERSON", "score": 0.85}, {"start": 70, "end": 82, "label": "PERSON", "score": 0.85}, {"start": 101, "end": 128, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0369", "ms": 59.66, "pred": [{"start": 26, "end": 42, "label": "PERSON", "score": 0.85}, {"start": 106, "end": 112, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0370", "ms": 55.18, "pred": [{"start": 45, "end": 52, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0371", "ms": 53.9, "pred": [{"start": 45, "end": 52, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0372", "ms": 57.28, "pred": [{"start": 29, "end": 39, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0373", "ms": 61.24, "pred": [{"start": 19, "end": 32, "label": "PERSON", "score": 0.85}, {"start": 48, "end": 58, "label": "CA_OHIP", "score": 1.0}, {"start": 66, "end": 81, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0374", "ms": 57.77, "pred": [{"start": 26, "end": 38, "label": "PERSON", "score": 0.85}, {"start": 102, "end": 109, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0375", "ms": 72.19, "pred": [{"start": 24, "end": 43, "label": "PERSON", "score": 0.85}, {"start": 45, "end": 59, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 61, "end": 80, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 82, "end": 94, "label": "PERSON", "score": 0.85}, {"start": 96, "end": 110, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 112, "end": 130, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0376", "ms": 64.89, "pred": [{"start": 38, "end": 58, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 84, "end": 96, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0377", "ms": 76.98, "pred": [{"start": 58, "end": 69, "label": "PERSON", "score": 0.85}, {"start": 105, "end": 117, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0378", "ms": 74.81, "pred": [{"start": 27, "end": 47, "label": "PERSON", "score": 0.85}, {"start": 49, "end": 66, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0379", "ms": 59.42, "pred": [{"start": 19, "end": 35, "label": "CREDIT_CARD", "score": 1.0}, {"start": 49, "end": 63, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0380", "ms": 52.15, "pred": [{"start": 31, "end": 42, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0381", "ms": 68.26, "pred": [{"start": 27, "end": 41, "label": "PERSON", "score": 0.85}, {"start": 43, "end": 62, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0382", "ms": 55.54, "pred": []}
+{"id": "std-0383", "ms": 54.19, "pred": [{"start": 29, "end": 41, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0384", "ms": 63.78, "pred": [{"start": 19, "end": 29, "label": "PERSON", "score": 0.85}, {"start": 45, "end": 55, "label": "CA_OHIP", "score": 1.0}, {"start": 63, "end": 77, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0385", "ms": 62.42, "pred": []}
+{"id": "std-0386", "ms": 53.39, "pred": [{"start": 45, "end": 52, "label": "CA_POSTAL_CODE", "score": 0.95}, {"start": 63, "end": 74, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0387", "ms": 60.48, "pred": [{"start": 31, "end": 44, "label": "PERSON", "score": 0.85}, {"start": 48, "end": 67, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 95, "end": 110, "label": "STREET_ADDRESS", "score": 0.6}]}
+{"id": "std-0388", "ms": 70.42, "pred": [{"start": 33, "end": 49, "label": "PERSON", "score": 0.85}, {"start": 51, "end": 64, "label": "PERSON", "score": 0.85}, {"start": 74, "end": 87, "label": "PERSON", "score": 0.85}, {"start": 106, "end": 129, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0389", "ms": 61.52, "pred": [{"start": 9, "end": 23, "label": "PERSON", "score": 0.85}, {"start": 50, "end": 69, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0390", "ms": 70.36, "pred": [{"start": 31, "end": 49, "label": "PERSON", "score": 0.85}, {"start": 55, "end": 66, "label": "CA_SIN", "score": 1.0}, {"start": 74, "end": 90, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 98, "end": 112, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0391", "ms": 68.3, "pred": [{"start": 27, "end": 41, "label": "PERSON", "score": 0.85}, {"start": 43, "end": 61, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0392", "ms": 65.13, "pred": [{"start": 46, "end": 57, "label": "CA_SIN", "score": 1.0}, {"start": 74, "end": 94, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0393", "ms": 61.1, "pred": [{"start": 10, "end": 21, "label": "CA_SIN", "score": 1.0}]}
+{"id": "std-0394", "ms": 65.12, "pred": [{"start": 29, "end": 35, "label": "PERSON", "score": 0.85}, {"start": 41, "end": 52, "label": "CA_SIN", "score": 1.0}]}
+{"id": "std-0395", "ms": 56.21, "pred": [{"start": 45, "end": 52, "label": "CA_POSTAL_CODE", "score": 0.95}]}
+{"id": "std-0396", "ms": 60.22, "pred": [{"start": 10, "end": 21, "label": "CA_SIN", "score": 1.0}]}
+{"id": "std-0397", "ms": 58.53, "pred": [{"start": 35, "end": 52, "label": "PERSON", "score": 0.85}, {"start": 93, "end": 109, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0398", "ms": 59.34, "pred": [{"start": 11, "end": 26, "label": "PERSON", "score": 0.85}, {"start": 47, "end": 57, "label": "CA_OHIP", "score": 1.0}]}
+{"id": "std-0399", "ms": 57.27, "pred": [{"start": 38, "end": 54, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 80, "end": 92, "label": "PHONE_NUMBER", "score": 0.75}]}

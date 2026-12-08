@@ -1,0 +1,300 @@
+{"id": "adv-0000", "ms": 1470.5, "pred": [{"start": 20, "end": 70, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"five one four, five five five, zero one nine eight\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0001", "ms": 817.1, "pred": [{"start": 27, "end": 52, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"david.herrera @ gmail.com\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0002", "ms": 1285.6, "pred": [{"start": 20, "end": 67, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"two two six, five five five, zero one zero five\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0003", "ms": 1519.6, "pred": [{"start": 29, "end": 58, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"kathleen.lopez @ uwaterloo.ca\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0004", "ms": 1029.0, "pred": [{"start": 21, "end": 35, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"MAANAV AGRAWAL\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0005", "ms": 1816.9, "pred": [{"start": 27, "end": 53, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "```json\n[{\"value\": \"farhan.ravi @ uwaterloo.ca\", \"type\": \"EMAIL_ADDRESS\"}]\n```"}
+{"id": "adv-0006", "ms": 1676.9, "pred": [{"start": 40, "end": 92, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"one, five one nine, five five five, zero one two six\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0007", "ms": 1021.4, "pred": [{"start": 17, "end": 26, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"noël guay\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0008", "ms": 1093.2, "pred": [{"start": 25, "end": 44, "label": "CREDIT_CARD", "score": 1.0}], "raw": "[{\"value\": \"5465.0948.0141.3816\", \"type\": \"CREDIT_CARD\"}]"}
+{"id": "adv-0009", "ms": 1481.1, "pred": [{"start": 7, "end": 28, "label": "CA_SIN", "score": 1.0}], "raw": "```json\n[{\"value\": \"733 then 839 then 286\", \"type\": \"CA_SIN\"}]\n```"}
+{"id": "adv-0010", "ms": 937.1, "pred": [{"start": 21, "end": 30, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"NEHA RAJA\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0011", "ms": 853.5, "pred": [{"start": 27, "end": 55, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"jwashington at gmail dot com\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0012", "ms": 785.5, "pred": [{"start": 47, "end": 68, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"785 then 289 then 752\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0013", "ms": 1289.9, "pred": [{"start": 25, "end": 46, "label": "CREDIT_CARD", "score": 1.0}], "raw": "```json\n[{\"value\": \"526 659 398 368 457 4\", \"type\": \"CREDIT_CARD\"}]\n```"}
+{"id": "adv-0014", "ms": 826.9, "pred": [{"start": 29, "end": 55, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"tina34 at uwaterloo dot ca\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0015", "ms": 1040.4, "pred": [{"start": 7, "end": 18, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"340.433.507\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0016", "ms": 1920.1, "pred": [{"start": 7, "end": 28, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"310 then 752 then 241\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0017", "ms": 1142.4, "pred": [{"start": 19, "end": 31, "label": "CA_OHIP", "score": 1.0}], "raw": "```json\n[{\"value\": \"4441/969/310\", \"type\": \"CA_OHIP\"}]\n```"}
+{"id": "adv-0018", "ms": 1028.2, "pred": [{"start": 27, "end": 43, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"knol @ gmail.com\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0019", "ms": 895.0, "pred": [{"start": 27, "end": 60, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"ericksondavid [at] bell [dot] net\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0020", "ms": 1535.5, "pred": [{"start": 25, "end": 46, "label": "CREDIT_CARD", "score": 1.0}], "raw": "[{\"value\": \"536 139 060 480 589 2\", \"type\": \"CREDIT_CARD\"}]"}
+{"id": "adv-0021", "ms": 1282.4, "pred": [{"start": 7, "end": 54, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"four two zero, six seven nine, nine eight seven\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0022", "ms": 1208.5, "pred": [{"start": 21, "end": 29, "label": "PERSON", "score": 1.0}], "raw": "```json\n[{\"value\": \"B. brown\", \"type\": \"PERSON\"}]\n```"}
+{"id": "adv-0023", "ms": 1058.4, "pred": [{"start": 47, "end": 94, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"three five one, seven nine zero, eight six zero\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0024", "ms": 804.3, "pred": [{"start": 21, "end": 35, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"HOLLY MARTINEZ\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0025", "ms": 1317.1, "pred": [{"start": 47, "end": 68, "label": "CA_SIN", "score": 1.0}], "raw": "```json\n[{\"value\": \"378 then 376 then 933\", \"type\": \"CA_SIN\"}]\n```"}
+{"id": "adv-0026", "ms": 1653.4, "pred": [{"start": 7, "end": 28, "label": "CA_SIN", "score": 1.0}], "raw": "```json\n[{\"value\": \"431 then 465 then 913\", \"type\": \"CA_SIN\"}]\n```"}
+{"id": "adv-0027", "ms": 1073.0, "pred": [{"start": 21, "end": 30, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"C. harris\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0028", "ms": 1492.1, "pred": [{"start": 19, "end": 70, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"six five nine zero, four two five, nine seven eight\", \"type\": \"CA_OHIP\"}]"}
+{"id": "adv-0029", "ms": 1030.8, "pred": [{"start": 19, "end": 31, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"6211/039/240\", \"type\": \"CA_OHIP\"}]"}
+{"id": "adv-0030", "ms": 1140.0, "pred": [{"start": 17, "end": 25, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"R. smith\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0031", "ms": 1606.1, "pred": [{"start": 19, "end": 76, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"nine three three eight, eight four eight, seven nine zero\", \"type\": \"CA_OHIP\"}]"}
+{"id": "adv-0032", "ms": 1441.5, "pred": [{"start": 21, "end": 28, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"H0M-3Z4\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "adv-0033", "ms": 1063.0, "pred": [{"start": 20, "end": 43, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "```json\n[{\"value\": \"519 five five five 0108\", \"type\": \"PHONE_NUMBER\"}]\n```"}
+{"id": "adv-0034", "ms": 1163.9, "pred": [{"start": 21, "end": 32, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"P 1 A 4 R 3\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "adv-0035", "ms": 1204.5, "pred": [{"start": 40, "end": 63, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"905 five five five 0162\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0036", "ms": 1068.8, "pred": [{"start": 40, "end": 50, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"4165550125\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0037", "ms": 1165.2, "pred": [{"start": 7, "end": 54, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"one zero three, eight four five, seven six four\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0038", "ms": 1173.2, "pred": [{"start": 29, "end": 51, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"kraymond @ outlook.com\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0039", "ms": 1637.0, "pred": [], "raw": "[]"}
+{"id": "adv-0040", "ms": 1302.7, "pred": [{"start": 25, "end": 46, "label": "CREDIT_CARD", "score": 1.0}], "raw": "[{\"value\": \"532 168 936 392 649 5\", \"type\": \"CREDIT_CARD\"}]"}
+{"id": "adv-0041", "ms": 1362.1, "pred": [{"start": 7, "end": 28, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"332 then 983 then 246\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0042", "ms": 1535.3, "pred": [{"start": 7, "end": 28, "label": "CA_SIN", "score": 1.0}], "raw": "```json\n[{\"value\": \"362 then 925 then 182\", \"type\": \"CA_SIN\"}]\n```"}
+{"id": "adv-0043", "ms": 1404.7, "pred": [{"start": 40, "end": 63, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"416 five five five 0140\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0044", "ms": 842.0, "pred": [{"start": 29, "end": 58, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"agarcia [at] rogers [dot] com\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0045", "ms": 1404.6, "pred": [{"start": 21, "end": 27, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"t4g3e2\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "adv-0046", "ms": 851.1, "pred": [{"start": 27, "end": 55, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"taylor75 at uwaterloo dot ca\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0047", "ms": 788.8, "pred": [{"start": 27, "end": 50, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"ewilson at yahoo dot ca\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0048", "ms": 924.7, "pred": [{"start": 17, "end": 30, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"RICHARD JONES\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0049", "ms": 1010.1, "pred": [{"start": 17, "end": 24, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"A. nath\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0050", "ms": 767.3, "pred": [{"start": 47, "end": 95, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"seven seven seven, two two three, three zero six\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0051", "ms": 1211.0, "pred": [{"start": 21, "end": 32, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"S 3 J 3 C 2\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "adv-0052", "ms": 1230.4, "pred": [{"start": 17, "end": 25, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"D. atwal\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0053", "ms": 1397.2, "pred": [{"start": 19, "end": 67, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"seven six zero nine, six five six, nine nine one\", \"type\": \"CA_OHIP\"}]"}
+{"id": "adv-0054", "ms": 1069.1, "pred": [{"start": 17, "end": 32, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"nicholas murphy\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0055", "ms": 1298.8, "pred": [{"start": 19, "end": 31, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"9860/868/034\", \"type\": \"CA_OHIP\"}]"}
+{"id": "adv-0056", "ms": 1125.0, "pred": [{"start": 21, "end": 32, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"T 2 S 4 Z 0\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "adv-0057", "ms": 771.8, "pred": [{"start": 47, "end": 58, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"971.812.987\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0058", "ms": 774.1, "pred": [{"start": 21, "end": 34, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"crystal brown\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0059", "ms": 796.4, "pred": [{"start": 47, "end": 68, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"993 then 714 then 526\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0060", "ms": 1273.7, "pred": [{"start": 40, "end": 63, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"226 five five five 0114\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0061", "ms": 1569.6, "pred": [{"start": 25, "end": 44, "label": "CREDIT_CARD", "score": 1.0}], "raw": "[{\"value\": \"4868.9268.6025.9224\", \"type\": \"CREDIT_CARD\"}]"}
+{"id": "adv-0062", "ms": 1102.7, "pred": [{"start": 29, "end": 49, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"janderson @ yahoo.ca\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0063", "ms": 809.3, "pred": [{"start": 47, "end": 58, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"223.094.079\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0064", "ms": 965.0, "pred": [{"start": 7, "end": 18, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"197.339.773\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0065", "ms": 1023.4, "pred": [{"start": 40, "end": 50, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"5195550131\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0066", "ms": 838.7, "pred": [{"start": 27, "end": 55, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"lisaavery at outlook dot com\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0067", "ms": 825.4, "pred": [{"start": 47, "end": 58, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"305.020.992\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0068", "ms": 1559.6, "pred": [{"start": 40, "end": 94, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"one, five one nine, five five five, zero one one three\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0069", "ms": 1041.9, "pred": [{"start": 47, "end": 94, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"five nine nine, nine eight two, seven nine zero\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0070", "ms": 1067.8, "pred": [{"start": 40, "end": 50, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"6135550141\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0071", "ms": 1124.5, "pred": [{"start": 40, "end": 50, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"6045550170\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0072", "ms": 783.4, "pred": [{"start": 17, "end": 35, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"CHRISTOPHER WRIGHT\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0073", "ms": 1670.5, "pred": [{"start": 21, "end": 27, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "```json\n[{\"value\": \"n8s8j3\", \"type\": \"CA_POSTAL_CODE\"}]\n```"}
+{"id": "adv-0074", "ms": 1423.7, "pred": [{"start": 40, "end": 63, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"226 five five five 0161\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0075", "ms": 1125.8, "pred": [{"start": 21, "end": 28, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"S9N-4W9\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "adv-0076", "ms": 1040.4, "pred": [{"start": 47, "end": 96, "label": "CA_SIN", "score": 1.0}], "raw": "```json\n[{\"value\": \"nine eight seven, seven two nine, three four zero\", \"type\": \"CA_SIN\"}]\n```"}
+{"id": "adv-0077", "ms": 1263.4, "pred": [{"start": 40, "end": 63, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"519 five five five 0159\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0078", "ms": 1036.0, "pred": [{"start": 19, "end": 31, "label": "CA_OHIP", "score": 1.0}], "raw": "```json\n[{\"value\": \"7605/583/033\", \"type\": \"CA_OHIP\"}]\n```"}
+{"id": "adv-0079", "ms": 1209.0, "pred": [{"start": 21, "end": 28, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "```json\n[{\"value\": \"X8N-0E5\", \"type\": \"CA_POSTAL_CODE\"}]\n```"}
+{"id": "adv-0080", "ms": 896.5, "pred": [{"start": 27, "end": 56, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"ojas.guha [at] yahoo [dot] ca\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0081", "ms": 1039.8, "pred": [{"start": 20, "end": 43, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"514 five five five 0160\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0082", "ms": 786.3, "pred": [{"start": 47, "end": 58, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"927.857.607\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0083", "ms": 780.8, "pred": [{"start": 27, "end": 56, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"amol.brahmbhatt @ outlook.com\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0084", "ms": 1168.4, "pred": [{"start": 20, "end": 70, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"nine zero five, five five five, zero one four five\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0085", "ms": 1229.8, "pred": [{"start": 21, "end": 28, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"A5R-8H9\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "adv-0086", "ms": 796.1, "pred": [{"start": 47, "end": 58, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"245.046.172\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0087", "ms": 1104.7, "pred": [{"start": 17, "end": 26, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"A. bérubé\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0088", "ms": 1411.7, "pred": [{"start": 19, "end": 69, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"nine four two one, five zero three, one seven nine\", \"type\": \"CA_OHIP\"}]"}
+{"id": "adv-0089", "ms": 1353.3, "pred": [{"start": 19, "end": 31, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"6784/521/822\", \"type\": \"CA_OHIP\"}]"}
+{"id": "adv-0090", "ms": 1350.2, "pred": [{"start": 7, "end": 53, "label": "CA_SIN", "score": 1.0}], "raw": "```json\n[{\"value\": \"two zero four, zero nine one, five seven three\", \"type\": \"CA_SIN\"}]\n```"}
+{"id": "adv-0091", "ms": 1169.0, "pred": [{"start": 7, "end": 18, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"509.435.335\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0092", "ms": 1558.1, "pred": [{"start": 7, "end": 28, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"671 then 422 then 418\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0093", "ms": 1084.7, "pred": [{"start": 7, "end": 18, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"238.585.426\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0094", "ms": 887.2, "pred": [{"start": 27, "end": 58, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"abutler [at] uwaterloo [dot] ca\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0095", "ms": 1006.7, "pred": [{"start": 29, "end": 68, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"caitlin.montgomery [at] gmail [dot] com\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0096", "ms": 1458.3, "pred": [{"start": 29, "end": 54, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "```json\n[{\"value\": \"kimberly91 @ uwaterloo.ca\", \"type\": \"EMAIL_ADDRESS\"}]\n```"}
+{"id": "adv-0097", "ms": 1044.4, "pred": [{"start": 17, "end": 28, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"J. chandran\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0098", "ms": 1177.1, "pred": [{"start": 25, "end": 44, "label": "CREDIT_CARD", "score": 1.0}], "raw": "```json\n[{\"value\": \"5181.7921.7174.7738\", \"type\": \"CREDIT_CARD\"}]\n```"}
+{"id": "adv-0099", "ms": 1322.8, "pred": [{"start": 27, "end": 59, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"rebekah24 [at] example [dot] org\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0100", "ms": 1235.6, "pred": [{"start": 25, "end": 44, "label": "CREDIT_CARD", "score": 1.0}], "raw": "[{\"value\": \"5370.1715.7724.5996\", \"type\": \"CREDIT_CARD\"}]"}
+{"id": "adv-0101", "ms": 760.7, "pred": [{"start": 21, "end": 36, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"gabrielle labbé\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0102", "ms": 1066.9, "pred": [{"start": 25, "end": 44, "label": "CREDIT_CARD", "score": 1.0}], "raw": "[{\"value\": \"5414.8769.6393.8271\", \"type\": \"CREDIT_CARD\"}]"}
+{"id": "adv-0103", "ms": 1602.9, "pred": [{"start": 25, "end": 46, "label": "CREDIT_CARD", "score": 1.0}], "raw": "```json\n[{\"value\": \"519 669 583 219 719 8\", \"type\": \"CREDIT_CARD\"}]\n```"}
+{"id": "adv-0104", "ms": 1165.4, "pred": [{"start": 25, "end": 44, "label": "CREDIT_CARD", "score": 1.0}], "raw": "[{\"value\": \"5417.2461.9196.5701\", \"type\": \"CREDIT_CARD\"}]"}
+{"id": "adv-0105", "ms": 776.0, "pred": [{"start": 47, "end": 58, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"122.784.697\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0106", "ms": 1087.2, "pred": [{"start": 19, "end": 68, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"four five four nine, four six five, one nine five\", \"type\": \"CA_OHIP\"}]"}
+{"id": "adv-0107", "ms": 1590.5, "pred": [{"start": 21, "end": 27, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"b5x0a8\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "adv-0108", "ms": 1392.2, "pred": [{"start": 21, "end": 28, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"A3S-9R5\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "adv-0109", "ms": 1398.3, "pred": [{"start": 21, "end": 38, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"BRIANNA PATTERSON\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0110", "ms": 1333.2, "pred": [{"start": 19, "end": 69, "label": "CA_OHIP", "score": 1.0}], "raw": "```json\n[{\"value\": \"three seven two three, eight six five, six two six\", \"type\": \"CA_OHIP\"}]\n```"}
+{"id": "adv-0111", "ms": 1269.6, "pred": [{"start": 40, "end": 63, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"519 five five five 0118\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0112", "ms": 1177.2, "pred": [{"start": 21, "end": 29, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"jun wang\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0113", "ms": 881.6, "pred": [{"start": 20, "end": 30, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"6045550158\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0114", "ms": 859.6, "pred": [{"start": 27, "end": 55, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"abrown [at] rogers [dot] com\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0115", "ms": 1170.5, "pred": [{"start": 19, "end": 31, "label": "CA_OHIP", "score": 1.0}], "raw": "```json\n[{\"value\": \"3690/973/841\", \"type\": \"CA_OHIP\"}]\n```"}
+{"id": "adv-0116", "ms": 779.8, "pred": [{"start": 29, "end": 51, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"lei62 at gmail dot com\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0117", "ms": 2086.0, "pred": [{"start": 7, "end": 28, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"578 then 189 then 136\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0118", "ms": 1258.5, "pred": [{"start": 20, "end": 43, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "```json\n[{\"value\": \"226 five five five 0187\", \"type\": \"PHONE_NUMBER\"}]\n```"}
+{"id": "adv-0119", "ms": 1363.3, "pred": [{"start": 21, "end": 28, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"B5X-0V7\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "adv-0120", "ms": 890.2, "pred": [{"start": 27, "end": 52, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"mwalla at outlook dot com\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0121", "ms": 1125.7, "pred": [{"start": 27, "end": 60, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "```json\n[{\"value\": \"mezajared [at] uwaterloo [dot] ca\", \"type\": \"EMAIL_ADDRESS\"}]\n```"}
+{"id": "adv-0122", "ms": 1125.7, "pred": [{"start": 29, "end": 62, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"darika.rau [at] example [dot] org\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0123", "ms": 878.5, "pred": [{"start": 27, "end": 55, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"jason17 [at] gmail [dot] com\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0124", "ms": 1541.9, "pred": [{"start": 21, "end": 27, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"g9l4l0\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "adv-0125", "ms": 895.6, "pred": [{"start": 27, "end": 55, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"eric20 [at] rogers [dot] com\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0126", "ms": 753.4, "pred": [{"start": 47, "end": 68, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"537 then 280 then 513\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0127", "ms": 800.4, "pred": [{"start": 47, "end": 58, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"966.372.393\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0128", "ms": 800.0, "pred": [{"start": 29, "end": 56, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"moorericky at gmail dot com\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0129", "ms": 1222.6, "pred": [{"start": 47, "end": 68, "label": "CA_SIN", "score": 1.0}], "raw": "```json\n[{\"value\": \"967 then 478 then 363\", \"type\": \"CA_SIN\"}]\n```"}
+{"id": "adv-0130", "ms": 944.6, "pred": [{"start": 21, "end": 37, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"barbara schwartz\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0131", "ms": 1544.6, "pred": [{"start": 7, "end": 28, "label": "CA_SIN", "score": 1.0}], "raw": "```json\n[{\"value\": \"704 then 765 then 809\", \"type\": \"CA_SIN\"}]\n```"}
+{"id": "adv-0132", "ms": 1162.4, "pred": [{"start": 20, "end": 43, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"905 five five five 0155\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0133", "ms": 1464.4, "pred": [{"start": 21, "end": 28, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"N4L-1L9\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "adv-0134", "ms": 1259.6, "pred": [{"start": 20, "end": 71, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"six four seven, five five five, zero one nine three\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0135", "ms": 1134.1, "pred": [{"start": 7, "end": 52, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"six two five, eight zero zero, one zero seven\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0136", "ms": 1602.0, "pred": [{"start": 7, "end": 28, "label": "CA_SIN", "score": 1.0}], "raw": "```json\n[{\"value\": \"275 then 344 then 307\", \"type\": \"CA_SIN\"}]\n```"}
+{"id": "adv-0137", "ms": 1251.0, "pred": [{"start": 40, "end": 63, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"519 five five five 0176\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0138", "ms": 1214.3, "pred": [{"start": 20, "end": 67, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"two two six, five five five, zero one nine zero\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0139", "ms": 1289.9, "pred": [{"start": 27, "end": 52, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"halljasmine @ example.org\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0140", "ms": 1023.3, "pred": [{"start": 47, "end": 68, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"224 then 471 then 748\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0141", "ms": 795.4, "pred": [{"start": 20, "end": 70, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"nine zero five, five five five, zero one three two\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0142", "ms": 1600.2, "pred": [{"start": 21, "end": 27, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"b6r5b4\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "adv-0143", "ms": 788.7, "pred": [{"start": 17, "end": 34, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"jacqueline gibson\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0144", "ms": 1452.7, "pred": [{"start": 27, "end": 58, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"ronaldstephens at gmail dot com\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0145", "ms": 1248.3, "pred": [{"start": 7, "end": 54, "label": "CA_SIN", "score": 1.0}], "raw": "```json\n[{\"value\": \"seven three nine, one seven four, one zero zero\", \"type\": \"CA_SIN\"}]\n```"}
+{"id": "adv-0146", "ms": 905.4, "pred": [{"start": 27, "end": 62, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"rebekahserrano [at] gmail [dot] com\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0147", "ms": 823.0, "pred": [{"start": 47, "end": 68, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"106 then 425 then 697\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0148", "ms": 1100.1, "pred": [{"start": 17, "end": 28, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"J. williams\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0149", "ms": 1245.7, "pred": [{"start": 40, "end": 63, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"647 five five five 0100\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0150", "ms": 1124.9, "pred": [{"start": 17, "end": 31, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"CHARLES MARTIN\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0151", "ms": 1186.5, "pred": [{"start": 25, "end": 46, "label": "CREDIT_CARD", "score": 1.0}], "raw": "```json\n[{\"value\": \"524 601 585 174 328 7\", \"type\": \"CREDIT_CARD\"}]\n```"}
+{"id": "adv-0152", "ms": 1152.5, "pred": [{"start": 20, "end": 77, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"one, six four seven, five five five, zero one three eight\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0153", "ms": 757.5, "pred": [{"start": 20, "end": 43, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"905 five five five 0162\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0154", "ms": 1089.4, "pred": [{"start": 17, "end": 29, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"ekanta nagar\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0155", "ms": 1724.1, "pred": [{"start": 29, "end": 56, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"scott74 at uwaterloo dot ca\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0156", "ms": 1095.1, "pred": [{"start": 17, "end": 29, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"HOLLY BENDER\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0157", "ms": 781.1, "pred": [{"start": 20, "end": 30, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"6135550163\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0158", "ms": 809.3, "pred": [{"start": 29, "end": 65, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"vincent dot snyder at rogers dot com\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0159", "ms": 1251.7, "pred": [{"start": 19, "end": 71, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"nine seven eight two, nine three one, zero two seven\", \"type\": \"CA_OHIP\"}]"}
+{"id": "adv-0160", "ms": 1371.7, "pred": [{"start": 19, "end": 70, "label": "CA_OHIP", "score": 1.0}], "raw": "```json\n[{\"value\": \"three zero two zero, four one seven, nine two three\", \"type\": \"CA_OHIP\"}]\n```"}
+{"id": "adv-0161", "ms": 814.9, "pred": [{"start": 17, "end": 29, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"JOSEPH LYONS\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0162", "ms": 1228.3, "pred": [{"start": 19, "end": 68, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"two three six five, six five one, nine eight nine\", \"type\": \"CA_OHIP\"}]"}
+{"id": "adv-0163", "ms": 1782.2, "pred": [{"start": 27, "end": 67, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "```json\n[{\"value\": \"christopher.williams [at] bell [dot] net\", \"type\": \"EMAIL_ADDRESS\"}]\n```"}
+{"id": "adv-0164", "ms": 828.4, "pred": [{"start": 47, "end": 68, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"682 then 739 then 024\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0165", "ms": 853.0, "pred": [{"start": 27, "end": 59, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"ryan dot morris at gmail dot com\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0166", "ms": 980.3, "pred": [{"start": 47, "end": 58, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"294.672.324\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0167", "ms": 823.8, "pred": [{"start": 7, "end": 18, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"963.290.929\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0168", "ms": 852.3, "pred": [{"start": 27, "end": 58, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"xin dot zhao at outlook dot com\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0169", "ms": 1679.7, "pred": [{"start": 7, "end": 57, "label": "CA_SIN", "score": 1.0}], "raw": "```json\n[{\"value\": \"two nine five, eight eight three, seven three zero\", \"type\": \"CA_SIN\"}]\n```"}
+{"id": "adv-0170", "ms": 1177.7, "pred": [{"start": 19, "end": 31, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"2277/220/055\", \"type\": \"CA_OHIP\"}]"}
+{"id": "adv-0171", "ms": 1264.0, "pred": [{"start": 25, "end": 46, "label": "CREDIT_CARD", "score": 1.0}], "raw": "```json\n[{\"value\": \"547 010 822 078 113 3\", \"type\": \"CREDIT_CARD\"}]\n```"}
+{"id": "adv-0172", "ms": 901.0, "pred": [{"start": 27, "end": 51, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"joshua96 at yahoo dot ca\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0173", "ms": 1401.2, "pred": [{"start": 40, "end": 89, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"nine zero five, five five five, zero one two nine\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0174", "ms": 1759.7, "pred": [{"start": 21, "end": 23, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"M.\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0175", "ms": 1107.7, "pred": [{"start": 19, "end": 31, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"2797/062/391\", \"type\": \"CA_OHIP\"}]"}
+{"id": "adv-0176", "ms": 1185.3, "pred": [{"start": 47, "end": 68, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"935 then 435 then 206\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0177", "ms": 1251.1, "pred": [{"start": 29, "end": 53, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"jdavis at rogers dot com\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0178", "ms": 1402.5, "pred": [{"start": 25, "end": 46, "label": "CREDIT_CARD", "score": 1.0}], "raw": "[{\"value\": \"514 929 298 316 873 7\", \"type\": \"CREDIT_CARD\"}]"}
+{"id": "adv-0179", "ms": 786.7, "pred": [{"start": 17, "end": 29, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"SUZANNE HUFF\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0180", "ms": 1139.5, "pred": [{"start": 21, "end": 32, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"bhavya babu\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0181", "ms": 1238.6, "pred": [{"start": 19, "end": 66, "label": "CA_OHIP", "score": 1.0}], "raw": "```json\n[{\"value\": \"six six nine three, nine two nine, zero six six\", \"type\": \"CA_OHIP\"}]\n```"}
+{"id": "adv-0182", "ms": 1075.9, "pred": [{"start": 21, "end": 30, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"C. warner\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0183", "ms": 1203.7, "pred": [{"start": 40, "end": 89, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"five one four, five five five, zero one six three\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0184", "ms": 1175.2, "pred": [{"start": 7, "end": 18, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"163.254.311\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0185", "ms": 1118.1, "pred": [{"start": 20, "end": 43, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"613 five five five 0120\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0186", "ms": 2474.9, "pred": [{"start": 27, "end": 53, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 27, "end": 42, "label": "PERSON", "score": 1.0}], "raw": "```json\n[\n  {\"value\": \"barbara.sampson @ bell.net\", \"type\": \"EMAIL_ADDRESS\"},\n  {\"value\": \"barbara.sampson\", \"type\": \"PERSON\"}\n]\n```"}
+{"id": "adv-0187", "ms": 1089.4, "pred": [{"start": 21, "end": 32, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"Y. chambers\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0188", "ms": 1147.5, "pred": [{"start": 20, "end": 43, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "```json\n[{\"value\": \"514 five five five 0190\", \"type\": \"PHONE_NUMBER\"}]\n```"}
+{"id": "adv-0189", "ms": 1487.1, "pred": [{"start": 40, "end": 63, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"604 five five five 0188\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0190", "ms": 818.7, "pred": [{"start": 29, "end": 56, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"thomaspearson @ example.org\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0191", "ms": 1075.1, "pred": [{"start": 7, "end": 18, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"419.508.502\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0192", "ms": 1519.8, "pred": [{"start": 25, "end": 46, "label": "CREDIT_CARD", "score": 1.0}], "raw": "[{\"value\": \"539 055 281 832 538 0\", \"type\": \"CREDIT_CARD\"}]"}
+{"id": "adv-0193", "ms": 1204.2, "pred": [{"start": 27, "end": 46, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"howard96 @ bell.net\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0194", "ms": 1428.2, "pred": [{"start": 19, "end": 69, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"six five four eight, six four zero, one five seven\", \"type\": \"CA_OHIP\"}]"}
+{"id": "adv-0195", "ms": 1087.0, "pred": [{"start": 17, "end": 28, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"BAKHSHI JHA\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0196", "ms": 1041.7, "pred": [{"start": 7, "end": 18, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"579.513.714\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0197", "ms": 1084.2, "pred": [{"start": 47, "end": 89, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"five one one, two four one, two seven five\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0198", "ms": 1561.4, "pred": [{"start": 7, "end": 28, "label": "CA_SIN", "score": 1.0}], "raw": "```json\n[{\"value\": \"146 then 827 then 563\", \"type\": \"CA_SIN\"}]\n```"}
+{"id": "adv-0199", "ms": 1156.7, "pred": [{"start": 20, "end": 71, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"five one nine, five five five, zero one three seven\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0200", "ms": 848.7, "pred": [{"start": 29, "end": 59, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"claudine67 [at] yahoo [dot] ca\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0201", "ms": 842.9, "pred": [{"start": 27, "end": 60, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"harrisonricky [at] yahoo [dot] ca\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0202", "ms": 858.2, "pred": [{"start": 27, "end": 55, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"jhayer [at] rogers [dot] com\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0203", "ms": 856.8, "pred": [{"start": 27, "end": 60, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"marksteele [at] outlook [dot] com\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0204", "ms": 2391.2, "pred": [{"start": 19, "end": 69, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"eight five four zero, two five four, seven two two\", \"type\": \"CA_OHIP\"}]"}
+{"id": "adv-0205", "ms": 813.0, "pred": [{"start": 47, "end": 58, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"323.105.924\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0206", "ms": 1685.5, "pred": [{"start": 25, "end": 46, "label": "CREDIT_CARD", "score": 1.0}], "raw": "[{\"value\": \"513 805 525 782 841 6\", \"type\": \"CREDIT_CARD\"}]"}
+{"id": "adv-0207", "ms": 985.1, "pred": [{"start": 17, "end": 26, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"A. gandhi\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0208", "ms": 1260.6, "pred": [{"start": 25, "end": 46, "label": "CREDIT_CARD", "score": 1.0}], "raw": "```json\n[{\"value\": \"510 885 474 929 751 1\", \"type\": \"CREDIT_CARD\"}]\n```"}
+{"id": "adv-0209", "ms": 1764.9, "pred": [{"start": 29, "end": 54, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"keith.landry @ rogers.com\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0210", "ms": 1373.5, "pred": [{"start": 19, "end": 72, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"eight five one five, zero nine three, nine eight zero\", \"type\": \"CA_OHIP\"}]"}
+{"id": "adv-0211", "ms": 1245.3, "pred": [{"start": 40, "end": 63, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"514 five five five 0186\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0212", "ms": 1164.5, "pred": [{"start": 21, "end": 30, "label": "PERSON", "score": 1.0}], "raw": "```json\n[{\"value\": \"L. pierce\", \"type\": \"PERSON\"}]\n```"}
+{"id": "adv-0213", "ms": 1496.8, "pred": [{"start": 27, "end": 57, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "```json\n[{\"value\": \"qmiller [at] example [dot] org\", \"type\": \"EMAIL_ADDRESS\"}]\n```"}
+{"id": "adv-0214", "ms": 1099.9, "pred": [{"start": 21, "end": 31, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"M. cordova\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0215", "ms": 1126.5, "pred": [{"start": 25, "end": 44, "label": "CREDIT_CARD", "score": 1.0}], "raw": "[{\"value\": \"5350.4554.7813.7673\", \"type\": \"CREDIT_CARD\"}]"}
+{"id": "adv-0216", "ms": 1007.3, "pred": [{"start": 21, "end": 29, "label": "PERSON", "score": 1.0}], "raw": "```json\n[{\"value\": \"J. dugar\", \"type\": \"PERSON\"}]\n```"}
+{"id": "adv-0217", "ms": 830.2, "pred": [{"start": 47, "end": 58, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"223.478.512\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0218", "ms": 1196.8, "pred": [{"start": 40, "end": 50, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"5195550152\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0219", "ms": 1067.3, "pred": [{"start": 47, "end": 93, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"nine nine two, three two six, four eight eight\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0220", "ms": 1452.1, "pred": [{"start": 21, "end": 27, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"m7x7k0\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "adv-0221", "ms": 1245.6, "pred": [{"start": 21, "end": 32, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"M 7 E 4 S 2\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "adv-0222", "ms": 766.3, "pred": [{"start": 20, "end": 30, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"6475550103\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0223", "ms": 1044.3, "pred": [{"start": 17, "end": 24, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"LI ZHAO\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0224", "ms": 1067.2, "pred": [{"start": 17, "end": 26, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"D. walker\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0225", "ms": 781.3, "pred": [{"start": 20, "end": 30, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"5145550188\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0226", "ms": 1375.8, "pred": [{"start": 7, "end": 50, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"one four two, nine zero two, five seven six\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0227", "ms": 1182.4, "pred": [{"start": 25, "end": 44, "label": "CREDIT_CARD", "score": 1.0}], "raw": "[{\"value\": \"5104.5650.4481.8322\", \"type\": \"CREDIT_CARD\"}]"}
+{"id": "adv-0228", "ms": 1120.2, "pred": [{"start": 7, "end": 53, "label": "CA_SIN", "score": 1.0}], "raw": "```json\n[{\"value\": \"six five four, four five one, eight nine seven\", \"type\": \"CA_SIN\"}]\n```"}
+{"id": "adv-0229", "ms": 1401.8, "pred": [{"start": 29, "end": 55, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "```json\n[{\"value\": \"rrobertson at yahoo dot ca\", \"type\": \"EMAIL_ADDRESS\"}]\n```"}
+{"id": "adv-0230", "ms": 1338.0, "pred": [{"start": 40, "end": 89, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "```json\n[{\"value\": \"six four seven, five five five, zero one one nine\", \"type\": \"PHONE_NUMBER\"}]\n```"}
+{"id": "adv-0231", "ms": 1020.2, "pred": [{"start": 19, "end": 31, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"9988/816/717\", \"type\": \"CA_OHIP\"}]"}
+{"id": "adv-0232", "ms": 1153.9, "pred": [{"start": 25, "end": 44, "label": "CREDIT_CARD", "score": 1.0}], "raw": "[{\"value\": \"5252.7985.2401.3227\", \"type\": \"CREDIT_CARD\"}]"}
+{"id": "adv-0233", "ms": 1305.0, "pred": [{"start": 21, "end": 27, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "```json\n[{\"value\": \"g3g1s1\", \"type\": \"CA_POSTAL_CODE\"}]\n```"}
+{"id": "adv-0234", "ms": 1043.5, "pred": [{"start": 17, "end": 31, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"pushti mahajan\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0235", "ms": 1461.4, "pred": [{"start": 19, "end": 71, "label": "CA_OHIP", "score": 1.0}], "raw": "```json\n[{\"value\": \"two zero eight nine, zero seven one, four zero seven\", \"type\": \"CA_OHIP\"}]\n```"}
+{"id": "adv-0236", "ms": 1399.5, "pred": [{"start": 40, "end": 91, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"six four seven, five five five, zero one seven five\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0237", "ms": 1140.6, "pred": [{"start": 20, "end": 71, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"nine zero five, five five five, zero one zero three\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0238", "ms": 1098.6, "pred": [{"start": 21, "end": 32, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"P 5 H 8 Z 3\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "adv-0239", "ms": 1488.4, "pred": [{"start": 40, "end": 63, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"226 five five five 0174\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0240", "ms": 1046.4, "pred": [{"start": 19, "end": 31, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"4428/013/876\", \"type\": \"CA_OHIP\"}]"}
+{"id": "adv-0241", "ms": 771.4, "pred": [{"start": 20, "end": 30, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"2265550123\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0242", "ms": 1066.9, "pred": [{"start": 21, "end": 37, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"vanessa sandoval\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0243", "ms": 1102.7, "pred": [{"start": 21, "end": 33, "label": "PERSON", "score": 1.0}], "raw": "```json\n[{\"value\": \"A. gutierrez\", \"type\": \"PERSON\"}]\n```"}
+{"id": "adv-0244", "ms": 1341.8, "pred": [{"start": 40, "end": 88, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"five one four, five five five, zero one one four\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0245", "ms": 997.9, "pred": [{"start": 17, "end": 31, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"KRISHNA PRASAD\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0246", "ms": 1460.9, "pred": [{"start": 21, "end": 28, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"Y0C-5V1\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "adv-0247", "ms": 1013.6, "pred": [{"start": 17, "end": 27, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"Y. maharaj\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0248", "ms": 812.5, "pred": [{"start": 20, "end": 30, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"5145550128\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0249", "ms": 1247.7, "pred": [{"start": 21, "end": 32, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "```json\n[{\"value\": \"S 3 C 7 P 2\", \"type\": \"CA_POSTAL_CODE\"}]\n```"}
+{"id": "adv-0250", "ms": 1033.5, "pred": [{"start": 17, "end": 26, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"M. mistry\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0251", "ms": 955.6, "pred": [{"start": 17, "end": 32, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"JESSICA ALVAREZ\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0252", "ms": 1158.5, "pred": [{"start": 40, "end": 50, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"2265550118\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0253", "ms": 828.7, "pred": [{"start": 27, "end": 46, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"jwang @ outlook.com\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0254", "ms": 1040.3, "pred": [{"start": 21, "end": 27, "label": "PERSON", "score": 1.0}], "raw": "```json\n[{\"value\": \"J. cox\", \"type\": \"PERSON\"}]\n```"}
+{"id": "adv-0255", "ms": 1033.0, "pred": [{"start": 17, "end": 34, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"KATHERINE GARRETT\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0256", "ms": 1275.6, "pred": [{"start": 27, "end": 50, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"harrisandrea @ bell.net\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0257", "ms": 1133.8, "pred": [{"start": 21, "end": 29, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"SARA KIM\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0258", "ms": 832.3, "pred": [{"start": 27, "end": 57, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"lei.huang [at] gmail [dot] com\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0259", "ms": 765.5, "pred": [{"start": 17, "end": 32, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"ELIZABETH EVANS\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0260", "ms": 1094.9, "pred": [{"start": 47, "end": 68, "label": "CA_SIN", "score": 1.0}], "raw": "```json\n[{\"value\": \"110 then 170 then 263\", \"type\": \"CA_SIN\"}]\n```"}
+{"id": "adv-0261", "ms": 1635.5, "pred": [{"start": 25, "end": 46, "label": "CREDIT_CARD", "score": 1.0}], "raw": "[{\"value\": \"514 991 187 734 778 0\", \"type\": \"CREDIT_CARD\"}]"}
+{"id": "adv-0262", "ms": 1318.9, "pred": [{"start": 7, "end": 18, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"106.167.562\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0263", "ms": 817.5, "pred": [{"start": 29, "end": 59, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"helen39 [at] outlook [dot] com\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0264", "ms": 797.0, "pred": [{"start": 21, "end": 33, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"TERESA LYNCH\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0265", "ms": 1247.6, "pred": [{"start": 21, "end": 36, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"timothy wallace\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0266", "ms": 1412.6, "pred": [{"start": 27, "end": 56, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"jennifercollins @ example.org\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0267", "ms": 820.8, "pred": [{"start": 27, "end": 56, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"rhonda21 [at] gmail [dot] com\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0268", "ms": 1517.0, "pred": [{"start": 21, "end": 27, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"v9r9p4\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "adv-0269", "ms": 1230.8, "pred": [{"start": 29, "end": 46, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"abruce @ bell.net\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0270", "ms": 787.0, "pred": [{"start": 27, "end": 61, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"victoriadurham [at] yahoo [dot] ca\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0271", "ms": 1090.9, "pred": [{"start": 40, "end": 50, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"6045550144\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0272", "ms": 1439.2, "pred": [{"start": 25, "end": 46, "label": "CREDIT_CARD", "score": 1.0}], "raw": "```json\n[{\"value\": \"433 349 114 152 085 9\", \"type\": \"CREDIT_CARD\"}]\n```"}
+{"id": "adv-0273", "ms": 801.0, "pred": [{"start": 20, "end": 30, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"6045550172\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0274", "ms": 1391.2, "pred": [{"start": 21, "end": 28, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "[{\"value\": \"A7Y-0N6\", \"type\": \"CA_POSTAL_CODE\"}]"}
+{"id": "adv-0275", "ms": 1208.2, "pred": [{"start": 25, "end": 46, "label": "CREDIT_CARD", "score": 1.0}], "raw": "```json\n[{\"value\": \"541 713 578 529 456 2\", \"type\": \"CREDIT_CARD\"}]\n```"}
+{"id": "adv-0276", "ms": 802.0, "pred": [{"start": 20, "end": 30, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"2265550168\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0277", "ms": 1808.8, "pred": [{"start": 21, "end": 27, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "```json\n[{\"value\": \"b4y6k9\", \"type\": \"CA_POSTAL_CODE\"}]\n```"}
+{"id": "adv-0278", "ms": 1430.7, "pred": [{"start": 27, "end": 45, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "```json\n[{\"value\": \"steven9 @ bell.net\", \"type\": \"EMAIL_ADDRESS\"}]\n```"}
+{"id": "adv-0279", "ms": 1124.9, "pred": [{"start": 17, "end": 28, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"C. cummings\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0280", "ms": 1337.6, "pred": [{"start": 40, "end": 50, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"6135550164\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0281", "ms": 801.4, "pred": [{"start": 20, "end": 30, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"9055550125\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0282", "ms": 1266.5, "pred": [{"start": 21, "end": 32, "label": "CA_POSTAL_CODE", "score": 1.0}], "raw": "```json\n[{\"value\": \"X 7 X 2 A 8\", \"type\": \"CA_POSTAL_CODE\"}]\n```"}
+{"id": "adv-0283", "ms": 744.7, "pred": [{"start": 17, "end": 32, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"MARILYN JIMENEZ\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0284", "ms": 1053.1, "pred": [{"start": 17, "end": 31, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"JENNIFER HICKS\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0285", "ms": 1403.3, "pred": [{"start": 7, "end": 55, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"seven nine zero, eight three five, seven two two\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0286", "ms": 810.0, "pred": [{"start": 20, "end": 30, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"6135550155\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0287", "ms": 1205.1, "pred": [{"start": 40, "end": 50, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"6475550152\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0288", "ms": 1095.9, "pred": [{"start": 20, "end": 68, "label": "PHONE_NUMBER", "score": 1.0}], "raw": "[{\"value\": \"four one six, five five five, zero one three two\", \"type\": \"PHONE_NUMBER\"}]"}
+{"id": "adv-0289", "ms": 1178.8, "pred": [{"start": 21, "end": 37, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"joshua davenport\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0290", "ms": 1099.1, "pred": [{"start": 19, "end": 72, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"one three four seven, seven eight six, six zero eight\", \"type\": \"CA_OHIP\"}]"}
+{"id": "adv-0291", "ms": 1179.5, "pred": [{"start": 29, "end": 55, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"patrickweeks @ example.org\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0292", "ms": 799.6, "pred": [{"start": 47, "end": 58, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"170.015.945\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0293", "ms": 1243.0, "pred": [{"start": 25, "end": 44, "label": "CREDIT_CARD", "score": 1.0}], "raw": "[{\"value\": \"5516.2319.8189.8478\", \"type\": \"CREDIT_CARD\"}]"}
+{"id": "adv-0294", "ms": 1482.4, "pred": [{"start": 27, "end": 48, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"hillkristy @ yahoo.ca\", \"type\": \"EMAIL_ADDRESS\"}]"}
+{"id": "adv-0295", "ms": 888.4, "pred": [{"start": 21, "end": 34, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"CÉCILE BÉDARD\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0296", "ms": 1562.2, "pred": [{"start": 19, "end": 31, "label": "CA_OHIP", "score": 1.0}], "raw": "[{\"value\": \"7321/234/762\", \"type\": \"CA_OHIP\"}]"}
+{"id": "adv-0297", "ms": 1164.4, "pred": [{"start": 7, "end": 18, "label": "CA_SIN", "score": 1.0}], "raw": "[{\"value\": \"615.867.348\", \"type\": \"CA_SIN\"}]"}
+{"id": "adv-0298", "ms": 1276.4, "pred": [{"start": 17, "end": 24, "label": "PERSON", "score": 1.0}], "raw": "[{\"value\": \"N. gera\", \"type\": \"PERSON\"}]"}
+{"id": "adv-0299", "ms": 1030.4, "pred": [{"start": 29, "end": 48, "label": "EMAIL_ADDRESS", "score": 1.0}], "raw": "[{\"value\": \"ymorgan @ gmail.com\", \"type\": \"EMAIL_ADDRESS\"}]"}

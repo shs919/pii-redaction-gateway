@@ -1,0 +1,2 @@
+{"id": "adv-0039", "type": "missed", "label": "CA_POSTAL_CODE", "value": "b4r0x4", "format": "lower", "predicted": [], "text": "Estimate shipping to b4r0x4 for a 5 kg box."}
+{"id": "adv-0174", "type": "partial", "label": "PERSON", "value": "M. carrier", "format": "initial_last", "predicted": ["M."], "text": "summarize this chat: M. carrier said the deliverable is late again"}

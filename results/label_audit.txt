@@ -1,0 +1,2 @@
+labelled values checked: 1378 ({'CA_OHIP': 100, 'CA_POSTAL_CODE': 117, 'CA_SIN': 108, 'CREDIT_CARD': 78, 'EMAIL_ADDRESS': 223, 'PERSON': 461, 'PHONE_NUMBER': 237, 'STREET_ADDRESS': 54})
+problems found: 0

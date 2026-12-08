@@ -1,0 +1,400 @@
+{"id": "std-0000", "ms": 25.55, "pred": [{"start": 79, "end": 91, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0001", "ms": 30.35, "pred": [{"start": 38, "end": 61, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 87, "end": 101, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0002", "ms": 6.0, "pred": []}
+{"id": "std-0003", "ms": 6.77, "pred": [{"start": 38, "end": 53, "label": "PERSON", "score": 0.85}, {"start": 78, "end": 93, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0004", "ms": 8.31, "pred": [{"start": 42, "end": 54, "label": "PERSON", "score": 0.85}, {"start": 56, "end": 70, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0005", "ms": 5.75, "pred": [{"start": 29, "end": 42, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0006", "ms": 9.44, "pred": [{"start": 19, "end": 28, "label": "PERSON", "score": 0.85}, {"start": 35, "end": 44, "label": "PERSON", "score": 0.85}, {"start": 46, "end": 55, "label": "LOCATION", "score": 0.85}, {"start": 57, "end": 64, "label": "LOCATION", "score": 0.85}, {"start": 82, "end": 96, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0007", "ms": 5.77, "pred": [{"start": 29, "end": 48, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0008", "ms": 7.87, "pred": [{"start": 29, "end": 44, "label": "PERSON", "score": 0.85}, {"start": 58, "end": 70, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0009", "ms": 6.01, "pred": [{"start": 35, "end": 49, "label": "PERSON", "score": 0.85}, {"start": 90, "end": 106, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0010", "ms": 7.02, "pred": [{"start": 32, "end": 55, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 91, "end": 110, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0011", "ms": 9.97, "pred": [{"start": 27, "end": 37, "label": "PERSON", "score": 0.85}, {"start": 39, "end": 59, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 83, "end": 95, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0012", "ms": 9.18, "pred": [{"start": 51, "end": 66, "label": "PERSON", "score": 0.85}, {"start": 85, "end": 97, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0013", "ms": 8.93, "pred": [{"start": 31, "end": 47, "label": "PERSON", "score": 0.85}, {"start": 70, "end": 89, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 97, "end": 111, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0014", "ms": 7.25, "pred": [{"start": 29, "end": 46, "label": "PERSON", "score": 0.85}, {"start": 60, "end": 72, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0015", "ms": 8.53, "pred": [{"start": 32, "end": 44, "label": "PERSON", "score": 0.85}, {"start": 99, "end": 111, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0016", "ms": 9.01, "pred": [{"start": 19, "end": 28, "label": "PERSON", "score": 0.85}, {"start": 44, "end": 56, "label": "PHONE_NUMBER", "score": 0.75}, {"start": 67, "end": 79, "label": "UK_NHS", "score": 1.0}]}
+{"id": "std-0017", "ms": 5.72, "pred": []}
+{"id": "std-0018", "ms": 10.06, "pred": [{"start": 40, "end": 59, "label": "PERSON", "score": 0.85}, {"start": 124, "end": 130, "label": "LOCATION", "score": 0.85}]}
+{"id": "std-0019", "ms": 11.9, "pred": [{"start": 31, "end": 44, "label": "PERSON", "score": 0.85}, {"start": 69, "end": 87, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 95, "end": 109, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0020", "ms": 5.27, "pred": []}
+{"id": "std-0021", "ms": 6.79, "pred": [{"start": 31, "end": 45, "label": "PERSON", "score": 0.85}, {"start": 49, "end": 66, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0022", "ms": 6.42, "pred": [{"start": 35, "end": 55, "label": "PERSON", "score": 0.85}, {"start": 96, "end": 112, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0023", "ms": 5.83, "pred": [{"start": 31, "end": 46, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0024", "ms": 6.07, "pred": []}
+{"id": "std-0025", "ms": 4.59, "pred": [{"start": 35, "end": 42, "label": "LOCATION", "score": 0.85}]}
+{"id": "std-0026", "ms": 6.37, "pred": [{"start": 31, "end": 43, "label": "PERSON", "score": 0.85}, {"start": 47, "end": 64, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0027", "ms": 7.46, "pred": [{"start": 26, "end": 39, "label": "PERSON", "score": 0.85}, {"start": 54, "end": 62, "label": "LOCATION", "score": 0.85}, {"start": 85, "end": 97, "label": "UK_NHS", "score": 1.0}, {"start": 101, "end": 119, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0028", "ms": 4.63, "pred": []}
+{"id": "std-0029", "ms": 6.98, "pred": [{"start": 32, "end": 38, "label": "PERSON", "score": 0.85}, {"start": 93, "end": 105, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0030", "ms": 6.24, "pred": [{"start": 38, "end": 57, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 83, "end": 95, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0031", "ms": 6.55, "pred": []}
+{"id": "std-0032", "ms": 5.68, "pred": [{"start": 29, "end": 41, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0033", "ms": 8.23, "pred": [{"start": 28, "end": 41, "label": "PERSON", "score": 0.85}, {"start": 71, "end": 83, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0034", "ms": 7.39, "pred": [{"start": 27, "end": 40, "label": "PERSON", "score": 0.85}, {"start": 42, "end": 63, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 87, "end": 99, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0035", "ms": 8.46, "pred": [{"start": 31, "end": 44, "label": "PERSON", "score": 0.85}, {"start": 69, "end": 89, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 97, "end": 109, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0036", "ms": 7.88, "pred": [{"start": 31, "end": 46, "label": "PERSON", "score": 0.85}, {"start": 71, "end": 86, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 94, "end": 106, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0037", "ms": 6.74, "pred": [{"start": 42, "end": 55, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0038", "ms": 5.58, "pred": []}
+{"id": "std-0039", "ms": 7.65, "pred": [{"start": 19, "end": 30, "label": "PERSON", "score": 0.85}, {"start": 46, "end": 58, "label": "PHONE_NUMBER", "score": 0.75}, {"start": 66, "end": 80, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0040", "ms": 5.9, "pred": [{"start": 36, "end": 41, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0041", "ms": 6.3, "pred": [{"start": 42, "end": 58, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0042", "ms": 6.96, "pred": [{"start": 30, "end": 45, "label": "PERSON", "score": 0.85}, {"start": 46, "end": 72, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 73, "end": 88, "label": "PHONE_NUMBER", "score": 1.0}, {"start": 91, "end": 104, "label": "PERSON", "score": 0.85}, {"start": 105, "end": 125, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0043", "ms": 7.38, "pred": [{"start": 11, "end": 21, "label": "PERSON", "score": 0.85}, {"start": 42, "end": 54, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0044", "ms": 7.26, "pred": [{"start": 49, "end": 68, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0045", "ms": 4.63, "pred": []}
+{"id": "std-0046", "ms": 7.84, "pred": [{"start": 51, "end": 66, "label": "PERSON", "score": 0.85}, {"start": 85, "end": 97, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0047", "ms": 6.14, "pred": []}
+{"id": "std-0048", "ms": 5.76, "pred": [{"start": 29, "end": 43, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0049", "ms": 7.74, "pred": [{"start": 19, "end": 38, "label": "CREDIT_CARD", "score": 1.0}, {"start": 52, "end": 68, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0050", "ms": 8.91, "pred": [{"start": 55, "end": 68, "label": "PERSON", "score": 0.85}, {"start": 106, "end": 118, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0051", "ms": 7.23, "pred": [{"start": 32, "end": 38, "label": "PERSON", "score": 0.85}, {"start": 91, "end": 106, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0052", "ms": 6.52, "pred": [{"start": 29, "end": 44, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0053", "ms": 7.54, "pred": []}
+{"id": "std-0054", "ms": 5.7, "pred": []}
+{"id": "std-0055", "ms": 8.07, "pred": [{"start": 19, "end": 30, "label": "PERSON", "score": 0.85}, {"start": 58, "end": 66, "label": "LOCATION", "score": 0.85}, {"start": 88, "end": 100, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0056", "ms": 10.19, "pred": [{"start": 51, "end": 65, "label": "PERSON", "score": 0.85}, {"start": 84, "end": 98, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0057", "ms": 9.84, "pred": [{"start": 31, "end": 45, "label": "PERSON", "score": 0.85}, {"start": 49, "end": 64, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0058", "ms": 8.58, "pred": [{"start": 42, "end": 58, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0059", "ms": 7.42, "pred": [{"start": 55, "end": 66, "label": "PERSON", "score": 0.85}, {"start": 101, "end": 114, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0060", "ms": 7.08, "pred": [{"start": 37, "end": 50, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0061", "ms": 7.13, "pred": [{"start": 55, "end": 68, "label": "PERSON", "score": 0.85}, {"start": 75, "end": 87, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 105, "end": 119, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0062", "ms": 10.21, "pred": [{"start": 31, "end": 44, "label": "PERSON", "score": 0.85}, {"start": 48, "end": 66, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0063", "ms": 6.0, "pred": []}
+{"id": "std-0064", "ms": 7.81, "pred": [{"start": 72, "end": 84, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 102, "end": 116, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0065", "ms": 7.46, "pred": [{"start": 33, "end": 43, "label": "PERSON", "score": 0.85}, {"start": 45, "end": 60, "label": "PERSON", "score": 0.85}, {"start": 70, "end": 85, "label": "PERSON", "score": 0.85}, {"start": 104, "end": 120, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0066", "ms": 7.51, "pred": [{"start": 31, "end": 45, "label": "PERSON", "score": 0.85}, {"start": 70, "end": 87, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 95, "end": 109, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0067", "ms": 6.15, "pred": [{"start": 26, "end": 36, "label": "PERSON", "score": 0.85}, {"start": 51, "end": 58, "label": "LOCATION", "score": 0.85}, {"start": 81, "end": 96, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 100, "end": 121, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0068", "ms": 4.76, "pred": [{"start": 31, "end": 48, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0069", "ms": 7.37, "pred": [{"start": 19, "end": 34, "label": "PERSON", "score": 0.85}, {"start": 50, "end": 62, "label": "PHONE_NUMBER", "score": 0.75}, {"start": 70, "end": 85, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0070", "ms": 5.95, "pred": []}
+{"id": "std-0071", "ms": 5.54, "pred": [{"start": 29, "end": 44, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0072", "ms": 5.39, "pred": [{"start": 33, "end": 48, "label": "PERSON", "score": 0.85}, {"start": 50, "end": 67, "label": "PERSON", "score": 0.85}, {"start": 77, "end": 94, "label": "PERSON", "score": 0.85}, {"start": 113, "end": 134, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0073", "ms": 8.98, "pred": [{"start": 32, "end": 53, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 89, "end": 108, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0074", "ms": 7.22, "pred": [{"start": 55, "end": 63, "label": "PERSON", "score": 0.85}, {"start": 99, "end": 113, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0075", "ms": 5.4, "pred": [{"start": 29, "end": 42, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0076", "ms": 6.13, "pred": [{"start": 30, "end": 43, "label": "PERSON", "score": 0.85}, {"start": 44, "end": 66, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 67, "end": 81, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 84, "end": 94, "label": "PERSON", "score": 0.85}, {"start": 95, "end": 120, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0077", "ms": 7.12, "pred": [{"start": 28, "end": 41, "label": "PERSON", "score": 0.85}, {"start": 71, "end": 83, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0078", "ms": 4.11, "pred": []}
+{"id": "std-0079", "ms": 6.39, "pred": [{"start": 26, "end": 39, "label": "PERSON", "score": 0.85}, {"start": 54, "end": 63, "label": "LOCATION", "score": 0.85}, {"start": 86, "end": 98, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 102, "end": 120, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0080", "ms": 6.91, "pred": [{"start": 51, "end": 65, "label": "PERSON", "score": 0.85}, {"start": 84, "end": 96, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0081", "ms": 5.87, "pred": [{"start": 42, "end": 52, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0082", "ms": 6.57, "pred": [{"start": 26, "end": 40, "label": "PERSON", "score": 0.85}, {"start": 55, "end": 63, "label": "LOCATION", "score": 0.85}, {"start": 86, "end": 101, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 105, "end": 124, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0083", "ms": 5.4, "pred": [{"start": 37, "end": 48, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0084", "ms": 6.05, "pred": [{"start": 31, "end": 43, "label": "PERSON", "score": 0.85}, {"start": 47, "end": 68, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0085", "ms": 7.26, "pred": [{"start": 27, "end": 40, "label": "PERSON", "score": 0.85}, {"start": 42, "end": 60, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0086", "ms": 7.61, "pred": [{"start": 32, "end": 47, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 83, "end": 102, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0087", "ms": 7.45, "pred": [{"start": 19, "end": 26, "label": "PERSON", "score": 0.85}, {"start": 62, "end": 74, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0088", "ms": 7.29, "pred": [{"start": 34, "end": 49, "label": "PERSON", "score": 0.85}, {"start": 122, "end": 133, "label": "PERSON", "score": 0.85}, {"start": 135, "end": 141, "label": "LOCATION", "score": 0.85}]}
+{"id": "std-0089", "ms": 5.72, "pred": [{"start": 29, "end": 41, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0090", "ms": 7.27, "pred": [{"start": 19, "end": 29, "label": "PERSON", "score": 0.85}, {"start": 58, "end": 69, "label": "LOCATION", "score": 0.85}, {"start": 71, "end": 82, "label": "LOCATION", "score": 0.85}, {"start": 96, "end": 110, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0091", "ms": 7.23, "pred": [{"start": 40, "end": 53, "label": "PERSON", "score": 0.85}, {"start": 98, "end": 109, "label": "LOCATION", "score": 0.85}, {"start": 111, "end": 117, "label": "LOCATION", "score": 0.85}, {"start": 119, "end": 126, "label": "LOCATION", "score": 0.85}]}
+{"id": "std-0092", "ms": 8.54, "pred": [{"start": 54, "end": 66, "label": "PERSON", "score": 0.85}, {"start": 112, "end": 120, "label": "LOCATION", "score": 0.85}, {"start": 122, "end": 136, "label": "LOCATION", "score": 0.85}, {"start": 144, "end": 158, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0093", "ms": 6.62, "pred": [{"start": 35, "end": 47, "label": "PERSON", "score": 0.85}, {"start": 88, "end": 107, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0094", "ms": 6.57, "pred": [{"start": 32, "end": 46, "label": "PERSON", "score": 0.85}, {"start": 96, "end": 108, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0095", "ms": 6.92, "pred": [{"start": 27, "end": 40, "label": "PERSON", "score": 0.85}, {"start": 42, "end": 63, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 87, "end": 99, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0096", "ms": 7.3, "pred": [{"start": 31, "end": 39, "label": "PERSON", "score": 0.85}, {"start": 45, "end": 54, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 62, "end": 83, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 91, "end": 103, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0097", "ms": 6.98, "pred": [{"start": 29, "end": 39, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0098", "ms": 7.05, "pred": [{"start": 55, "end": 68, "label": "PERSON", "score": 0.85}, {"start": 75, "end": 87, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 105, "end": 114, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0099", "ms": 6.52, "pred": [{"start": 9, "end": 23, "label": "PERSON", "score": 0.85}, {"start": 50, "end": 69, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0100", "ms": 7.07, "pred": [{"start": 19, "end": 29, "label": "PERSON", "score": 0.85}, {"start": 45, "end": 57, "label": "PHONE_NUMBER", "score": 0.75}, {"start": 68, "end": 80, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0101", "ms": 5.49, "pred": [{"start": 29, "end": 42, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0102", "ms": 7.29, "pred": [{"start": 51, "end": 63, "label": "PERSON", "score": 0.85}, {"start": 82, "end": 97, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0103", "ms": 6.27, "pred": [{"start": 32, "end": 51, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 87, "end": 103, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0104", "ms": 7.62, "pred": [{"start": 51, "end": 65, "label": "PERSON", "score": 0.85}, {"start": 84, "end": 98, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0105", "ms": 7.63, "pred": [{"start": 54, "end": 69, "label": "PERSON", "score": 0.85}, {"start": 103, "end": 109, "label": "LOCATION", "score": 0.85}, {"start": 129, "end": 141, "label": "UK_NHS", "score": 1.0}]}
+{"id": "std-0106", "ms": 6.17, "pred": [{"start": 30, "end": 45, "label": "PERSON", "score": 0.85}, {"start": 46, "end": 67, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 68, "end": 80, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 83, "end": 97, "label": "PERSON", "score": 0.85}, {"start": 98, "end": 121, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0107", "ms": 6.5, "pred": []}
+{"id": "std-0108", "ms": 6.83, "pred": [{"start": 74, "end": 93, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0109", "ms": 7.3, "pred": [{"start": 57, "end": 72, "label": "PERSON", "score": 0.85}, {"start": 110, "end": 125, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0110", "ms": 6.9, "pred": [{"start": 28, "end": 42, "label": "PERSON", "score": 0.85}, {"start": 72, "end": 84, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0111", "ms": 9.78, "pred": [{"start": 54, "end": 71, "label": "PERSON", "score": 0.85}, {"start": 102, "end": 107, "label": "LOCATION", "score": 0.85}, {"start": 109, "end": 117, "label": "LOCATION", "score": 0.85}, {"start": 142, "end": 157, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0112", "ms": 8.13, "pred": [{"start": 29, "end": 41, "label": "PERSON", "score": 0.85}, {"start": 55, "end": 67, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0113", "ms": 9.29, "pred": [{"start": 24, "end": 36, "label": "PERSON", "score": 0.85}, {"start": 38, "end": 50, "label": "UK_NHS", "score": 1.0}, {"start": 52, "end": 70, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 72, "end": 79, "label": "PERSON", "score": 0.85}, {"start": 81, "end": 93, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 95, "end": 111, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0114", "ms": 8.19, "pred": [{"start": 9, "end": 19, "label": "PERSON", "score": 0.85}, {"start": 46, "end": 65, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0115", "ms": 7.53, "pred": [{"start": 33, "end": 52, "label": "PERSON", "score": 0.85}, {"start": 54, "end": 68, "label": "PERSON", "score": 0.85}, {"start": 78, "end": 92, "label": "PERSON", "score": 0.85}, {"start": 111, "end": 129, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0116", "ms": 7.86, "pred": []}
+{"id": "std-0117", "ms": 9.98, "pred": [{"start": 40, "end": 51, "label": "PERSON", "score": 0.85}, {"start": 110, "end": 119, "label": "LOCATION", "score": 0.85}, {"start": 124, "end": 130, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0118", "ms": 7.68, "pred": [{"start": 29, "end": 42, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0119", "ms": 8.9, "pred": [{"start": 11, "end": 21, "label": "PERSON", "score": 0.85}, {"start": 42, "end": 54, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0120", "ms": 8.31, "pred": [{"start": 29, "end": 44, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0121", "ms": 11.08, "pred": [{"start": 19, "end": 31, "label": "PERSON", "score": 0.85}, {"start": 47, "end": 59, "label": "PHONE_NUMBER", "score": 0.75}, {"start": 67, "end": 79, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0122", "ms": 8.61, "pred": [{"start": 31, "end": 45, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0123", "ms": 9.64, "pred": [{"start": 32, "end": 46, "label": "PERSON", "score": 0.85}, {"start": 101, "end": 113, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0124", "ms": 9.16, "pred": [{"start": 24, "end": 38, "label": "PERSON", "score": 0.85}, {"start": 40, "end": 52, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 54, "end": 82, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 84, "end": 92, "label": "PERSON", "score": 0.85}, {"start": 94, "end": 106, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 108, "end": 125, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0125", "ms": 9.07, "pred": [{"start": 72, "end": 96, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0126", "ms": 6.88, "pred": [{"start": 70, "end": 82, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0127", "ms": 4.29, "pred": []}
+{"id": "std-0128", "ms": 6.81, "pred": [{"start": 19, "end": 29, "label": "PERSON", "score": 0.85}, {"start": 36, "end": 46, "label": "PERSON", "score": 0.85}, {"start": 48, "end": 57, "label": "LOCATION", "score": 0.85}, {"start": 84, "end": 99, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0129", "ms": 6.03, "pred": [{"start": 42, "end": 51, "label": "PERSON", "score": 0.85}, {"start": 53, "end": 70, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0130", "ms": 6.4, "pred": [{"start": 11, "end": 26, "label": "PERSON", "score": 0.85}, {"start": 47, "end": 59, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0131", "ms": 10.52, "pred": [{"start": 27, "end": 41, "label": "PERSON", "score": 0.85}, {"start": 43, "end": 70, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 94, "end": 106, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0132", "ms": 5.64, "pred": [{"start": 37, "end": 48, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0133", "ms": 6.08, "pred": [{"start": 58, "end": 70, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0134", "ms": 4.28, "pred": []}
+{"id": "std-0135", "ms": 4.26, "pred": []}
+{"id": "std-0136", "ms": 6.39, "pred": []}
+{"id": "std-0137", "ms": 6.98, "pred": [{"start": 28, "end": 44, "label": "PERSON", "score": 0.85}, {"start": 74, "end": 86, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0138", "ms": 5.0, "pred": [{"start": 31, "end": 46, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0139", "ms": 6.31, "pred": [{"start": 34, "end": 48, "label": "PERSON", "score": 0.85}, {"start": 128, "end": 143, "label": "LOCATION", "score": 0.85}]}
+{"id": "std-0140", "ms": 6.39, "pred": [{"start": 55, "end": 64, "label": "LOCATION", "score": 0.85}, {"start": 86, "end": 98, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0141", "ms": 7.56, "pred": [{"start": 40, "end": 55, "label": "PERSON", "score": 0.85}, {"start": 111, "end": 119, "label": "PERSON", "score": 0.85}, {"start": 121, "end": 132, "label": "LOCATION", "score": 0.85}, {"start": 134, "end": 148, "label": "LOCATION", "score": 0.85}]}
+{"id": "std-0142", "ms": 7.09, "pred": [{"start": 56, "end": 68, "label": "PERSON", "score": 0.85}, {"start": 109, "end": 121, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0143", "ms": 6.72, "pred": [{"start": 74, "end": 99, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0144", "ms": 6.52, "pred": [{"start": 55, "end": 67, "label": "PERSON", "score": 0.85}, {"start": 74, "end": 84, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 102, "end": 119, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0145", "ms": 6.43, "pred": [{"start": 34, "end": 49, "label": "PERSON", "score": 0.85}, {"start": 124, "end": 132, "label": "LOCATION", "score": 0.85}]}
+{"id": "std-0146", "ms": 5.87, "pred": [{"start": 35, "end": 44, "label": "PERSON", "score": 0.85}, {"start": 85, "end": 101, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0147", "ms": 6.78, "pred": [{"start": 34, "end": 44, "label": "PERSON", "score": 0.85}, {"start": 135, "end": 141, "label": "LOCATION", "score": 0.85}]}
+{"id": "std-0148", "ms": 5.77, "pred": []}
+{"id": "std-0149", "ms": 6.2, "pred": [{"start": 30, "end": 43, "label": "PERSON", "score": 0.85}, {"start": 44, "end": 68, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 69, "end": 84, "label": "PHONE_NUMBER", "score": 1.0}, {"start": 87, "end": 99, "label": "PERSON", "score": 0.85}, {"start": 100, "end": 123, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0150", "ms": 6.44, "pred": []}
+{"id": "std-0151", "ms": 6.72, "pred": [{"start": 74, "end": 92, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0152", "ms": 6.16, "pred": []}
+{"id": "std-0153", "ms": 4.66, "pred": []}
+{"id": "std-0154", "ms": 7.46, "pred": [{"start": 29, "end": 41, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0155", "ms": 6.41, "pred": [{"start": 32, "end": 56, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 92, "end": 108, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0156", "ms": 6.44, "pred": [{"start": 35, "end": 48, "label": "PERSON", "score": 0.85}, {"start": 89, "end": 108, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0157", "ms": 7.45, "pred": [{"start": 40, "end": 51, "label": "PERSON", "score": 0.85}, {"start": 112, "end": 121, "label": "LOCATION", "score": 0.85}, {"start": 123, "end": 130, "label": "LOCATION", "score": 0.85}]}
+{"id": "std-0158", "ms": 6.35, "pred": [{"start": 38, "end": 58, "label": "PERSON", "score": 0.85}, {"start": 83, "end": 95, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0159", "ms": 7.02, "pred": [{"start": 28, "end": 46, "label": "PERSON", "score": 0.85}, {"start": 76, "end": 88, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0160", "ms": 6.27, "pred": [{"start": 19, "end": 38, "label": "CREDIT_CARD", "score": 1.0}, {"start": 52, "end": 63, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0161", "ms": 5.78, "pred": [{"start": 38, "end": 55, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 81, "end": 93, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0162", "ms": 6.83, "pred": [{"start": 26, "end": 35, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0163", "ms": 6.92, "pred": [{"start": 27, "end": 40, "label": "PERSON", "score": 0.85}, {"start": 42, "end": 64, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 88, "end": 100, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0164", "ms": 5.9, "pred": [{"start": 31, "end": 42, "label": "PERSON", "score": 0.85}, {"start": 46, "end": 70, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0165", "ms": 7.82, "pred": [{"start": 32, "end": 44, "label": "PERSON", "score": 0.85}, {"start": 95, "end": 110, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0166", "ms": 7.44, "pred": [{"start": 26, "end": 37, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0167", "ms": 7.79, "pred": []}
+{"id": "std-0168", "ms": 6.02, "pred": [{"start": 29, "end": 36, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0169", "ms": 5.83, "pred": [{"start": 29, "end": 41, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0170", "ms": 9.32, "pred": [{"start": 55, "end": 65, "label": "PERSON", "score": 0.85}, {"start": 72, "end": 84, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 105, "end": 118, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0171", "ms": 6.55, "pred": []}
+{"id": "std-0172", "ms": 4.66, "pred": [{"start": 35, "end": 46, "label": "LOCATION", "score": 0.85}]}
+{"id": "std-0173", "ms": 6.33, "pred": [{"start": 30, "end": 67, "label": "PERSON", "score": 1.0}, {"start": 68, "end": 82, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 85, "end": 97, "label": "PERSON", "score": 0.85}, {"start": 98, "end": 119, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0174", "ms": 7.91, "pred": [{"start": 54, "end": 62, "label": "PERSON", "score": 0.85}, {"start": 85, "end": 96, "label": "PERSON", "score": 0.85}, {"start": 98, "end": 109, "label": "LOCATION", "score": 0.85}, {"start": 114, "end": 120, "label": "LOCATION", "score": 0.85}, {"start": 128, "end": 140, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0175", "ms": 7.05, "pred": [{"start": 35, "end": 43, "label": "PERSON", "score": 0.85}, {"start": 84, "end": 100, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0176", "ms": 9.42, "pred": [{"start": 28, "end": 40, "label": "PERSON", "score": 0.85}, {"start": 70, "end": 82, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0177", "ms": 6.86, "pred": [{"start": 9, "end": 18, "label": "PERSON", "score": 0.85}, {"start": 45, "end": 64, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0178", "ms": 6.05, "pred": [{"start": 38, "end": 56, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 82, "end": 94, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0179", "ms": 11.89, "pred": [{"start": 38, "end": 44, "label": "PERSON", "score": 0.85}, {"start": 69, "end": 81, "label": "UK_NHS", "score": 1.0}]}
+{"id": "std-0180", "ms": 9.86, "pred": [{"start": 27, "end": 38, "label": "PERSON", "score": 0.85}, {"start": 40, "end": 61, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0181", "ms": 6.66, "pred": []}
+{"id": "std-0182", "ms": 11.17, "pred": [{"start": 40, "end": 54, "label": "PERSON", "score": 0.85}, {"start": 99, "end": 118, "label": "LOCATION", "score": 0.85}, {"start": 120, "end": 129, "label": "LOCATION", "score": 0.85}, {"start": 134, "end": 140, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0183", "ms": 11.12, "pred": [{"start": 19, "end": 32, "label": "PERSON", "score": 0.85}, {"start": 48, "end": 60, "label": "PHONE_NUMBER", "score": 0.75}, {"start": 71, "end": 83, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0184", "ms": 11.11, "pred": [{"start": 47, "end": 67, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 91, "end": 103, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0185", "ms": 10.2, "pred": [{"start": 72, "end": 92, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0186", "ms": 10.49, "pred": [{"start": 26, "end": 42, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0187", "ms": 8.56, "pred": [{"start": 35, "end": 49, "label": "PERSON", "score": 0.85}, {"start": 90, "end": 109, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0188", "ms": 6.69, "pred": [{"start": 19, "end": 38, "label": "CREDIT_CARD", "score": 1.0}, {"start": 52, "end": 64, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0189", "ms": 5.93, "pred": [{"start": 89, "end": 105, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0190", "ms": 4.97, "pred": [{"start": 31, "end": 44, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0191", "ms": 7.39, "pred": [{"start": 28, "end": 43, "label": "PERSON", "score": 0.85}, {"start": 73, "end": 85, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0192", "ms": 5.87, "pred": []}
+{"id": "std-0193", "ms": 5.86, "pred": [{"start": 33, "end": 42, "label": "PERSON", "score": 0.85}, {"start": 44, "end": 54, "label": "PERSON", "score": 0.85}, {"start": 64, "end": 74, "label": "PERSON", "score": 0.85}, {"start": 93, "end": 112, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0194", "ms": 8.95, "pred": [{"start": 54, "end": 71, "label": "PERSON", "score": 0.85}, {"start": 93, "end": 105, "label": "PERSON", "score": 0.85}, {"start": 107, "end": 118, "label": "LOCATION", "score": 0.85}, {"start": 123, "end": 129, "label": "PERSON", "score": 0.85}, {"start": 137, "end": 151, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0195", "ms": 7.22, "pred": []}
+{"id": "std-0196", "ms": 6.87, "pred": [{"start": 30, "end": 39, "label": "PERSON", "score": 0.85}, {"start": 40, "end": 63, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 64, "end": 76, "label": "UK_NHS", "score": 1.0}, {"start": 79, "end": 96, "label": "PERSON", "score": 0.85}, {"start": 97, "end": 120, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0197", "ms": 5.43, "pred": [{"start": 37, "end": 52, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0198", "ms": 6.24, "pred": [{"start": 31, "end": 43, "label": "PERSON", "score": 0.85}, {"start": 47, "end": 65, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0199", "ms": 5.85, "pred": [{"start": 33, "end": 46, "label": "PERSON", "score": 0.85}, {"start": 48, "end": 63, "label": "PERSON", "score": 0.85}, {"start": 73, "end": 88, "label": "PERSON", "score": 0.85}, {"start": 107, "end": 127, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0200", "ms": 6.48, "pred": [{"start": 38, "end": 50, "label": "PERSON", "score": 0.85}, {"start": 75, "end": 87, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0201", "ms": 5.39, "pred": [{"start": 37, "end": 48, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0202", "ms": 7.09, "pred": [{"start": 34, "end": 45, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0203", "ms": 5.69, "pred": []}
+{"id": "std-0204", "ms": 5.74, "pred": [{"start": 29, "end": 45, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0205", "ms": 6.63, "pred": [{"start": 32, "end": 41, "label": "PERSON", "score": 0.85}, {"start": 95, "end": 107, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0206", "ms": 6.27, "pred": [{"start": 30, "end": 38, "label": "PERSON", "score": 0.85}, {"start": 39, "end": 54, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 55, "end": 70, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 73, "end": 87, "label": "PERSON", "score": 0.85}, {"start": 88, "end": 108, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0207", "ms": 6.65, "pred": [{"start": 26, "end": 38, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0208", "ms": 6.65, "pred": [{"start": 19, "end": 31, "label": "PERSON", "score": 0.85}, {"start": 47, "end": 57, "label": "PHONE_NUMBER", "score": 0.75}, {"start": 65, "end": 77, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0209", "ms": 6.46, "pred": [{"start": 19, "end": 34, "label": "PERSON", "score": 0.85}, {"start": 62, "end": 71, "label": "LOCATION", "score": 0.85}, {"start": 92, "end": 104, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0210", "ms": 6.95, "pred": [{"start": 42, "end": 58, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0211", "ms": 7.7, "pred": [{"start": 29, "end": 41, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0212", "ms": 7.8, "pred": [{"start": 31, "end": 41, "label": "PERSON", "score": 0.85}, {"start": 66, "end": 87, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 95, "end": 107, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0213", "ms": 6.91, "pred": [{"start": 19, "end": 31, "label": "PERSON", "score": 0.85}, {"start": 47, "end": 59, "label": "PHONE_NUMBER", "score": 0.75}, {"start": 67, "end": 79, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0214", "ms": 7.62, "pred": [{"start": 51, "end": 64, "label": "PERSON", "score": 0.85}, {"start": 83, "end": 95, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0215", "ms": 6.8, "pred": [{"start": 26, "end": 33, "label": "PERSON", "score": 0.85}, {"start": 48, "end": 56, "label": "PERSON", "score": 0.85}, {"start": 79, "end": 91, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 95, "end": 111, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0216", "ms": 6.8, "pred": [{"start": 19, "end": 38, "label": "CREDIT_CARD", "score": 1.0}, {"start": 52, "end": 66, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0217", "ms": 7.26, "pred": [{"start": 28, "end": 43, "label": "PERSON", "score": 0.85}, {"start": 73, "end": 85, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0218", "ms": 6.97, "pred": [{"start": 38, "end": 55, "label": "PERSON", "score": 0.85}, {"start": 80, "end": 94, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0219", "ms": 6.1, "pred": [{"start": 38, "end": 56, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 82, "end": 97, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0220", "ms": 7.62, "pred": [{"start": 52, "end": 64, "label": "PERSON", "score": 0.85}, {"start": 107, "end": 119, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0221", "ms": 6.73, "pred": [{"start": 29, "end": 41, "label": "PERSON", "score": 0.85}, {"start": 55, "end": 67, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0222", "ms": 8.07, "pred": [{"start": 24, "end": 40, "label": "PERSON", "score": 0.85}, {"start": 42, "end": 56, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 58, "end": 81, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 83, "end": 101, "label": "PERSON", "score": 0.85}, {"start": 103, "end": 115, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 117, "end": 141, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0223", "ms": 6.83, "pred": [{"start": 32, "end": 42, "label": "PERSON", "score": 0.85}, {"start": 94, "end": 106, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0224", "ms": 7.27, "pred": [{"start": 32, "end": 49, "label": "PERSON", "score": 0.85}, {"start": 99, "end": 114, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0225", "ms": 6.12, "pred": [{"start": 33, "end": 44, "label": "PERSON", "score": 0.85}, {"start": 46, "end": 59, "label": "PERSON", "score": 0.85}, {"start": 69, "end": 82, "label": "PERSON", "score": 0.85}, {"start": 101, "end": 125, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0226", "ms": 5.87, "pred": [{"start": 33, "end": 44, "label": "PERSON", "score": 0.85}, {"start": 46, "end": 61, "label": "PERSON", "score": 0.85}, {"start": 71, "end": 86, "label": "PERSON", "score": 0.85}, {"start": 105, "end": 126, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0227", "ms": 4.26, "pred": [{"start": 35, "end": 46, "label": "LOCATION", "score": 0.85}]}
+{"id": "std-0228", "ms": 7.22, "pred": [{"start": 19, "end": 33, "label": "PERSON", "score": 0.85}, {"start": 54, "end": 60, "label": "LOCATION", "score": 0.85}, {"start": 86, "end": 100, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0229", "ms": 5.81, "pred": [{"start": 29, "end": 44, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0230", "ms": 7.43, "pred": [{"start": 24, "end": 37, "label": "PERSON", "score": 0.85}, {"start": 39, "end": 51, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 53, "end": 75, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 77, "end": 89, "label": "PERSON", "score": 0.85}, {"start": 91, "end": 103, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 105, "end": 121, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0231", "ms": 7.7, "pred": [{"start": 24, "end": 38, "label": "PERSON", "score": 0.85}, {"start": 40, "end": 52, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 54, "end": 72, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 74, "end": 88, "label": "PERSON", "score": 0.85}, {"start": 90, "end": 102, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 104, "end": 124, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0232", "ms": 5.7, "pred": [{"start": 29, "end": 41, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0233", "ms": 7.01, "pred": [{"start": 26, "end": 38, "label": "PERSON", "score": 0.85}, {"start": 53, "end": 59, "label": "LOCATION", "score": 0.85}, {"start": 82, "end": 94, "label": "UK_NHS", "score": 1.0}, {"start": 98, "end": 116, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0234", "ms": 7.84, "pred": [{"start": 29, "end": 43, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0235", "ms": 6.82, "pred": [{"start": 19, "end": 30, "label": "PERSON", "score": 0.85}, {"start": 46, "end": 56, "label": "PHONE_NUMBER", "score": 0.75}, {"start": 64, "end": 76, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0236", "ms": 6.31, "pred": [{"start": 30, "end": 40, "label": "PERSON", "score": 0.85}, {"start": 41, "end": 56, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 57, "end": 72, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 88, "end": 102, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0237", "ms": 6.14, "pred": [{"start": 19, "end": 35, "label": "CREDIT_CARD", "score": 1.0}, {"start": 49, "end": 57, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0238", "ms": 6.53, "pred": [{"start": 19, "end": 35, "label": "CREDIT_CARD", "score": 1.0}, {"start": 49, "end": 62, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0239", "ms": 6.92, "pred": [{"start": 9, "end": 21, "label": "PERSON", "score": 0.85}, {"start": 48, "end": 67, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0240", "ms": 6.32, "pred": [{"start": 42, "end": 54, "label": "PERSON", "score": 0.85}, {"start": 56, "end": 79, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0241", "ms": 6.31, "pred": [{"start": 29, "end": 42, "label": "PERSON", "score": 0.85}, {"start": 56, "end": 68, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0242", "ms": 7.36, "pred": [{"start": 58, "end": 72, "label": "PERSON", "score": 0.85}, {"start": 110, "end": 122, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0243", "ms": 8.32, "pred": [{"start": 24, "end": 39, "label": "PERSON", "score": 0.85}, {"start": 41, "end": 55, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 57, "end": 82, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 84, "end": 99, "label": "PERSON", "score": 0.85}, {"start": 101, "end": 115, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 117, "end": 142, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0244", "ms": 7.92, "pred": [{"start": 40, "end": 52, "label": "PERSON", "score": 0.85}, {"start": 115, "end": 123, "label": "LOCATION", "score": 0.85}, {"start": 125, "end": 132, "label": "LOCATION", "score": 0.85}]}
+{"id": "std-0245", "ms": 6.39, "pred": [{"start": 11, "end": 24, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0246", "ms": 7.06, "pred": [{"start": 38, "end": 48, "label": "PERSON", "score": 0.85}, {"start": 73, "end": 87, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0247", "ms": 6.34, "pred": [{"start": 42, "end": 57, "label": "PERSON", "score": 0.85}, {"start": 59, "end": 73, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0248", "ms": 6.14, "pred": [{"start": 31, "end": 44, "label": "PERSON", "score": 0.85}, {"start": 48, "end": 71, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0249", "ms": 6.86, "pred": [{"start": 34, "end": 47, "label": "PERSON", "score": 0.85}, {"start": 136, "end": 143, "label": "LOCATION", "score": 0.85}]}
+{"id": "std-0250", "ms": 6.35, "pred": [{"start": 44, "end": 63, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0251", "ms": 7.33, "pred": [{"start": 34, "end": 45, "label": "PERSON", "score": 0.85}, {"start": 128, "end": 132, "label": "LOCATION", "score": 0.85}, {"start": 134, "end": 142, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0252", "ms": 7.07, "pred": [{"start": 74, "end": 98, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0253", "ms": 6.26, "pred": [{"start": 30, "end": 46, "label": "PERSON", "score": 0.85}, {"start": 47, "end": 70, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 71, "end": 83, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 86, "end": 101, "label": "PERSON", "score": 0.85}, {"start": 102, "end": 121, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0254", "ms": 6.9, "pred": [{"start": 26, "end": 34, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0255", "ms": 7.21, "pred": [{"start": 55, "end": 67, "label": "PERSON", "score": 0.85}, {"start": 74, "end": 86, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 107, "end": 118, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0256", "ms": 6.55, "pred": [{"start": 19, "end": 38, "label": "CREDIT_CARD", "score": 1.0}, {"start": 52, "end": 65, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0257", "ms": 4.47, "pred": []}
+{"id": "std-0258", "ms": 5.84, "pred": []}
+{"id": "std-0259", "ms": 6.71, "pred": [{"start": 26, "end": 38, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0260", "ms": 7.36, "pred": [{"start": 32, "end": 44, "label": "PERSON", "score": 0.85}, {"start": 99, "end": 113, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0261", "ms": 7.22, "pred": []}
+{"id": "std-0262", "ms": 10.91, "pred": [{"start": 31, "end": 46, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0263", "ms": 13.03, "pred": [{"start": 30, "end": 39, "label": "PERSON", "score": 0.85}, {"start": 40, "end": 61, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 62, "end": 77, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 80, "end": 100, "label": "PERSON", "score": 0.85}, {"start": 101, "end": 122, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0264", "ms": 15.36, "pred": [{"start": 54, "end": 69, "label": "PERSON", "score": 0.85}, {"start": 113, "end": 121, "label": "LOCATION", "score": 0.85}, {"start": 123, "end": 137, "label": "LOCATION", "score": 0.85}, {"start": 145, "end": 157, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0265", "ms": 14.32, "pred": [{"start": 49, "end": 68, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0266", "ms": 12.49, "pred": [{"start": 19, "end": 38, "label": "CREDIT_CARD", "score": 1.0}, {"start": 52, "end": 64, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0267", "ms": 7.73, "pred": [{"start": 31, "end": 43, "label": "PERSON", "score": 0.85}, {"start": 66, "end": 89, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 97, "end": 109, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0268", "ms": 7.59, "pred": [{"start": 19, "end": 35, "label": "PERSON", "score": 0.85}, {"start": 51, "end": 63, "label": "PHONE_NUMBER", "score": 0.75}, {"start": 71, "end": 83, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0269", "ms": 8.04, "pred": [{"start": 57, "end": 68, "label": "PERSON", "score": 0.85}, {"start": 106, "end": 120, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0270", "ms": 5.8, "pred": []}
+{"id": "std-0271", "ms": 6.48, "pred": [{"start": 29, "end": 43, "label": "PERSON", "score": 0.85}, {"start": 57, "end": 69, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0272", "ms": 6.99, "pred": [{"start": 34, "end": 47, "label": "PERSON", "score": 0.85}, {"start": 49, "end": 69, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 93, "end": 105, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0273", "ms": 5.78, "pred": []}
+{"id": "std-0274", "ms": 6.5, "pred": [{"start": 26, "end": 42, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0275", "ms": 5.93, "pred": [{"start": 42, "end": 63, "label": "PERSON", "score": 0.85}, {"start": 65, "end": 92, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0276", "ms": 6.83, "pred": [{"start": 27, "end": 41, "label": "PERSON", "score": 0.85}, {"start": 43, "end": 70, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 94, "end": 106, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0277", "ms": 6.08, "pred": [{"start": 55, "end": 66, "label": "PERSON", "score": 0.85}, {"start": 101, "end": 116, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0278", "ms": 6.54, "pred": [{"start": 55, "end": 69, "label": "PERSON", "score": 0.85}, {"start": 111, "end": 123, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0279", "ms": 5.89, "pred": [{"start": 74, "end": 93, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0280", "ms": 4.59, "pred": [{"start": 31, "end": 43, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0281", "ms": 6.98, "pred": [{"start": 24, "end": 35, "label": "PERSON", "score": 0.85}, {"start": 37, "end": 49, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 51, "end": 75, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 77, "end": 92, "label": "PERSON", "score": 0.85}, {"start": 94, "end": 106, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 108, "end": 130, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0282", "ms": 5.85, "pred": [{"start": 29, "end": 43, "label": "PERSON", "score": 0.85}, {"start": 57, "end": 69, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0283", "ms": 5.31, "pred": []}
+{"id": "std-0284", "ms": 6.93, "pred": [{"start": 54, "end": 66, "label": "PERSON", "score": 0.85}, {"start": 104, "end": 115, "label": "LOCATION", "score": 0.85}, {"start": 117, "end": 131, "label": "LOCATION", "score": 0.85}, {"start": 139, "end": 151, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0285", "ms": 5.85, "pred": [{"start": 29, "end": 43, "label": "PERSON", "score": 0.85}, {"start": 57, "end": 69, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0286", "ms": 6.4, "pred": [{"start": 32, "end": 56, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 92, "end": 111, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0287", "ms": 5.5, "pred": [{"start": 30, "end": 44, "label": "PERSON", "score": 0.85}, {"start": 45, "end": 63, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 64, "end": 76, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 94, "end": 113, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0288", "ms": 6.27, "pred": [{"start": 19, "end": 34, "label": "PERSON", "score": 0.85}, {"start": 54, "end": 60, "label": "LOCATION", "score": 0.85}, {"start": 82, "end": 94, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0289", "ms": 5.21, "pred": [{"start": 29, "end": 49, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0290", "ms": 5.84, "pred": [{"start": 9, "end": 21, "label": "PERSON", "score": 0.85}, {"start": 48, "end": 67, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0291", "ms": 6.54, "pred": [{"start": 55, "end": 66, "label": "PERSON", "score": 0.85}, {"start": 73, "end": 85, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 103, "end": 117, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0292", "ms": 7.41, "pred": [{"start": 19, "end": 31, "label": "PERSON", "score": 0.85}, {"start": 47, "end": 59, "label": "PHONE_NUMBER", "score": 0.75}, {"start": 70, "end": 84, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0293", "ms": 5.62, "pred": [{"start": 31, "end": 45, "label": "PERSON", "score": 0.85}, {"start": 49, "end": 66, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0294", "ms": 4.46, "pred": [{"start": 31, "end": 43, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0295", "ms": 6.26, "pred": [{"start": 32, "end": 46, "label": "PERSON", "score": 0.85}, {"start": 96, "end": 108, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0296", "ms": 5.47, "pred": [{"start": 30, "end": 47, "label": "PERSON", "score": 0.85}, {"start": 48, "end": 77, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 78, "end": 90, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 93, "end": 103, "label": "PERSON", "score": 0.85}, {"start": 104, "end": 125, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0297", "ms": 6.13, "pred": [{"start": 32, "end": 47, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 83, "end": 102, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0298", "ms": 6.26, "pred": [{"start": 27, "end": 41, "label": "PERSON", "score": 0.85}, {"start": 43, "end": 64, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0299", "ms": 7.14, "pred": [{"start": 51, "end": 67, "label": "PERSON", "score": 0.85}, {"start": 86, "end": 98, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0300", "ms": 4.9, "pred": []}
+{"id": "std-0301", "ms": 5.18, "pred": []}
+{"id": "std-0302", "ms": 6.47, "pred": [{"start": 11, "end": 24, "label": "PERSON", "score": 0.85}, {"start": 45, "end": 57, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0303", "ms": 7.47, "pred": [{"start": 24, "end": 33, "label": "PERSON", "score": 0.85}, {"start": 35, "end": 47, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 49, "end": 71, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 73, "end": 83, "label": "PERSON", "score": 0.85}, {"start": 85, "end": 99, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 101, "end": 115, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0304", "ms": 5.62, "pred": []}
+{"id": "std-0305", "ms": 8.03, "pred": [{"start": 32, "end": 45, "label": "PERSON", "score": 0.85}, {"start": 100, "end": 115, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0306", "ms": 6.99, "pred": [{"start": 9, "end": 24, "label": "PERSON", "score": 0.85}, {"start": 51, "end": 70, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0307", "ms": 5.49, "pred": [{"start": 37, "end": 50, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0308", "ms": 7.14, "pred": [{"start": 28, "end": 41, "label": "PERSON", "score": 0.85}, {"start": 71, "end": 83, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0309", "ms": 5.96, "pred": [{"start": 37, "end": 50, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0310", "ms": 4.6, "pred": []}
+{"id": "std-0311", "ms": 6.23, "pred": [{"start": 74, "end": 92, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0312", "ms": 4.37, "pred": []}
+{"id": "std-0313", "ms": 7.41, "pred": [{"start": 26, "end": 44, "label": "PERSON", "score": 0.85}, {"start": 59, "end": 68, "label": "LOCATION", "score": 0.85}, {"start": 91, "end": 106, "label": "PHONE_NUMBER", "score": 1.0}, {"start": 110, "end": 130, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0314", "ms": 8.32, "pred": [{"start": 54, "end": 68, "label": "PERSON", "score": 0.85}, {"start": 104, "end": 115, "label": "LOCATION", "score": 0.85}, {"start": 134, "end": 148, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0315", "ms": 4.38, "pred": []}
+{"id": "std-0316", "ms": 6.96, "pred": [{"start": 19, "end": 38, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0317", "ms": 6.15, "pred": [{"start": 42, "end": 52, "label": "PERSON", "score": 0.85}, {"start": 66, "end": 78, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0318", "ms": 6.77, "pred": [{"start": 55, "end": 64, "label": "PERSON", "score": 0.85}, {"start": 71, "end": 81, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 99, "end": 112, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0319", "ms": 6.71, "pred": [{"start": 72, "end": 92, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0320", "ms": 7.88, "pred": [{"start": 29, "end": 43, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0321", "ms": 7.34, "pred": [{"start": 19, "end": 38, "label": "CREDIT_CARD", "score": 1.0}, {"start": 52, "end": 60, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0322", "ms": 7.15, "pred": [{"start": 11, "end": 27, "label": "PERSON", "score": 0.85}, {"start": 48, "end": 60, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0323", "ms": 7.54, "pred": [{"start": 11, "end": 22, "label": "PERSON", "score": 0.85}, {"start": 43, "end": 55, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0324", "ms": 6.76, "pred": [{"start": 29, "end": 42, "label": "PERSON", "score": 0.85}, {"start": 56, "end": 68, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0325", "ms": 8.09, "pred": [{"start": 51, "end": 62, "label": "PERSON", "score": 0.85}, {"start": 81, "end": 93, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0326", "ms": 6.34, "pred": [{"start": 29, "end": 41, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0327", "ms": 7.1, "pred": [{"start": 55, "end": 65, "label": "PERSON", "score": 0.85}, {"start": 72, "end": 82, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 100, "end": 112, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0328", "ms": 4.95, "pred": [{"start": 31, "end": 47, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0329", "ms": 6.2, "pred": [{"start": 42, "end": 53, "label": "PERSON", "score": 0.85}, {"start": 55, "end": 74, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0330", "ms": 6.35, "pred": [{"start": 86, "end": 101, "label": "LOCATION", "score": 0.85}]}
+{"id": "std-0331", "ms": 6.91, "pred": [{"start": 74, "end": 93, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0332", "ms": 6.13, "pred": [{"start": 58, "end": 81, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0333", "ms": 7.19, "pred": [{"start": 19, "end": 30, "label": "PERSON", "score": 0.85}, {"start": 46, "end": 58, "label": "PHONE_NUMBER", "score": 0.75}, {"start": 69, "end": 81, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0334", "ms": 6.0, "pred": [{"start": 19, "end": 35, "label": "CREDIT_CARD", "score": 1.0}, {"start": 49, "end": 63, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0335", "ms": 5.95, "pred": [{"start": 42, "end": 54, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0336", "ms": 7.85, "pred": [{"start": 54, "end": 67, "label": "PERSON", "score": 0.85}, {"start": 112, "end": 121, "label": "LOCATION", "score": 0.85}, {"start": 140, "end": 152, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0337", "ms": 7.01, "pred": [{"start": 19, "end": 30, "label": "PERSON", "score": 0.85}, {"start": 32, "end": 45, "label": "PERSON", "score": 0.85}, {"start": 47, "end": 55, "label": "LOCATION", "score": 0.85}, {"start": 76, "end": 90, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0338", "ms": 7.06, "pred": [{"start": 57, "end": 65, "label": "PERSON", "score": 0.85}, {"start": 107, "end": 119, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0339", "ms": 6.71, "pred": [{"start": 26, "end": 42, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0340", "ms": 7.15, "pred": [{"start": 19, "end": 33, "label": "PERSON", "score": 0.85}, {"start": 49, "end": 61, "label": "PHONE_NUMBER", "score": 0.75}, {"start": 69, "end": 81, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0341", "ms": 7.02, "pred": [{"start": 26, "end": 43, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0342", "ms": 5.98, "pred": [{"start": 42, "end": 58, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0343", "ms": 7.57, "pred": [{"start": 57, "end": 70, "label": "PERSON", "score": 0.85}, {"start": 108, "end": 122, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0344", "ms": 4.71, "pred": [{"start": 31, "end": 37, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0345", "ms": 7.67, "pred": [{"start": 40, "end": 50, "label": "PERSON", "score": 0.85}, {"start": 111, "end": 118, "label": "LOCATION", "score": 0.85}, {"start": 120, "end": 134, "label": "LOCATION", "score": 0.85}]}
+{"id": "std-0346", "ms": 7.01, "pred": [{"start": 74, "end": 98, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0347", "ms": 7.87, "pred": [{"start": 51, "end": 64, "label": "PERSON", "score": 0.85}, {"start": 83, "end": 97, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0348", "ms": 4.24, "pred": []}
+{"id": "std-0349", "ms": 5.89, "pred": [{"start": 42, "end": 61, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0350", "ms": 6.36, "pred": [{"start": 38, "end": 52, "label": "PERSON", "score": 0.85}, {"start": 77, "end": 89, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0351", "ms": 5.71, "pred": []}
+{"id": "std-0352", "ms": 4.71, "pred": []}
+{"id": "std-0353", "ms": 7.13, "pred": [{"start": 26, "end": 40, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0354", "ms": 6.18, "pred": [{"start": 38, "end": 55, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 81, "end": 96, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0355", "ms": 6.95, "pred": [{"start": 29, "end": 43, "label": "PERSON", "score": 0.85}, {"start": 57, "end": 69, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0356", "ms": 6.29, "pred": [{"start": 42, "end": 52, "label": "PERSON", "score": 0.85}, {"start": 54, "end": 72, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0357", "ms": 7.6, "pred": [{"start": 19, "end": 38, "label": "CREDIT_CARD", "score": 1.0}, {"start": 52, "end": 63, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0358", "ms": 6.23, "pred": []}
+{"id": "std-0359", "ms": 7.18, "pred": [{"start": 30, "end": 42, "label": "PERSON", "score": 0.85}, {"start": 43, "end": 64, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 65, "end": 80, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 83, "end": 91, "label": "PERSON", "score": 0.85}, {"start": 92, "end": 116, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0360", "ms": 7.96, "pred": [{"start": 19, "end": 34, "label": "PERSON", "score": 0.85}, {"start": 50, "end": 62, "label": "PHONE_NUMBER", "score": 0.75}, {"start": 73, "end": 85, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0361", "ms": 7.32, "pred": [{"start": 72, "end": 93, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0362", "ms": 9.05, "pred": [{"start": 24, "end": 39, "label": "PERSON", "score": 0.85}, {"start": 41, "end": 55, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 57, "end": 75, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 77, "end": 86, "label": "PERSON", "score": 0.85}, {"start": 88, "end": 100, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 102, "end": 119, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0363", "ms": 4.73, "pred": [{"start": 35, "end": 44, "label": "LOCATION", "score": 0.85}]}
+{"id": "std-0364", "ms": 7.1, "pred": [{"start": 35, "end": 43, "label": "PERSON", "score": 0.85}, {"start": 84, "end": 103, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0365", "ms": 6.03, "pred": [{"start": 29, "end": 38, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0366", "ms": 6.69, "pred": [{"start": 31, "end": 42, "label": "PERSON", "score": 0.85}, {"start": 46, "end": 64, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0367", "ms": 8.43, "pred": [{"start": 54, "end": 67, "label": "PERSON", "score": 0.85}, {"start": 106, "end": 110, "label": "LOCATION", "score": 0.85}, {"start": 112, "end": 119, "label": "LOCATION", "score": 0.85}, {"start": 121, "end": 128, "label": "LOCATION", "score": 0.85}, {"start": 144, "end": 156, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0368", "ms": 5.95, "pred": [{"start": 33, "end": 46, "label": "PERSON", "score": 0.85}, {"start": 48, "end": 60, "label": "PERSON", "score": 0.85}, {"start": 70, "end": 82, "label": "PERSON", "score": 0.85}, {"start": 101, "end": 128, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0369", "ms": 7.04, "pred": [{"start": 26, "end": 42, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0370", "ms": 6.19, "pred": []}
+{"id": "std-0371", "ms": 6.03, "pred": []}
+{"id": "std-0372", "ms": 6.65, "pred": [{"start": 29, "end": 39, "label": "PERSON", "score": 0.85}, {"start": 53, "end": 65, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0373", "ms": 6.82, "pred": [{"start": 19, "end": 32, "label": "PERSON", "score": 0.85}, {"start": 48, "end": 58, "label": "PHONE_NUMBER", "score": 0.75}, {"start": 66, "end": 81, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0374", "ms": 7.37, "pred": [{"start": 26, "end": 38, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0375", "ms": 8.33, "pred": [{"start": 24, "end": 43, "label": "PERSON", "score": 0.85}, {"start": 45, "end": 59, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 61, "end": 80, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 82, "end": 94, "label": "PERSON", "score": 0.85}, {"start": 96, "end": 110, "label": "PHONE_NUMBER", "score": 0.4}, {"start": 112, "end": 130, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0376", "ms": 5.88, "pred": [{"start": 38, "end": 58, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 84, "end": 96, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0377", "ms": 7.35, "pred": [{"start": 58, "end": 69, "label": "PERSON", "score": 0.85}, {"start": 105, "end": 117, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0378", "ms": 6.88, "pred": [{"start": 27, "end": 47, "label": "PERSON", "score": 0.85}, {"start": 49, "end": 66, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 90, "end": 102, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0379", "ms": 7.38, "pred": [{"start": 19, "end": 35, "label": "CREDIT_CARD", "score": 1.0}, {"start": 49, "end": 63, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0380", "ms": 8.37, "pred": [{"start": 31, "end": 42, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0381", "ms": 6.97, "pred": [{"start": 27, "end": 41, "label": "PERSON", "score": 0.85}, {"start": 43, "end": 62, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 86, "end": 98, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0382", "ms": 5.74, "pred": [{"start": 29, "end": 41, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0383", "ms": 5.65, "pred": [{"start": 29, "end": 41, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0384", "ms": 7.78, "pred": [{"start": 19, "end": 29, "label": "PERSON", "score": 0.85}, {"start": 45, "end": 55, "label": "PHONE_NUMBER", "score": 0.75}, {"start": 63, "end": 77, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0385", "ms": 4.53, "pred": []}
+{"id": "std-0386", "ms": 6.17, "pred": [{"start": 63, "end": 74, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0387", "ms": 6.15, "pred": [{"start": 31, "end": 44, "label": "PERSON", "score": 0.85}, {"start": 48, "end": 67, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0388", "ms": 5.86, "pred": [{"start": 33, "end": 49, "label": "PERSON", "score": 0.85}, {"start": 51, "end": 64, "label": "PERSON", "score": 0.85}, {"start": 74, "end": 87, "label": "PERSON", "score": 0.85}, {"start": 106, "end": 129, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0389", "ms": 7.25, "pred": [{"start": 9, "end": 23, "label": "PERSON", "score": 0.85}, {"start": 50, "end": 69, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0390", "ms": 8.62, "pred": [{"start": 31, "end": 49, "label": "PERSON", "score": 0.85}, {"start": 74, "end": 90, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 98, "end": 112, "label": "PHONE_NUMBER", "score": 0.75}]}
+{"id": "std-0391", "ms": 7.24, "pred": [{"start": 27, "end": 41, "label": "PERSON", "score": 0.85}, {"start": 43, "end": 61, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 85, "end": 97, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0392", "ms": 6.71, "pred": [{"start": 74, "end": 94, "label": "EMAIL_ADDRESS", "score": 1.0}]}
+{"id": "std-0393", "ms": 6.83, "pred": []}
+{"id": "std-0394", "ms": 7.65, "pred": [{"start": 29, "end": 35, "label": "PERSON", "score": 0.85}]}
+{"id": "std-0395", "ms": 6.02, "pred": []}
+{"id": "std-0396", "ms": 6.48, "pred": []}
+{"id": "std-0397", "ms": 6.01, "pred": [{"start": 35, "end": 52, "label": "PERSON", "score": 0.85}, {"start": 93, "end": 109, "label": "CREDIT_CARD", "score": 1.0}]}
+{"id": "std-0398", "ms": 6.66, "pred": [{"start": 11, "end": 26, "label": "PERSON", "score": 0.85}, {"start": 47, "end": 57, "label": "PHONE_NUMBER", "score": 0.4}]}
+{"id": "std-0399", "ms": 6.27, "pred": [{"start": 38, "end": 54, "label": "EMAIL_ADDRESS", "score": 1.0}, {"start": 80, "end": 92, "label": "PHONE_NUMBER", "score": 0.75}]}

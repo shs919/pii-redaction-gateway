@@ -1,0 +1,15 @@
+{"id": "hld-0006", "type": "missed", "label": "CA_POSTAL_CODE", "value": "M5Y.6X6", "format": "dot", "predicted": [], "text": "What's the nearest Service Canada office to M5Y.6X6?"}
+{"id": "hld-0007", "type": "partial", "label": "PERSON", "value": "COX, Stephanie", "format": "last_comma_first", "predicted": ["Stephanie"], "text": "Write a thank-you to COX, Stephanie for covering my shift"}
+{"id": "hld-0015", "type": "missed", "label": "CA_POSTAL_CODE", "value": "M5K.4N9", "format": "dot", "predicted": [], "text": "What's the nearest Service Canada office to M5K.4N9?"}
+{"id": "hld-0021", "type": "partial", "label": "PERSON", "value": "MORRIS, Patricia", "format": "last_comma_first", "predicted": ["Patricia"], "text": "Write a thank-you to MORRIS, Patricia for covering my shift"}
+{"id": "hld-0029", "type": "partial", "label": "PERSON", "value": "ZHANG, Jun", "format": "last_comma_first", "predicted": ["Jun"], "text": "Write a thank-you to ZHANG, Jun for covering my shift"}
+{"id": "hld-0031", "type": "missed", "label": "CA_POSTAL_CODE", "value": "P8B.0J3", "format": "dot", "predicted": [], "text": "What's the nearest Service Canada office to P8B.0J3?"}
+{"id": "hld-0044", "type": "missed", "label": "CA_POSTAL_CODE", "value": "L1C.0P9", "format": "dot", "predicted": [], "text": "What's the nearest Service Canada office to L1C.0P9?"}
+{"id": "hld-0077", "type": "missed", "label": "CA_POSTAL_CODE", "value": "N8R.0K8", "format": "dot", "predicted": [], "text": "What's the nearest Service Canada office to N8R.0K8?"}
+{"id": "hld-0078", "type": "partial", "label": "PERSON", "value": "DESHMUKH, Madhav", "format": "last_comma_first", "predicted": ["Madhav"], "text": "Feedback from DESHMUKH, Madhav: the onboarding was confusing. Turn this into action items."}
+{"id": "hld-0084", "type": "missed", "label": "CA_POSTAL_CODE", "value": "S3T.0A1", "format": "dot", "predicted": [], "text": "What's the nearest Service Canada office to S3T.0A1?"}
+{"id": "hld-0097", "type": "partial", "label": "PERSON", "value": "tanish tailor", "format": "title_lower", "predicted": ["tanish"], "text": "Feedback from dr. tanish tailor: the onboarding was confusing. Turn this into action items."}
+{"id": "hld-0121", "type": "missed", "label": "CA_POSTAL_CODE", "value": "C5H.5N4", "format": "dot", "predicted": [], "text": "What's the nearest Service Canada office to C5H.5N4?"}
+{"id": "hld-0148", "type": "partial", "label": "PERSON", "value": "WHITEHEAD, Betty", "format": "last_comma_first", "predicted": ["Betty"], "text": "Feedback from WHITEHEAD, Betty: the onboarding was confusing. Turn this into action items."}
+{"id": "hld-0164", "type": "partial", "label": "PERSON", "value": "charan wagle", "format": "title_lower", "predicted": ["charan"], "text": "Feedback from dr. charan wagle: the onboarding was confusing. Turn this into action items."}
+{"id": "hld-0181", "type": "partial", "label": "PERSON", "value": "DUMONT, Luc", "format": "last_comma_first", "predicted": ["Luc"], "text": "Feedback from DUMONT, Luc: the onboarding was confusing. Turn this into action items."}
